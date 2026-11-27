@@ -1,0 +1,2793 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="crimson">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swayam Saini — Portfolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dancing-script@5.0.8/700.css" />
+  <style>
+    :root,
+    [data-theme="crimson"] {
+      --bg-outer: #050506;
+      --bg-terminal: #0a0a0c;
+      --bg-chrome: #121216;
+      --bg-card: #111014;
+      --bg-card-hover: #1b1115;
+      --border: #2c161b;
+      --border-strong: #6e1c28;
+      --text-main: #f4f1f2;
+      --text-muted: #a69a9d;
+      --prompt-user: #ff2e4c;
+      --prompt-path: #ff6b7a;
+      --cmd-color: #ffffff;
+      --accent: #e53935;
+      --accent-soft: rgba(255, 46, 76, 0.16);
+      --green-soft: rgba(255, 46, 76, 0.16);
+      --blue-soft: rgba(255, 77, 106, 0.14);
+      --file-txt: #ff949f;
+      --file-md: #ff3b52;
+      --cursor: #ff2e4c;
+      --shadow: 0 24px 64px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 46, 76, 0.08);
+    }
+
+    [data-theme="dark"] {
+      --bg-outer: #090c10;
+      --bg-terminal: #0d1117;
+      --bg-chrome: #161b22;
+      --bg-card: #131820;
+      --bg-card-hover: #19202b;
+      --border: #262e3a;
+      --border-strong: #374354;
+      --text-main: #e6edf3;
+      --text-muted: #8b949e;
+      --prompt-user: #3fb950;
+      --prompt-path: #58a6ff;
+      --cmd-color: #f0f6fc;
+      --accent: #d29922;
+      --accent-soft: rgba(210, 153, 34, 0.14);
+      --green-soft: rgba(63, 185, 80, 0.14);
+      --blue-soft: rgba(88, 166, 255, 0.14);
+      --file-txt: #79c0ff;
+      --file-md: #56d364;
+      --cursor: #3fb950;
+      --shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+
+    [data-theme="phosphor"] {
+      --bg-outer: #040a06;
+      --bg-terminal: #07110a;
+      --bg-chrome: #0c1b11;
+      --bg-card: #0a170e;
+      --bg-card-hover: #0f2215;
+      --border: #193824;
+      --border-strong: #265737;
+      --text-main: #c7f9cc;
+      --text-muted: #6ea87a;
+      --prompt-user: #38e54d;
+      --prompt-path: #80ed99;
+      --cmd-color: #e2fde5;
+      --accent: #a7f3d0;
+      --accent-soft: rgba(167, 243, 208, 0.12);
+      --green-soft: rgba(56, 229, 77, 0.14);
+      --blue-soft: rgba(128, 237, 153, 0.14);
+      --file-txt: #80ed99;
+      --file-md: #38e54d;
+      --cursor: #38e54d;
+      --shadow: 0 24px 64px rgba(0, 0, 0, 0.75);
+    }
+
+    [data-theme="dracula"] {
+      --bg-outer: #191a21;
+      --bg-terminal: #21222c;
+      --bg-chrome: #282a36;
+      --bg-card: #282a36;
+      --bg-card-hover: #303344;
+      --border: #3b3e52;
+      --border-strong: #505570;
+      --text-main: #f8f8f2;
+      --text-muted: #a2a9c8;
+      --prompt-user: #50fa7b;
+      --prompt-path: #8be9fd;
+      --cmd-color: #f8f8f2;
+      --accent: #ffb86c;
+      --accent-soft: rgba(255, 184, 108, 0.14);
+      --green-soft: rgba(80, 250, 123, 0.14);
+      --blue-soft: rgba(139, 233, 253, 0.14);
+      --file-txt: #8be9fd;
+      --file-md: #bd93f9;
+      --cursor: #ff79c6;
+      --shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+      background-color: var(--bg-outer);
+      color: var(--text-main);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* Ultra-slow complementary counter-red (deep teal/cyan-slate) atmospheric drift */
+    .ambient-bg {
+      position: fixed;
+      inset: -25%;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(38% 36% at 24% 26%, rgba(16, 128, 136, 0.20) 0%, rgba(10, 74, 84, 0.08) 46%, transparent 72%),
+        radial-gradient(40% 36% at 76% 72%, rgba(14, 108, 124, 0.18) 0%, rgba(8, 62, 74, 0.07) 45%, transparent 72%),
+        radial-gradient(34% 32% at 55% 38%, rgba(22, 142, 148, 0.11) 0%, transparent 68%);
+      will-change: transform, opacity;
+      animation: ambientTealDrift 18s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+    }
+
+    @keyframes ambientTealDrift {
+      0% {
+        transform: translate3d(-7%, -5%, 0) scale(1);
+        opacity: 0.78;
+      }
+      50% {
+        transform: translate3d(7%, 5%, 0) scale(1.1);
+        opacity: 1;
+      }
+      100% {
+        transform: translate3d(-7%, -5%, 0) scale(1);
+        opacity: 0.78;
+      }
+    }
+
+    /* Crisp, gently moving fine tactile grain (counter-red cool cyan-teal tint) */
+    .ambient-grain {
+      position: fixed;
+      inset: -120px;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.16;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      background-size: 180px 180px;
+      mix-blend-mode: screen;
+      filter: contrast(1.25) sepia(0.35) hue-rotate(148deg) saturate(1.4);
+      will-change: transform;
+      animation: smoothGrainFlow 16s linear infinite;
+    }
+
+    @keyframes smoothGrainFlow {
+      0%   { transform: translate3d(0px, 0px, 0); }
+      50%  { transform: translate3d(-90px, -60px, 0); }
+      100% { transform: translate3d(0px, 0px, 0); }
+    }
+
+    .terminal-window {
+      position: relative;
+      z-index: 1;
+      max-width: 960px;
+      margin: 0 auto;
+      background: color-mix(in srgb, var(--bg-terminal) 36%, transparent);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .terminal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      background: var(--bg-chrome);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .brand-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(255, 46, 76, 0.22), rgba(242, 74, 28, 0.14));
+      border: 1px solid rgba(242, 70, 30, 0.45);
+      color: #ff5c38;
+      font-weight: 700;
+      font-size: 0.85rem;
+      box-shadow: 0 0 12px rgba(242, 70, 30, 0.16);
+    }
+
+    .project-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .project-emblem {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: linear-gradient(145deg, rgba(255, 52, 72, 0.18), rgba(238, 76, 28, 0.10));
+      border: 1px solid rgba(242, 70, 30, 0.42);
+      color: #ff6238;
+      box-shadow: inset 0 0 10px rgba(255, 62, 30, 0.14);
+    }
+
+    .window-title {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-align: center;
+      flex: 1;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .ctrl-btn,
+    .ctrl-select {
+      font-family: inherit;
+      font-size: 0.78rem;
+      background: var(--bg-terminal);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 10px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .ctrl-btn:hover,
+    .ctrl-select:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+    }
+
+    .terminal-body {
+      padding: 28px 32px 36px;
+    }
+
+    .cmd-block {
+      margin-bottom: 34px;
+      scroll-margin-top: 72px;
+      border-radius: 8px;
+      transition: background-color 0.35s ease;
+    }
+
+    .cmd-block.flash-highlight {
+      background-color: var(--blue-soft);
+      box-shadow: 0 0 0 8px var(--blue-soft);
+    }
+
+    .prompt-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 0.94rem;
+      margin-bottom: 4px;
+    }
+
+    .prompt-user {
+      color: var(--prompt-user);
+      font-weight: 700;
+    }
+
+    .prompt-path {
+      color: var(--prompt-path);
+      font-weight: 600;
+    }
+
+    .prompt-cmd-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95rem;
+      color: var(--cmd-color);
+      margin-bottom: 14px;
+    }
+
+    .prompt-symbol {
+      color: var(--accent);
+      font-weight: 700;
+      user-select: none;
+    }
+
+    .section-heading {
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--prompt-user);
+      margin: 0 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-heading::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, var(--border-strong), transparent);
+    }
+
+    .ls-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      padding-left: 4px;
+    }
+
+    .ls-file {
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+      text-align: left;
+    }
+
+    .ls-file.txt {
+      color: var(--file-txt);
+    }
+
+    .ls-file.md {
+      color: var(--file-md);
+    }
+
+    .ls-file:hover,
+    .ls-file:focus-visible {
+      background: var(--bg-card);
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .output-area {
+      padding-left: 4px;
+    }
+
+    .typewriter-line {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 12px;
+      min-height: 2.6rem;
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+    }
+
+    .cursive-name {
+      font-family: "Dancing Script", "Segoe Script", "Brush Script MT", "Snell Roundhand", "Apple Chancery", cursive;
+      font-size: 2.25rem;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      margin-left: 0.25rem;
+      background: linear-gradient(95deg, #ff3b52 0%, #ff6b3d 55%, #ffd6cc 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 18px rgba(242, 70, 30, 0.28);
+      display: inline-block;
+      cursor: pointer;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), filter 0.28s ease;
+    }
+
+    .cursive-name:hover,
+    .cursive-name:focus-visible {
+      transform: translateY(-1px) scale(1.03);
+      filter: drop-shadow(0 0 12px rgba(255, 59, 82, 0.45));
+      outline: none;
+    }
+
+    .easter-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.72rem;
+      color: #ff6b7a;
+      background: rgba(255, 46, 76, 0.12);
+      border: 1px solid rgba(255, 46, 76, 0.32);
+      border-radius: 999px;
+      padding: 2px 9px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    .cursor {
+      display: inline-block;
+      color: var(--cursor);
+      font-weight: 700;
+      margin-left: 2px;
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      50.01%, 100% { opacity: 0; }
+    }
+
+    .bio-text {
+      color: var(--text-muted);
+      margin: 0 0 10px;
+      max-width: 78ch;
+      font-size: 0.94rem;
+    }
+
+    .bio-text strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    /* Smooth ChatGPT-style streaming domino About cards */
+    .about-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .about-domino-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .about-stream-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 3px solid rgba(220, 32, 48, 0.72);
+      border-radius: 10px;
+      padding: 15px 18px;
+      opacity: 1;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .about-stream-card.domino-hidden {
+      opacity: 0;
+      transform: translateY(14px) scale(0.985);
+      filter: blur(3px);
+      pointer-events: none;
+    }
+
+    .about-stream-card.domino-reveal {
+      animation: dominoGlide 0.62s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .about-stream-label {
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--prompt-user);
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .about-stream-meta {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-transform: none;
+      letter-spacing: 0;
+      font-weight: 500;
+    }
+
+    .about-stream-body {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      min-height: 1.7em;
+    }
+
+    .about-stream-body strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .stream-caret {
+      display: inline-block;
+      width: 7px;
+      height: 1em;
+      background: var(--prompt-user);
+      margin-left: 3px;
+      vertical-align: -2px;
+      border-radius: 2px;
+      box-shadow: 0 0 8px rgba(255, 46, 76, 0.75);
+      animation: blink 0.9s step-end infinite;
+    }
+
+    /* Standalone DSA Card */
+    .dsa-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .dsa-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .dsa-stat-badge {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--prompt-user);
+      background: var(--green-soft);
+      border: 1px solid rgba(255, 46, 76, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .dsa-platforms {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .platform-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-terminal);
+      color: var(--text-main);
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .platform-pill:hover {
+      border-color: var(--prompt-user);
+      color: var(--prompt-path);
+    }
+
+    .platform-tag {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .filter-pill {
+      font-family: inherit;
+      font-size: 0.8rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text-main);
+    }
+
+    .filter-pill.active {
+      background: var(--green-soft);
+      border-color: var(--prompt-user);
+      color: var(--prompt-user);
+      font-weight: 600;
+    }
+
+    .skills-groups {
+      display: grid;
+      gap: 14px;
+    }
+
+    .skill-group {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    .skill-group-title {
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 0 0 10px;
+      font-weight: 700;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-tag {
+      font-size: 0.83rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--bg-terminal);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+    }
+
+    .section-comment {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin: 0 0 16px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .project-card,
+    .skill-group,
+    .highlights-list li,
+    .domino-item,
+    .about-stream-card,
+    .dsa-card {
+      position: relative;
+      overflow: hidden;
+      will-change: transform, box-shadow;
+      transform: perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0) scale(1);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card > *,
+    .skill-group > *,
+    .highlights-list li > *,
+    .domino-item > *,
+    .about-stream-card > *,
+    .dsa-card > * {
+      position: relative;
+      z-index: 2;
+    }
+
+    .project-card {
+      cursor: pointer;
+    }
+
+    /* Subtle pure-red grainy wave inside hovered cards (native SVG red grain, zero blend/filter bugs) */
+    .project-card::before,
+    .skill-group::before,
+    .highlights-list li::before,
+    .domino-item::before,
+    .about-stream-card::before,
+    .dsa-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background-image:
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='r'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.95 0 0 0 0.08  0 0.08 0 0 0  0 0 0.12 0 0  0 0 0 0.34 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E"),
+        radial-gradient(
+          260px circle at var(--mx, 50%) var(--my, 50%),
+          rgba(220, 22, 42, 0.15) 0%,
+          rgba(165, 14, 30, 0.06) 46%,
+          transparent 74%
+        ),
+        radial-gradient(
+          90% 110% at 50% 50%,
+          rgba(215, 22, 40, 0.14) 0%,
+          rgba(160, 14, 28, 0.05) 42%,
+          transparent 70%
+        );
+      background-repeat: repeat, no-repeat, no-repeat;
+      background-size: 180px 180px, 100% 100%, 220% 220%;
+      background-position: 0px 0px, 0% 0%, 0% 50%;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 1;
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Subtle pure-red directional edge border on cursor side */
+    .project-card::after,
+    .skill-group::after,
+    .highlights-list li::after,
+    .domino-item::after,
+    .about-stream-card::after,
+    .dsa-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: radial-gradient(
+        230px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(232, 32, 52, 0.62),
+        rgba(180, 18, 36, 0.22) 46%,
+        transparent 76%
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask-composite: exclude;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 3;
+      transition: opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .project-card.is-tilting,
+    .skill-group.is-tilting,
+    .highlights-list li.is-tilting,
+    .domino-item.is-tilting,
+    .about-stream-card.is-tilting,
+    .dsa-card.is-tilting {
+      transition: transform 0.14s ease-out, border-color 0.4s ease, background-color 0.4s ease;
+      border-color: rgba(210, 28, 46, 0.42);
+      background: #130f12;
+      animation: crimsonWaveShadow 8s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+    }
+
+    .project-card.is-tilting::before,
+    .skill-group.is-tilting::before,
+    .highlights-list li.is-tilting::before,
+    .domino-item.is-tilting::before,
+    .about-stream-card.is-tilting::before,
+    .dsa-card.is-tilting::before {
+      opacity: 0.92;
+      animation: crimsonGrainWave 8.5s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+    }
+
+    .project-card.is-tilting::after,
+    .skill-group.is-tilting::after,
+    .highlights-list li.is-tilting::after,
+    .domino-item.is-tilting::after,
+    .about-stream-card.is-tilting::after,
+    .dsa-card.is-tilting::after {
+      opacity: 1;
+      animation: crimsonWaveBorder 8s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+    }
+
+    @keyframes crimsonGrainWave {
+      0% {
+        background-position: 0px 0px, 0% 0%, 0% 50%;
+        opacity: 0.72;
+      }
+      50% {
+        background-position: -48px -28px, 0% 0%, 100% 50%;
+        opacity: 1;
+      }
+      100% {
+        background-position: 0px 0px, 0% 0%, 0% 50%;
+        opacity: 0.72;
+      }
+    }
+
+    .card-footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .inspect-hint {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      opacity: 0.82;
+      transition: color 0.2s ease;
+    }
+
+    .project-card:hover .inspect-hint {
+      color: var(--prompt-path);
+    }
+
+    /* Smooth Eye-Soothing Project Domino Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 4, 6, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 14px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .process-modal {
+      width: 100%;
+      max-width: 760px;
+      max-height: 86vh;
+      background: var(--bg-terminal);
+      border: 1px solid rgba(238, 70, 32, 0.42);
+      border-radius: 14px;
+      box-shadow:
+        0 28px 84px rgba(0, 0, 0, 0.84),
+        0 0 32px rgba(232, 62, 26, 0.16);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transform: scale(0.96) translateY(12px);
+      transition: transform 0.52s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .modal-backdrop.open .process-modal {
+      transform: scale(1) translateY(0);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      background: var(--bg-chrome);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .modal-title-bar {
+      font-size: 0.96rem;
+      color: var(--text-main);
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .modal-subtitle {
+      font-size: 0.76rem;
+      color: var(--prompt-path);
+      margin-top: 2px;
+    }
+
+    .modal-header-btns {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .modal-body {
+      padding: 22px 24px;
+      overflow-y: auto;
+      font-size: 0.88rem;
+      line-height: 1.65;
+    }
+
+    .domino-stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    .domino-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 3px solid rgba(220, 32, 48, 0.75);
+      border-radius: 10px;
+      padding: 14px 16px;
+      opacity: 1;
+    }
+
+    .domino-item.domino-entering {
+      animation: dominoGlide 0.62s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+      animation-delay: calc(var(--step, 0) * 130ms);
+    }
+
+    @keyframes dominoGlide {
+      from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.985);
+        filter: blur(3px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    .domino-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #ff6b3d;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .domino-text {
+      color: var(--text-main);
+      margin: 0;
+      font-size: 0.87rem;
+    }
+
+    .domino-sublist {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--text-muted);
+    }
+
+    .domino-sublist li {
+      margin-bottom: 5px;
+    }
+
+    .domino-sublist li:last-child {
+      margin-bottom: 0;
+    }
+
+    .domino-sublist strong {
+      color: var(--text-main);
+    }
+
+    .modal-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 18px;
+      background: var(--bg-chrome);
+      border-top: 1px solid var(--border);
+    }
+
+    .modal-footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @keyframes crimsonWaveBorder {
+      0%, 100% { opacity: 0.46; }
+      50%      { opacity: 0.92; }
+    }
+
+    @keyframes crimsonWaveShadow {
+      0%, 100% {
+        box-shadow:
+          var(--sx, 0px) var(--sy, 0px) 12px rgba(205, 22, 40, 0.10),
+          0 0 8px rgba(175, 16, 32, 0.08);
+      }
+      50% {
+        box-shadow:
+          var(--sx, 0px) var(--sy, 0px) 18px rgba(220, 26, 46, 0.18),
+          0 0 12px rgba(190, 20, 38, 0.14);
+      }
+    }
+
+    .project-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .project-name {
+      margin: 0;
+      font-size: 1.05rem;
+      color: var(--prompt-path);
+      font-weight: 700;
+    }
+
+    .project-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .icon-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.78rem;
+      color: var(--text-main);
+      text-decoration: none;
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-terminal);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .icon-link:hover {
+      border-color: var(--prompt-user);
+      color: var(--prompt-user);
+    }
+
+    .project-desc {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--text-muted);
+    }
+
+    .project-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .stack-chip {
+      font-size: 0.74rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--prompt-path);
+    }
+
+    .details-toggle {
+      align-self: flex-start;
+      background: transparent;
+      border: none;
+      padding: 2px 0;
+      font-family: inherit;
+      font-size: 0.8rem;
+      color: var(--accent);
+      cursor: pointer;
+    }
+
+    .details-toggle:hover {
+      text-decoration: underline;
+    }
+
+    .project-metrics {
+      margin-top: 4px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.82rem;
+      color: var(--text-main);
+      display: none;
+    }
+
+    .project-metrics.open {
+      display: block;
+    }
+
+    .project-metrics ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .project-metrics li {
+      margin-bottom: 4px;
+      color: var(--text-muted);
+    }
+
+    .project-metrics li strong {
+      color: var(--text-main);
+    }
+
+    .highlights-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .highlights-list li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--prompt-user);
+      border-radius: 6px;
+      padding: 11px 14px;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    .highlights-list li strong {
+      color: var(--text-main);
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .contact-btn:hover {
+      border-color: var(--prompt-user);
+      background: var(--bg-card-hover);
+      color: var(--prompt-user);
+    }
+
+    .interactive-shell {
+      margin-top: 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    .shell-hints {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hint-chip {
+      font-family: inherit;
+      font-size: 0.78rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--prompt-path);
+      cursor: pointer;
+    }
+
+    .hint-chip:hover {
+      border-color: var(--prompt-path);
+    }
+
+    .shell-history {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .shell-entry {
+      font-size: 0.88rem;
+    }
+
+    .shell-entry-cmd {
+      color: var(--cmd-color);
+      margin-bottom: 4px;
+    }
+
+    .shell-entry-out {
+      color: var(--text-muted);
+      white-space: pre-wrap;
+      padding-left: 12px;
+      border-left: 2px solid var(--border);
+      margin: 0;
+    }
+
+    .shell-input-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .shell-input-row:focus-within {
+      border-color: var(--prompt-user);
+    }
+
+    .shell-input {
+      flex: 1;
+      min-width: 0;
+      background: transparent;
+      border: none;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .shell-run-btn {
+      font-family: inherit;
+      font-size: 0.8rem;
+      padding: 5px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--prompt-user);
+      background: var(--green-soft);
+      color: var(--prompt-user);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .shell-run-btn:hover {
+      background: var(--prompt-user);
+      color: var(--bg-terminal);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--bg-chrome);
+      color: var(--prompt-user);
+      border: 1px solid var(--prompt-user);
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 0.84rem;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 50;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom bright blue dot cursor (desktop / fine pointer devices) */
+    @media (hover: hover) and (pointer: fine) {
+      body,
+      body * {
+        cursor: none !important;
+      }
+
+      .cursor-dot,
+      .cursor-ring {
+        position: fixed;
+        top: 0;
+        left: 0;
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 9999;
+        opacity: 0;
+        will-change: transform, opacity;
+        transition: opacity 0.2s ease, width 0.2s ease, height 0.2s ease, margin 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+      }
+
+      .cursor-dot {
+        width: 4px;
+        height: 4px;
+        margin: -2px 0 0 -2px;
+        background: #60a5fa;
+        box-shadow:
+          0 0 8px rgba(59, 130, 246, 1),
+          0 0 14px rgba(96, 165, 250, 0.7);
+      }
+
+      .cursor-ring {
+        width: 16px;
+        height: 16px;
+        margin: -8px 0 0 -8px;
+        border: 1px solid rgba(96, 165, 250, 0.72);
+        box-shadow: 0 0 8px rgba(59, 130, 246, 0.35);
+      }
+
+      .cursor-dot.visible,
+      .cursor-ring.visible {
+        opacity: 1;
+      }
+
+      .cursor-dot.is-hover {
+        width: 5px;
+        height: 5px;
+        margin: -2.5px 0 0 -2.5px;
+        background: #93c5fd;
+      }
+
+      .cursor-ring.is-hover {
+        width: 22px;
+        height: 22px;
+        margin: -11px 0 0 -11px;
+        border-color: rgba(147, 197, 253, 0.92);
+      }
+
+      .cursor-dot.is-down {
+        width: 3px;
+        height: 3px;
+        margin: -1.5px 0 0 -1.5px;
+      }
+
+      .cursor-ring.is-down {
+        width: 13px;
+        height: 13px;
+        margin: -6.5px 0 0 -6.5px;
+      }
+
+      .duck-cursor {
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        z-index: 10001;
+        opacity: 0;
+        will-change: transform, opacity;
+        transition: opacity 0.25s ease;
+        filter: drop-shadow(0 0 4px rgba(255, 224, 54, 0.65));
+      }
+
+      .duck-cursor.visible {
+        opacity: 1;
+      }
+
+      .duck-mama {
+        width: 18px;
+        height: 18px;
+        margin: -9px 0 0 -9px;
+      }
+
+      .duckling-1 {
+        width: 12px;
+        height: 12px;
+        margin: -6px 0 0 -6px;
+      }
+
+      .duckling-2 {
+        width: 9.5px;
+        height: 9.5px;
+        margin: -4.75px 0 0 -4.75px;
+      }
+
+      .duckling-3 {
+        width: 7.5px;
+        height: 7.5px;
+        margin: -3.75px 0 0 -3.75px;
+      }
+
+      .duck-leg-l,
+      .duck-leg-r,
+      .duck-wing {
+        transform-box: fill-box;
+      }
+    }
+
+    @media (hover: none), (pointer: coarse) {
+      .cursor-dot,
+      .cursor-ring,
+      .duck-cursor {
+        display: none;
+      }
+    }
+
+    @media (max-width: 720px) {
+      body {
+        padding: 12px 10px 32px;
+      }
+
+      .terminal-body {
+        padding: 20px 16px 26px;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .typewriter-line {
+        font-size: 1.2rem;
+      }
+
+      .window-title {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="ambient-grain" aria-hidden="true"></div>
+  <main class="terminal-window" aria-label="Swayam Saini Portfolio">
+    <header class="terminal-header">
+      <div class="brand-mark">
+        <span class="brand-icon" aria-hidden="true">S</span>
+      </div>
+      <div class="window-title">Swayam Saini</div>
+      <div class="header-actions">
+        <label for="theme-select" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Theme</label>
+        <select id="theme-select" class="ctrl-select" aria-label="Terminal color theme">
+          <option value="crimson" selected>Red &amp; Black</option>
+          <option value="dark">Dark</option>
+          <option value="phosphor">Phosphor</option>
+          <option value="dracula">Dracula</option>
+        </select>
+        <button type="button" id="replay-btn" class="ctrl-btn">Replay</button>
+      </div>
+    </header>
+
+    <div class="terminal-body">
+      <!-- Navigation -->
+      <section class="cmd-block" id="sec-ls" style="margin-bottom:24px;">
+        <nav class="ls-grid" aria-label="Portfolio sections">
+          <button type="button" class="ls-file txt" data-target="sec-about">About</button>
+          <button type="button" class="ls-file md" data-target="sec-skills">Skills</button>
+          <button type="button" class="ls-file txt" data-target="sec-dsa">DSA</button>
+          <button type="button" class="ls-file md" data-target="sec-projects">Projects</button>
+          <button type="button" class="ls-file txt" data-target="sec-highlights">Highlights</button>
+          <button type="button" class="ls-file md" data-target="sec-contact">Contact</button>
+        </nav>
+      </section>
+
+      <!-- Hero (click cursive Swayam Saini. or About nav to unlock the hidden About view) -->
+      <section class="cmd-block" id="sec-about" style="margin-bottom:28px;">
+        <div class="output-area">
+          <h1 class="typewriter-line" style="margin-bottom:8px;">
+            <span id="typewriter-text"><span id="typewriter-prefix">Hi, I am </span><span id="typewriter-name" class="cursive-name" role="button" tabindex="0" aria-label="Open About Swayam Saini" title="Swayam Saini">Swayam Saini.</span></span><span class="cursor" aria-hidden="true">|</span>
+          </h1>
+          <p class="bio-text" style="margin-bottom:0;">
+            <strong>Backend / Systems &amp; AI/ML Engineer</strong> — building LLM inference engines, distributed databases, causal experimentation stacks, and neural-lexical crawlers from scratch.
+          </p>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="cmd-block" id="sec-skills">
+        <h2 class="section-heading">Skills</h2>
+        <div class="output-area">
+          <div class="filter-row" id="skill-filters" role="tablist" aria-label="Filter skills by category">
+            <button type="button" class="filter-pill active" data-category="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-pill" data-category="languages" role="tab" aria-selected="false">Languages</button>
+            <button type="button" class="filter-pill" data-category="aiml" role="tab" aria-selected="false">AI / ML &amp; Inference</button>
+            <button type="button" class="filter-pill" data-category="systems" role="tab" aria-selected="false">Distributed Systems</button>
+            <button type="button" class="filter-pill" data-category="data" role="tab" aria-selected="false">Data &amp; Experimentation</button>
+          </div>
+          <div class="skills-groups" id="skills-container"></div>
+        </div>
+      </section>
+
+      <!-- DSA & Competitive Programming -->
+      <section class="cmd-block" id="sec-dsa">
+        <h2 class="section-heading">DSA &amp; Problem Solving</h2>
+        <div class="output-area">
+          <article class="dsa-card" id="dsa-card">
+            <div class="dsa-header">
+              <div class="project-title-wrap">
+                <span class="project-emblem" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="6" cy="13" r="2.2"/><circle cx="18" cy="13" r="2.2"/><circle cx="4" cy="20" r="1.8"/><circle cx="10" cy="20" r="1.8"/><circle cx="18" cy="20" r="1.8"/><path d="M10.4 6.7L7.3 11.2"/><path d="M13.6 6.7L16.7 11.2"/><path d="M5.2 15.1L4.4 18.2"/><path d="M7.1 15L9.1 18.3"/><path d="M18 15.2v3"/></svg>
+                </span>
+                <div>
+                  <h3 class="project-name" style="margin:0;">Data Structures &amp; Algorithms</h3>
+                  <p class="project-desc" style="margin:4px 0 0;">Consistent algorithmic practice focused on optimal time/space complexity and systems problem-solving.</p>
+                </div>
+              </div>
+              <span class="dsa-stat-badge">500+ Problems Solved</span>
+            </div>
+            <div class="project-stack">
+              <span class="stack-chip">C++</span>
+              <span class="stack-chip">Graphs &amp; Trees</span>
+              <span class="stack-chip">Dynamic Programming</span>
+              <span class="stack-chip">Binary Search</span>
+              <span class="stack-chip">Greedy &amp; Data Structures</span>
+            </div>
+            <div class="dsa-platforms">
+              <a class="platform-pill" href="https://leetcode.com/u/bellwether/" target="_blank" rel="noopener noreferrer">
+                <span>LeetCode</span>
+                <span class="platform-tag">· @bellwether ↗</span>
+              </a>
+              <a class="platform-pill" href="https://codeforces.com/profile/justswayam0001" target="_blank" rel="noopener noreferrer">
+                <span>Codeforces</span>
+                <span class="platform-tag">· @justswayam0001 ↗</span>
+              </a>
+              <button type="button" class="platform-pill" data-dsa-platform="Algozenith">
+                <span>Algozenith</span>
+                <span class="platform-tag">· 500+ DSA track</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="cmd-block" id="sec-projects">
+        <h2 class="section-heading">Projects</h2>
+        <div class="output-area">
+          <p class="section-comment">Selected open-source systems and engineering builds</p>
+          <div class="projects-grid" id="projects-container"></div>
+        </div>
+      </section>
+
+      <!-- Highlights -->
+      <section class="cmd-block" id="sec-highlights">
+        <h2 class="section-heading">Highlights &amp; Benchmarks</h2>
+        <div class="output-area">
+          <ul class="highlights-list">
+            <li>
+              <strong>BanyanKV (v1.0.0):</strong> 12/12 <code>pytest</code> checks passing on Kaggle Tesla T4 x2—including exact token/logit match against Hugging Face <code>Qwen2.5-0.5B</code>—with <code>+7.15%</code> throughput and <code>-20.55%</code> TTFT p50 via Radix Tree-KV caching.
+            </li>
+            <li>
+              <strong>TardiDB:</strong> 23/23 Go tests passing across 7 packages; verified 2,694 linearizable operations across 30 seeded 5-node DST runs in 0.69s and 2,879 ops/sec (<code>p99 = 8.14ms</code>, 0 errors) under live Leader <code>SIGKILL</code>.
+            </li>
+            <li>
+              <strong>Wald:</strong> 63/63 dbt Core models and tests passing with full 3-route GMV reconciliation across 97,819 Olist orders (<code>R$ 13,221,498.11</code>) and <code>63.97%</code> CUPED variance reduction.
+            </li>
+            <li>
+              <strong>ARACHNE-Net:</strong> Hybrid neural-lexical scoring raised Pearson correlation from <code>0.380</code> (embedding-only) to <code>0.959</code>, achieving <code>90%</code> accuracy and <code>93%</code> SAVE precision.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="cmd-block" id="sec-contact">
+        <h2 class="section-heading">Contact</h2>
+        <div class="output-area">
+          <div class="contact-row">
+            <a class="contact-btn" href="https://github.com/swayamsaini" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              <span>github.com/swayamsaini</span>
+            </a>
+            <a class="contact-btn" href="https://swayamsaini.github.io/banyankv/" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span>BanyanKV Live Visualizer</span>
+            </a>
+            <a class="contact-btn" href="mailto:thisisswayam@gmail.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <span>thisisswayam@gmail.com</span>
+            </a>
+            <button type="button" id="copy-handle-btn" class="contact-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy @swayamsaini</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Console -->
+      <section class="interactive-shell" aria-label="Interactive console">
+        <h2 class="section-heading">Interactive Console</h2>
+        <div class="shell-hints">
+          <span>Try a command:</span>
+          <button type="button" class="hint-chip" data-cmd="help">help</button>
+          <button type="button" class="hint-chip" data-cmd="ls">ls</button>
+          <button type="button" class="hint-chip" data-cmd="neofetch">neofetch</button>
+          <button type="button" class="hint-chip" data-cmd="whoami">whoami</button>
+          <button type="button" class="hint-chip" data-cmd="clear">clear</button>
+        </div>
+        <div class="shell-history" id="shell-history" aria-live="polite"></div>
+        <form id="shell-form" class="shell-input-row" autocomplete="off">
+          <span class="prompt-symbol">›</span>
+          <input
+            type="text"
+            id="shell-input"
+            class="shell-input"
+            placeholder="Type 'help', 'ls', 'cat skills.md', or 'neofetch'..."
+            aria-label="Terminal command input"
+          />
+          <button type="submit" class="shell-run-btn">Run</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div id="process-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title-bar" aria-hidden="true">
+    <div class="process-modal">
+      <div class="modal-header">
+        <div class="modal-brand">
+          <div id="modal-project-icon" class="project-emblem" aria-hidden="true"></div>
+          <div style="min-width:0;">
+            <div id="modal-title-bar" class="modal-title-bar">Project Details</div>
+            <div id="modal-subtitle" class="modal-subtitle"></div>
+          </div>
+        </div>
+        <div class="modal-header-btns">
+          <button type="button" id="modal-rerun-btn" class="ctrl-btn">Replay</button>
+          <button type="button" id="modal-close-btn" class="ctrl-btn" aria-label="Close project details">✕ Close</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <div class="domino-stack" id="modal-stream"></div>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer-links" id="modal-footer-links"></div>
+        <span style="font-size:0.76rem;color:var(--text-muted);">Press Esc to close</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="about-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" aria-hidden="true">
+    <div class="process-modal">
+      <div class="modal-header">
+        <div class="modal-brand">
+          <div class="project-emblem" aria-hidden="true" style="font-weight:700;font-size:0.95rem;">S</div>
+          <div style="min-width:0;">
+            <div id="about-modal-title" class="modal-title-bar">About Swayam Saini <span id="about-easter-badge" class="easter-badge" style="display:none;">✦ Easter Egg</span></div>
+            <div class="modal-subtitle">Backend / Systems &amp; AI/ML Engineer · GCET AIML</div>
+          </div>
+        </div>
+        <div class="modal-header-btns">
+          <button type="button" id="about-replay-btn" class="ctrl-btn">Replay</button>
+          <button type="button" id="about-instant-btn" class="ctrl-btn">Show all</button>
+          <button type="button" id="about-close-btn" class="ctrl-btn" aria-label="Close about details">✕ Close</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="about-domino-grid" id="about-domino-grid" aria-live="polite"></div>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer-links">
+          <a class="icon-link" href="https://github.com/swayamsaini" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="icon-link" href="mailto:thisisswayam@gmail.com">thisisswayam@gmail.com</a>
+        </div>
+        <span style="font-size:0.76rem;color:var(--text-muted);">Press Esc to close</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+  <div id="duck-mama" class="duck-cursor duck-mama" aria-hidden="true"><svg viewBox="0 0 36 36" width="100%" height="100%" aria-hidden="true"><g class="duck-leg-l" style="transform-origin:14px 25px;"><path d="M14 25v6m0 0h3.5m-3.5 0l-1.5 1" stroke="#ff7a00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><g class="duck-leg-r" style="transform-origin:18px 25px;"><path d="M18 25v6m0 0h3.5m-3.5 0l-1.5 1" stroke="#ff9500" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><ellipse cx="15" cy="20.5" rx="9.5" ry="6.6" fill="#ffe135"/><path d="M5.5 18.5c-2.2-1.6-2.7-3.6-1-4.1 1.6-.3 3.2 1 4.2 2.6Z" fill="#ffd000"/><circle cx="22.2" cy="11.8" r="5.6" fill="#ffe135"/><path d="M27.3 11c2.6.2 4.2 1.1 4.2 2 0 1-1.7 1.6-4.2 1.6Z" fill="#ff8000"/><circle cx="23.9" cy="10.6" r="1.2" fill="#111"/><circle cx="24.25" cy="10.25" r="0.4" fill="#fff"/><path class="duck-wing" style="transform-origin:14px 19px;" d="M10.5 19.2c3.2-1.4 7.2-.8 8.8 1.5-2.6 2.2-6.8 2.2-8.8-1.5Z" fill="#facc15" stroke="#eab308" stroke-width="0.9"/></svg></div>
+  <div id="duckling-1" class="duck-cursor duckling-1" aria-hidden="true"><svg viewBox="0 0 36 36" width="100%" height="100%" aria-hidden="true"><g class="duck-leg-l" style="transform-origin:14px 25px;"><path d="M14 25v6m0 0h3.5m-3.5 0l-1.5 1" stroke="#ff7a00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><g class="duck-leg-r" style="transform-origin:18px 25px;"><path d="M18 25v6m0 0h3.5m-3.5 0l-1.5 1" stroke="#ff9500" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><ellipse cx="15" cy="20.5" rx="9.5" ry="6.6" fill="#ffe135"/><path d="M5.5 18.5c-2.2-1.6-2.7-3.6-1-4.1 1.6-.3 3.2 1 4.2 2.6Z" fill="#ffd000"/><circle cx="22.2" cy="11.8" r="5.6" fill="#ffe135"/><path d="M27.3 11c2.6.2 4.2 1.1 4.2 2 0 1-1.7 1.6-4.2 1.6Z" fill="#ff8000"/><circle cx="23.9" cy="10.6" r="1.2" fill="#111"/><circle cx="24.25" cy="10.25" r="0.4" fill="#fff"/><path class="duck-wing" style="transform-origin:14px 19px;" d="M10.5 19.2c3.2-1.4 7.2-.8 8.8 1.5-2.6 2.2-6.8 2.2-8.8-1.5Z" fill="#facc15" stroke="#eab308" stroke-width="0.9"/></svg></div>
+  <div id="duckling-2" class="duck-cursor duckling-2" aria-hidden="true"><svg viewBox="0 0 36 36" width="100%" height="100%" aria-hidden="true"><g class="duck-leg-l" style="transform-origin:14px 25px;"><path d="M14 25v6m0 0h3.5m-3.5 0l-1.5 1" stroke="#ff7a00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><g class="duck-leg-r" style="transform-origin:18px 25px;"><path d="M18 25v6m0 0h3.5m-3.5 0l-1.5 1" stroke="#ff9500" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><ellipse cx="15" cy="20.5" rx="9.5" ry="6.6" fill="#ffe135"/><path d="M5.5 18.5c-2.2-1.6-2.7-3.6-1-4.1 1.6-.3 3.2 1 4.2 2.6Z" fill="#ffd000"/><circle cx="22.2" cy="11.8" r="5.6" fill="#ffe135"/><path d="M27.3 11c2.6.2 4.2 1.1 4.2 2 0 1-1.7 1.6-4.2 1.6Z" fill="#ff8000"/><circle cx="23.9" cy="10.6" r="1.2" fill="#111"/><circle cx="24.25" cy="10.25" r="0.4" fill="#fff"/><path class="duck-wing" style="transform-origin:14px 19px;" d="M10.5 19.2c3.2-1.4 7.2-.8 8.8 1.5-2.6 2.2-6.8 2.2-8.8-1.5Z" fill="#facc15" stroke="#eab308" stroke-width="0.9"/></svg></div>
+  <div id="duckling-3" class="duck-cursor duckling-3" aria-hidden="true"><svg viewBox="0 0 36 36" width="100%" height="100%" aria-hidden="true"><g class="duck-leg-l" style="transform-origin:14px 25px;"><path d="M14 25v6m0 0h3.5m-3.5 0l-1.5 1" stroke="#ff7a00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><g class="duck-leg-r" style="transform-origin:18px 25px;"><path d="M18 25v6m0 0h3.5m-3.5 0l-1.5 1" stroke="#ff9500" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><ellipse cx="15" cy="20.5" rx="9.5" ry="6.6" fill="#ffe135"/><path d="M5.5 18.5c-2.2-1.6-2.7-3.6-1-4.1 1.6-.3 3.2 1 4.2 2.6Z" fill="#ffd000"/><circle cx="22.2" cy="11.8" r="5.6" fill="#ffe135"/><path d="M27.3 11c2.6.2 4.2 1.1 4.2 2 0 1-1.7 1.6-4.2 1.6Z" fill="#ff8000"/><circle cx="23.9" cy="10.6" r="1.2" fill="#111"/><circle cx="24.25" cy="10.25" r="0.4" fill="#fff"/><path class="duck-wing" style="transform-origin:14px 19px;" d="M10.5 19.2c3.2-1.4 7.2-.8 8.8 1.5-2.6 2.2-6.8 2.2-8.8-1.5Z" fill="#facc15" stroke="#eab308" stroke-width="0.9"/></svg></div>
+
+  <script>
+    (function () {
+      const SKILL_GROUPS = [
+        {
+          id: "languages",
+          title: "Languages",
+          items: ["C++", "Go", "C", "Python", "SQL", "JavaScript", "HTML / CSS"]
+        },
+        {
+          id: "aiml",
+          title: "AI / ML & LLM Inference",
+          items: [
+            "PyTorch",
+            "Hugging Face Transformers",
+            "Qwen2.5",
+            "Paged KV Cache (CoW)",
+            "Radix Tree-KV",
+            "Speculative Decoding",
+            "Sentence-Transformers (all-MiniLM-L6-v2)",
+            "Cross-Encoders (ms-marco-MiniLM-L-6-v2)",
+            "BM25Okapi",
+            "RAG",
+            "LangChain",
+            "Vector Search"
+          ]
+        },
+        {
+          id: "systems",
+          title: "Distributed Systems & Backend",
+          items: [
+            "Linux",
+            "Concurrency",
+            "Raft Consensus",
+            "Multi-Raft Sharding",
+            "LSM-Tree",
+            "B+ Trees & WAL",
+            "Percolator MVCC 2PC",
+            "gRPC",
+            "Deterministic Simulation Testing (DST)",
+            "Linearizability Checking",
+            "TLA+",
+            "Protobuf",
+            "FastAPI",
+            "Uvicorn",
+            "WebSockets"
+          ]
+        },
+        {
+          id: "data",
+          title: "Databases, Data & Experimentation",
+          items: [
+            "DuckDB",
+            "MySQL",
+            "Redis",
+            "MongoDB",
+            "dbt Core 1.12",
+            "NumPy",
+            "pandas",
+            "SciPy",
+            "statsmodels",
+            "CUPED Variance Reduction",
+            "Sequential Testing (mSPRT)",
+            "Causal Inference & DiD",
+            "Streamlit",
+            "Git",
+            "CI"
+          ]
+        }
+      ];
+
+      const PROJECTS = [
+        {
+          id: "banyankv",
+          name: "BanyanKV",
+          desc: "From-scratch pure-PyTorch Mini LLM Inference Engine targeting Qwen/Qwen2.5-0.5B with 16-token Paged KV Cache + CoW, Continuous Batching, Radix Tree-KV prefix caching, and lossless Speculative Decoding.",
+          stack: ["PyTorch", "Qwen2.5", "Paged KV", "Radix Tree-KV", "Speculative Decoding"],
+          github: "https://github.com/swayamsaini/banyankv",
+          demo: "https://swayamsaini.github.io/banyankv/",
+          metrics: [
+            "<strong>Exactness:</strong> 12/12 pytest passing on Kaggle Tesla T4 x2, including exact match vs Hugging Face Qwen2.5-0.5B.",
+            "<strong>Best-of-8 Throughput:</strong> 26.52 ± 0.73 tok/s (+7.15% over 24.75 ± 1.18 tok/s without Radix).",
+            "<strong>Latency:</strong> TTFT p50 reduced to 177.02 ms (-20.55%); E2E p99 reduced to 10,020.75 ms (-9.06%)."
+          ]
+        },
+        {
+          id: "tardidb",
+          name: "TardiDB",
+          desc: "Zero-dependency Go distributed Key-Value store featuring a custom LSM-Tree, deterministic Raft, Multi-Raft sharding, Percolator MVCC 2PC, 64-bit seeded DST linearizability checker, and a TLA+ specification.",
+          stack: ["Go", "Raft", "LSM-Tree", "MVCC 2PC", "DST", "TLA+", "Protobuf"],
+          github: "https://github.com/swayamsaini/tardidb",
+          demo: "",
+          metrics: [
+            "<strong>Verification:</strong> 23/23 Go tests pass across 7 packages; 2,694 linearizable ops across 30 seeded 5-node DST runs in 0.69s.",
+            "<strong>Chaos Benchmark:</strong> 1,000 Puts at 2,879 ops/sec with 0 errors (p50=0.00ms, p99=8.14ms, p999=10.37ms) under live Leader SIGKILL.",
+            "<strong>Storage Engine:</strong> Measured 2.83ms (fsync) vs 9.53μs (NoSync) write latency (297x gap); 3-node TCP cluster verified in 0.40s."
+          ]
+        },
+        {
+          id: "wald",
+          name: "Wald",
+          desc: "Experimentation and Causal Impact Platform powered by DuckDB, dbt Core 1.12, a custom statistical/causal engine (expkit), and a 6-page Streamlit interface.",
+          stack: ["DuckDB", "dbt Core", "Python", "CUPED", "DiD", "Streamlit"],
+          github: "https://github.com/swayamsaini/wald",
+          demo: "",
+          metrics: [
+            "<strong>Data Integrity:</strong> 63 dbt models/tests passing with full 3-route GMV reconciliation (R$ 13,221,498.11 across 97,819 Olist orders).",
+            "<strong>Experimentation:</strong> 626 eligible sellers (T=328, C=298), SRM PASS (p = 0.2305), CUPED variance reduction of 63.97% (achieved MDE 24.99%).",
+            "<strong>Causal Impact:</strong> 2018 Truckers' Strike DiD measured +0.31 extra delivery days on interstate orders."
+          ]
+        },
+        {
+          id: "arachne",
+          name: "ARACHNE-Net",
+          desc: "Adaptive Relevance-Aware Crawling via Hybrid Neural and Lexical Evaluation—FastAPI + WebSocket crawler combining semantic embeddings, BM25Okapi, positional priors, and optional Cross-Encoder reranking.",
+          stack: ["FastAPI", "WebSockets", "all-MiniLM-L6-v2", "BM25Okapi", "Cross-Encoder"],
+          github: "https://github.com/swayamsaini/ARACHNE-Net-Adaptive-Relevance-Aware-Crawling-via-Hybrid-Neural-and-Lexical-Evaluation",
+          demo: "",
+          metrics: [
+            "<strong>Scoring Formula:</strong> Depth-bounded BFS (max depth 3, link cap 20) with 60% semantic, 25% BM25Okapi, 15% positional + sigmoid normalization.",
+            "<strong>Correlation:</strong> Pearson r = 0.959 (Hybrid) vs 0.380 (Embedding-only).",
+            "<strong>Classification:</strong> Optimal 0.40 threshold achieves 90% accuracy, 93% SAVE precision, and 83% PRUNE recall."
+          ]
+        }
+      ];
+
+      const FILES = {
+        "about-me.txt":
+          "Hi, I am Swayam Saini.\nBackend / Systems & AI/ML Engineer focused on LLM inference engines (BanyanKV), distributed databases (TardiDB), causal experimentation platforms (Wald), and hybrid neural-lexical crawling (ARACHNE-Net).",
+        "skills.md":
+          "Languages: Python, Go, SQL, JavaScript, HTML/CSS\nAI/ML: PyTorch, Hugging Face Transformers, Qwen2.5, Paged KV Cache, Radix Tree-KV, Speculative Decoding, Sentence-Transformers, Cross-Encoders, BM25Okapi\nSystems: Raft, Multi-Raft, LSM-Tree, Percolator MVCC 2PC, DST, TLA+, Protobuf, FastAPI, Uvicorn, WebSockets\nData: DuckDB, dbt Core 1.12, CUPED, SPRT, DiD, Streamlit, Git",
+        "personal-projects.md":
+          "1. BanyanKV   -> https://github.com/swayamsaini/banyankv (Live: https://swayamsaini.github.io/banyankv/)\n2. TardiDB    -> https://github.com/swayamsaini/tardidb\n3. Wald       -> https://github.com/swayamsaini/wald\n4. ARACHNE-Net-> https://github.com/swayamsaini/ARACHNE-Net-Adaptive-Relevance-Aware-Crawling-via-Hybrid-Neural-and-Lexical-Evaluation",
+        "highlights-and-benchmarks.txt":
+          "- BanyanKV v1.0.0: 12/12 pytest passing, +7.15% tok/s, -20.55% TTFT p50 on Tesla T4 x2\n- TardiDB: 23/23 Go tests passing, 2,694 linearizable DST ops in 0.69s, 2,879 ops/sec under live SIGKILL\n- Wald: 63/63 dbt models/tests passing, 63.97% CUPED variance reduction across 97,819 orders\n- ARACHNE-Net: Pearson r = 0.959 vs 0.380 embedding-only, 90% accuracy",
+        "contact-me.md":
+          "Email: thisisswayam@gmail.com\nGitHub: https://github.com/swayamsaini\nLeetCode: https://leetcode.com/u/bellwether/\nCodeforces: https://codeforces.com/profile/justswayam0001\nLive Visualizer: https://swayamsaini.github.io/banyankv/"
+      };
+
+      const expandedProjects = {};
+      let activeSkillCategory = "all";
+      let typingTimer = null;
+      const commandHistory = [];
+      let historyIndex = -1;
+
+      const typewriterPrefixEl = document.getElementById("typewriter-prefix");
+      const typewriterNameEl = document.getElementById("typewriter-name");
+      const skillsContainer = document.getElementById("skills-container");
+      const projectsContainer = document.getElementById("projects-container");
+      const skillFilters = document.getElementById("skill-filters");
+      const themeSelect = document.getElementById("theme-select");
+      const replayBtn = document.getElementById("replay-btn");
+      const copyHandleBtn = document.getElementById("copy-handle-btn");
+      const shellForm = document.getElementById("shell-form");
+      const shellInput = document.getElementById("shell-input");
+      const shellHistory = document.getElementById("shell-history");
+      const toastEl = document.getElementById("toast");
+
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove("show");
+        }, 2200);
+      }
+
+      function runTypewriter(prefix, name) {
+        if (typingTimer) clearInterval(typingTimer);
+        typewriterPrefixEl.textContent = "";
+        typewriterNameEl.textContent = "";
+        const full = prefix + name;
+        let idx = 0;
+        typingTimer = setInterval(() => {
+          idx += 1;
+          if (idx <= prefix.length) {
+            typewriterPrefixEl.textContent = prefix.slice(0, idx);
+          } else {
+            typewriterPrefixEl.textContent = prefix;
+            typewriterNameEl.textContent = name.slice(0, idx - prefix.length);
+          }
+          if (idx >= full.length) {
+            clearInterval(typingTimer);
+            typingTimer = null;
+          }
+        }, 55);
+      }
+
+      function renderSkills() {
+        const groups =
+          activeSkillCategory === "all"
+            ? SKILL_GROUPS
+            : SKILL_GROUPS.filter((g) => g.id === activeSkillCategory);
+
+        skillsContainer.innerHTML = groups
+          .map(
+            (group) => `
+            <div class="skill-group">
+              <div class="skill-group-title">${group.title}</div>
+              <div class="skill-tags">
+                ${group.items.map((item) => `<span class="skill-tag">${item}</span>`).join("")}
+              </div>
+            </div>
+          `
+          )
+          .join("");
+      }
+
+      function renderProjects() {
+        projectsContainer.innerHTML = PROJECTS.map((p) => {
+          const isOpen = Boolean(expandedProjects[p.id]);
+          return `
+            <article class="project-card" data-project-id="${p.id}">
+              <div>
+                <div class="project-top">
+                  <div class="project-title-wrap">
+                    <span class="project-emblem" aria-hidden="true">${PROJECT_ICONS[p.id] || ""}</span>
+                    <h2 class="project-name">${p.name}</h2>
+                  </div>
+                  <div class="project-links">
+                    <a class="icon-link" href="${p.github}" target="_blank" rel="noopener noreferrer" aria-label="${p.name} on GitHub">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                      <span>GitHub</span>
+                    </a>
+                    ${
+                      p.demo
+                        ? `<a class="icon-link" href="${p.demo}" target="_blank" rel="noopener noreferrer" aria-label="${p.name} Live Demo">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            <span>Demo</span>
+                          </a>`
+                        : ""
+                    }
+                  </div>
+                </div>
+                <p class="project-desc" style="margin-top:8px;">${p.desc}</p>
+              </div>
+              <div>
+                <div class="project-stack" style="margin-bottom:10px;">
+                  ${p.stack.map((s) => `<span class="stack-chip">${s}</span>`).join("")}
+                </div>
+                <div class="card-footer-row">
+                  <button type="button" class="details-toggle" data-toggle-project="${p.id}" aria-expanded="${isOpen}">
+                    ${isOpen ? "▾ Hide verified benchmarks" : "▸ View verified benchmarks"}
+                  </button>
+                  <span class="inspect-hint">Click card to inspect →</span>
+                </div>
+                <div class="project-metrics ${isOpen ? "open" : ""}">
+                  <ul>
+                    ${p.metrics.map((m) => `<li>${m}</li>`).join("")}
+                  </ul>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      function applyTheme(themeName) {
+        document.documentElement.setAttribute("data-theme", themeName);
+        themeSelect.value = themeName;
+        try {
+          localStorage.setItem("swayam_terminal_theme_v2", themeName);
+        } catch (err) {
+          // Ignore storage errors in sandboxed contexts
+        }
+      }
+
+      function appendShellOutput(cmd, output) {
+        const entry = document.createElement("div");
+        entry.className = "shell-entry";
+
+        const cmdLine = document.createElement("div");
+        cmdLine.className = "shell-entry-cmd";
+        cmdLine.textContent = "› " + cmd;
+
+        const outPre = document.createElement("pre");
+        outPre.className = "shell-entry-out";
+        outPre.textContent = output;
+
+        entry.appendChild(cmdLine);
+        entry.appendChild(outPre);
+        shellHistory.appendChild(entry);
+      }
+
+      function executeShellCommand(rawCmd) {
+        const trimmed = rawCmd.trim();
+        if (!trimmed) return;
+
+        commandHistory.push(trimmed);
+        historyIndex = commandHistory.length;
+
+        const parts = trimmed.split(/\s+/);
+        const cmd = parts[0].toLowerCase();
+        const arg = parts.slice(1).join(" ");
+
+        if (cmd === "clear") {
+          shellHistory.innerHTML = "";
+          return;
+        }
+
+        if (cmd === "help") {
+          appendShellOutput(
+            trimmed,
+            "Available commands:\n" +
+              "  ls                      List portfolio files\n" +
+              "  cat <filename>          Print file contents (e.g. cat about-me.txt)\n" +
+              "  whoami                  Show user summary\n" +
+              "  neofetch                Display system & stack overview\n" +
+              "  theme <crimson|dark|phosphor|dracula>  Switch terminal color theme\n" +
+              "  clear                   Clear shell output"
+          );
+          return;
+        }
+
+        if (cmd === "ls") {
+          appendShellOutput(trimmed, Object.keys(FILES).join("   "));
+          return;
+        }
+
+        if (cmd === "whoami") {
+          appendShellOutput(
+            trimmed,
+            "swayamsaini — Backend/Systems & AI/ML Engineer (BanyanKV, TardiDB, Wald, ARACHNE-Net)"
+          );
+          return;
+        }
+
+        if (cmd === "neofetch") {
+          appendShellOutput(
+            trimmed,
+            "Swayam Saini\n" +
+              "------------\n" +
+              "Focus    : Backend / Distributed Systems & AI/ML Engineering\n" +
+              "Projects : BanyanKV, TardiDB, Wald, ARACHNE-Net\n" +
+              "Stack    : Python, Go, PyTorch, DuckDB, dbt, FastAPI, Raft, TLA+\n" +
+              "GitHub   : https://github.com/swayamsaini"
+          );
+          return;
+        }
+
+        if (cmd === "theme") {
+          const valid = ["crimson", "dark", "phosphor", "dracula"];
+          if (valid.includes(arg.toLowerCase())) {
+            applyTheme(arg.toLowerCase());
+            appendShellOutput(trimmed, "Theme switched to '" + arg.toLowerCase() + "'.");
+          } else {
+            appendShellOutput(trimmed, "Usage: theme <crimson|dark|phosphor|dracula>");
+          }
+          return;
+        }
+
+        if (cmd === "cat") {
+          if (!arg) {
+            appendShellOutput(trimmed, "Usage: cat <filename>  (try 'ls' to see files)");
+            return;
+          }
+          if (Object.prototype.hasOwnProperty.call(FILES, arg)) {
+            appendShellOutput(trimmed, FILES[arg]);
+          } else {
+            appendShellOutput(trimmed, "cat: " + arg + ": No such file or directory");
+          }
+          return;
+        }
+
+        appendShellOutput(trimmed, "bash: " + cmd + ": command not found. Type 'help' for available commands.");
+      }
+
+      // Navigation buttons (About opens the hidden domino About view; others scroll smoothly)
+      document.querySelectorAll(".ls-file").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.getAttribute("data-target");
+          if (targetId === "sec-about") {
+            openAboutModal(false);
+            return;
+          }
+          const section = document.getElementById(targetId);
+          if (section) {
+            section.scrollIntoView({ behavior: "smooth", block: "start" });
+            section.classList.add("flash-highlight");
+            setTimeout(() => section.classList.remove("flash-highlight"), 900);
+          }
+        });
+      });
+
+      // Skill filter pills
+      skillFilters.addEventListener("click", (e) => {
+        const pill = e.target.closest(".filter-pill");
+        if (!pill) return;
+        activeSkillCategory = pill.getAttribute("data-category") || "all";
+        skillFilters.querySelectorAll(".filter-pill").forEach((p) => {
+          const active = p === pill;
+          p.classList.toggle("active", active);
+          p.setAttribute("aria-selected", String(active));
+        });
+        renderSkills();
+      });
+
+      const PROJECT_ICONS = {
+        // Banyan Tree icon (broad canopy, trunk, aerial hanging roots)
+        banyankv: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M6 12c-2.2 0-3.5-1.5-3.5-3.2 0-1.6 1.2-2.9 2.8-3.1C6 3.9 8.7 2.5 12 2.5s6 1.4 6.7 3.2c1.6.2 2.8 1.5 2.8 3.1 0 1.7-1.3 3.2-3.5 3.2Z"/><path d="M7.5 12v5.5"/><path d="M16.5 12v5.5"/><path d="M9.8 12v3.5"/><path d="M14.2 12v3.5"/><path d="M9 21h6"/></svg>`,
+        // Tardigrade / Resilient Distributed Node Shield icon
+        tardidb: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="12" rx="6"/><path d="M9 6v12"/><path d="M15 6v12"/><path d="M6 18l-1.5 2.5"/><path d="M10 18l-.5 2.5"/><path d="M14 18l.5 2.5"/><path d="M18 18l1.5 2.5"/><circle cx="7" cy="11" r="0.8" fill="currentColor"/></svg>`,
+        // Wald Sequential Decision / Causal Curve icon
+        wald: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M3 4v16"/><path d="M5 10l14-4" stroke-dasharray="2.5 2.5"/><path d="M5 17l14-4" stroke-dasharray="2.5 2.5"/><path d="M5 15l4-2 3 1.5 4-4.5 3-1"/></svg>`,
+        // ARACHNE-Net Spiderweb / Hybrid Neural Graph icon
+        arachne: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5v19"/><path d="M2.5 12h19"/><path d="M5.3 5.3l13.4 13.4"/><path d="M18.7 5.3L5.3 18.7"/></svg>`
+      };
+
+      const PROJECT_DETAILS = {
+        banyankv: {
+          subtitle: "Pure-PyTorch Mini LLM Inference Engine · Qwen/Qwen2.5-0.5B",
+          cards: [
+            {
+              label: "Why the Name — BanyanKV",
+              text: "Named after the banyan tree: one shared root trunk branching outward into many independent trajectories—mirroring how the Radix Tree-KV prefix cache shares a single prompt root across parallel reasoning branches without duplicating KV memory."
+            },
+            {
+              label: "Overview",
+              text: "Built from scratch in pure PyTorch (v1.0.0) to implement modern LLM serving primitives end-to-end and benchmark them on real GPU hardware."
+            },
+            {
+              label: "Architecture",
+              bullets: [
+                "<strong>Phases 0–1:</strong> Scratch Qwen2 decoder paired with a 16-token Paged KV Cache and Copy-on-Write (CoW).",
+                "<strong>Phases 2–3:</strong> Iteration-level Continuous Batching with LIFO preemption and a Radix Tree-KV prefix cache with LRU eviction.",
+                "<strong>Phases 4–5:</strong> Lossless Speculative Decoding with cross-boundary KV rollback and CUDA-synced benchmarking."
+              ]
+            },
+            {
+              label: "Verified Kaggle Tesla T4 x2 Benchmarks",
+              bullets: [
+                "<strong>Exactness:</strong> 12/12 pytest checks passing in 40.60s, including exact match against Hugging Face Qwen2.5-0.5B.",
+                "<strong>Throughput (Best-of-8 FP16):</strong> 26.52 ± 0.73 tok/s (+7.15% over 24.75 ± 1.18 tok/s without Radix).",
+                "<strong>Latency:</strong> TTFT p50 lowered to 177.02 ms (-20.55%) and E2E p99 lowered to 10,020.75 ms (-9.06%)."
+              ]
+            }
+          ]
+        },
+        tardidb: {
+          subtitle: "Zero-Dependency Go Distributed Key-Value Store",
+          cards: [
+            {
+              label: "Why the Name — TardiDB",
+              text: "Named after the tardigrade (\"water bear\"), renowned for surviving extreme environments—capturing the database's fault-tolerant resilience under network partitions, deterministic chaos simulation, and live leader SIGKILL crashes without losing committed data."
+            },
+            {
+              label: "Overview",
+              text: "A zero-dependency distributed Key-Value store engineered in Go from the storage engine up through consensus, sharding, transactions, and formal verification."
+            },
+            {
+              label: "Architecture",
+              bullets: [
+                "<strong>Core Engine:</strong> Custom LSM-Tree (pkg/storage), pure deterministic Raft (pkg/raft), and deduplicated KV state machine (pkg/kv).",
+                "<strong>Sharding &amp; Transactions:</strong> Multi-Raft sharding (pkg/shard), Percolator MVCC 2PC (pkg/txn), Protobuf (proto/kvraft.proto), and TLA+ specification (tla/RaftKV.tla).",
+                "<strong>Simulation &amp; Telemetry:</strong> 64-bit seeded Deterministic Simulation Testing with a P-compositionality linearizability checker (pkg/sim) plus real 3-node TCP server (pkg/server)."
+              ]
+            },
+            {
+              label: "Verified Benchmarks &amp; Tests",
+              bullets: [
+                "<strong>Suite &amp; DST:</strong> 23/23 Go tests pass across 7 packages; 2,694 linearizable ops verified across 30 seeded 5-node DST runs in 0.69s.",
+                "<strong>Live Chaos:</strong> 1,000 Puts at 2,879 ops/sec with 0 errors (p50=0.00ms, p99=8.14ms, p999=10.37ms) under live Leader SIGKILL.",
+                "<strong>Storage &amp; Cluster:</strong> Measured 2.83ms (fsync) vs 9.53μs (NoSync, 297x gap); 3-node TCP cluster verified in 0.40s."
+              ]
+            }
+          ]
+        },
+        wald: {
+          subtitle: "Experimentation & Causal Impact Platform · DuckDB + dbt Core",
+          cards: [
+            {
+              label: "Why the Name — Wald",
+              text: "Named after Abraham Wald, the statistician who pioneered Sequential Probability Ratio Testing (SPRT) and famously exposed WWII aircraft survivorship bias—reflecting the platform's commitment to statistical rigor and causal truth over naive metrics."
+            },
+            {
+              label: "Overview",
+              text: "An end-to-end experimentation and causal inference platform uniting a reconciled analytical warehouse with variance reduction, sequential diagnostics, and quasi-experimental analysis."
+            },
+            {
+              label: "Architecture",
+              bullets: [
+                "<strong>Data Layer:</strong> DuckDB + dbt Core 1.12 (wald_warehouse) with 63 models and automated data quality tests passing.",
+                "<strong>Statistical Engine:</strong> Custom src/expkit and src/expkit/causal modules (5/5 pytest passing) powering a 6-page Streamlit app."
+              ]
+            },
+            {
+              label: "Verified Olist Results",
+              bullets: [
+                "<strong>GMV Reconciliation:</strong> 3-route reconciliation verified at R$ 13,221,498.11 across 97,819 orders.",
+                "<strong>Experimentation:</strong> 626 eligible sellers (T=328, C=298), SRM PASS (p = 0.2305), CUPED variance reduction of 63.97% (achieved MDE 24.99%), estimate -R$ 18.27 (95% CI [-R$ 292.44, +R$ 255.90], p = 0.896).",
+                "<strong>Causal DiD:</strong> 2018 Truckers' Strike analysis measured +0.31 extra delivery days on interstate orders."
+              ]
+            }
+          ]
+        },
+        arachne: {
+          subtitle: "Adaptive Relevance-Aware Hybrid Neural & Lexical Crawler",
+          cards: [
+            {
+              label: "Why the Name — ARACHNE-Net",
+              text: "Inspired by Arachne, the mythological master weaver, and short for Adaptive Relevance-Aware Crawling via Hybrid Neural and Lexical Evaluation—capturing how the crawler selectively weaves through web graphs by scoring and pruning branches in real time."
+            },
+            {
+              label: "Overview",
+              text: "A real-time adaptive web crawler that fuses dense semantic embeddings with lexical scoring to stay on-topic and prune irrelevant branches during traversal."
+            },
+            {
+              label: "Architecture",
+              bullets: [
+                "<strong>Runtime:</strong> FastAPI + Uvicorn + live WebSocket (/ws) driving depth-bounded BFS (collections.deque, max depth 3, link cap 20).",
+                "<strong>Hybrid Scorer:</strong> all-MiniLM-L6-v2 (60%) + BM25Okapi (25%) + Positional prior (15%) with sigmoid normalization and optional ms-marco-MiniLM-L-6-v2 Cross-Encoder."
+              ]
+            },
+            {
+              label: "Verified Evaluation Metrics",
+              bullets: [
+                "<strong>Correlation Lift:</strong> Pearson r = 0.959 (Hybrid) compared to 0.380 (Embedding-only).",
+                "<strong>Classification:</strong> Optimal 0.40 threshold delivers 90% accuracy, 93% SAVE precision, and 83% PRUNE recall (balanced 50/30/20 predicts 89%)."
+              ]
+            }
+          ]
+        }
+      };
+
+      const modalBackdrop = document.getElementById("process-modal-backdrop");
+      const modalProjectIcon = document.getElementById("modal-project-icon");
+      const modalTitleBar = document.getElementById("modal-title-bar");
+      const modalSubtitle = document.getElementById("modal-subtitle");
+      const modalStream = document.getElementById("modal-stream");
+      const modalFooterLinks = document.getElementById("modal-footer-links");
+      const modalCloseBtn = document.getElementById("modal-close-btn");
+      const modalRerunBtn = document.getElementById("modal-rerun-btn");
+
+      let activeModalProject = null;
+
+      function renderProjectDomino(project) {
+        const detail = PROJECT_DETAILS[project.id];
+        if (!detail) return;
+
+        modalProjectIcon.innerHTML = PROJECT_ICONS[project.id] || "";
+        modalTitleBar.textContent = project.name;
+        modalSubtitle.textContent = detail.subtitle;
+        modalStream.innerHTML = "";
+
+        modalFooterLinks.innerHTML =
+          `<a class="icon-link" href="${project.github}" target="_blank" rel="noopener noreferrer">Open on GitHub ↗</a>` +
+          (project.demo
+            ? `<a class="icon-link" href="${project.demo}" target="_blank" rel="noopener noreferrer">Live Visualizer ↗</a>`
+            : "");
+
+        // Stack domino block first, followed by each detail block in a gentle staggered cascade
+        const blocks = [
+          ...detail.cards.map((c) => ({
+            label: c.label,
+            html: c.text
+              ? `<p class="domino-text">${c.text}</p>`
+              : `<ul class="domino-sublist">${c.bullets.map((b) => `<li>${b}</li>`).join("")}</ul>`
+          })),
+          {
+            label: "Tech Stack",
+            html: `<div class="project-stack">${project.stack.map((s) => `<span class="stack-chip">${s}</span>`).join("")}</div>`
+          }
+        ];
+
+        blocks.forEach((b, idx) => {
+          const el = document.createElement("div");
+          el.className = "domino-item domino-entering";
+          el.style.setProperty("--step", String(idx));
+          el.innerHTML = `<div class="domino-label">${b.label}</div>${b.html}`;
+          const clearEnter = () => el.classList.remove("domino-entering");
+          el.addEventListener("animationend", clearEnter, { once: true });
+          setTimeout(clearEnter, 750 + idx * 140);
+          modalStream.appendChild(el);
+        });
+        bindAllGlowCards();
+      }
+
+      function openProjectModal(projectId) {
+        const project = PROJECTS.find((p) => p.id === projectId);
+        if (!project) return;
+        activeModalProject = project;
+        modalBackdrop.classList.add("open");
+        modalBackdrop.setAttribute("aria-hidden", "false");
+        renderProjectDomino(project);
+      }
+
+      function closeProjectModal() {
+        modalBackdrop.classList.remove("open");
+        modalBackdrop.setAttribute("aria-hidden", "true");
+        activeModalProject = null;
+      }
+
+      modalCloseBtn.addEventListener("click", closeProjectModal);
+      modalBackdrop.addEventListener("click", (e) => {
+        if (e.target === modalBackdrop) closeProjectModal();
+      });
+      modalRerunBtn.addEventListener("click", () => {
+        if (activeModalProject) renderProjectDomino(activeModalProject);
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          if (modalBackdrop.classList.contains("open")) closeProjectModal();
+          if (aboutModalBackdrop.classList.contains("open")) closeAboutModal();
+        }
+      });
+
+      // Project card click -> open enlarged terminal inspector; inline toggle still works independently
+      projectsContainer.addEventListener("click", (e) => {
+        if (e.target.closest("a")) return;
+        const btn = e.target.closest("[data-toggle-project]");
+        if (btn) {
+          e.stopPropagation();
+          const pid = btn.getAttribute("data-toggle-project");
+          expandedProjects[pid] = !expandedProjects[pid];
+          renderProjects();
+          return;
+        }
+        const card = e.target.closest(".project-card");
+        if (card) {
+          const pid = card.getAttribute("data-project-id");
+          openProjectModal(pid);
+        }
+      });
+
+      // Theme selector
+      themeSelect.addEventListener("change", () => {
+        applyTheme(themeSelect.value);
+      });
+
+      // Smooth ChatGPT-style domino streaming About section
+      const ABOUT_BLOCKS = [
+        {
+          label: "Profile",
+          meta: "Backend / Systems & AI/ML",
+          text: "I'm a Backend, Systems, and AI/ML Engineer focused on building core infrastructure from scratch—from pure-PyTorch LLM inference engines and deterministic Raft key-value stores to causal experimentation platforms and hybrid neural-lexical web crawlers."
+        },
+        {
+          label: "Education & Coursework",
+          meta: "Nov 2022 – Jun 2027",
+          text: "Bachelors in Artificial Intelligence and Machine Learning at Galgotias College of Engineering and Technology, India. Grounded in Algorithms, Operating Systems, Computer Networks, Database Management Systems, Computer Organisation & Architecture, OOP, Software Engineering, and Computer Graphics."
+        },
+        {
+          label: "Mentorship, Teaching & Community",
+          meta: "30+ Students Mentored · 2 Hackathons",
+          text: "Mentored and personally taught 30 students since my second year with tailored explanations for complex CS concepts, authored technical breakdowns on algorithms and systems mechanics, facilitated first-year mentorship discussion rounds, served as a core coordinator for the college cultural fest, and built rapid prototypes across two major hackathons."
+        }
+      ];
+
+      const aboutModalBackdrop = document.getElementById("about-modal-backdrop");
+      const aboutEasterBadge = document.getElementById("about-easter-badge");
+      const aboutReplayBtn = document.getElementById("about-replay-btn");
+      const aboutCloseBtn = document.getElementById("about-close-btn");
+      const aboutDominoGrid = document.getElementById("about-domino-grid");
+      const aboutInstantBtn = document.getElementById("about-instant-btn");
+      let aboutStreamTimers = [];
+
+      function clearAboutTimers() {
+        aboutStreamTimers.forEach((id) => clearTimeout(id));
+        aboutStreamTimers = [];
+      }
+
+      function runAboutDominoStream(instant) {
+        clearAboutTimers();
+        aboutDominoGrid.innerHTML = "";
+
+        const cardRefs = ABOUT_BLOCKS.map((block) => {
+          const card = document.createElement("div");
+          card.className = "about-stream-card" + (instant ? "" : " domino-hidden");
+          card.innerHTML =
+            `<div class="about-stream-label"><span>${block.label}</span><span class="about-stream-meta">${block.meta}</span></div>` +
+            `<p class="about-stream-body"></p>`;
+          aboutDominoGrid.appendChild(card);
+          return { card, body: card.querySelector(".about-stream-body"), text: block.text };
+        });
+
+        bindAllGlowCards();
+
+        if (instant) {
+          cardRefs.forEach((ref) => {
+            ref.body.textContent = ref.text;
+          });
+          return;
+        }
+
+        function streamCard(idx) {
+          if (idx >= cardRefs.length) return;
+          const ref = cardRefs[idx];
+          ref.card.classList.remove("domino-hidden");
+          ref.card.classList.add("domino-reveal");
+          const finishReveal = () => ref.card.classList.remove("domino-reveal");
+          ref.card.addEventListener("animationend", finishReveal, { once: true });
+          aboutStreamTimers.push(setTimeout(finishReveal, 700));
+
+          const words = ref.text.split(" ");
+          let w = 0;
+          const textNode = document.createTextNode("");
+          const caret = document.createElement("span");
+          caret.className = "stream-caret";
+          caret.setAttribute("aria-hidden", "true");
+          ref.body.appendChild(textNode);
+          ref.body.appendChild(caret);
+
+          function stepWord() {
+            if (w < words.length) {
+              textNode.textContent += (w === 0 ? "" : " ") + words[w];
+              w += 1;
+              aboutStreamTimers.push(setTimeout(stepWord, 28));
+            } else {
+              caret.remove();
+              aboutStreamTimers.push(setTimeout(() => streamCard(idx + 1), 220));
+            }
+          }
+
+          aboutStreamTimers.push(setTimeout(stepWord, 180));
+        }
+
+        // Start domino streaming gently as the modal glides open
+        aboutStreamTimers.push(setTimeout(() => streamCard(0), 220));
+      }
+
+      let setDuckCursorMode = function () {};
+
+      function openAboutModal(fromEasterEgg) {
+        aboutEasterBadge.style.display = fromEasterEgg ? "inline-flex" : "none";
+        aboutModalBackdrop.classList.add("open");
+        aboutModalBackdrop.setAttribute("aria-hidden", "false");
+        setDuckCursorMode(true);
+        runAboutDominoStream(false);
+      }
+
+      function closeAboutModal() {
+        clearAboutTimers();
+        aboutModalBackdrop.classList.remove("open");
+        aboutModalBackdrop.setAttribute("aria-hidden", "true");
+        setDuckCursorMode(false);
+      }
+
+      // Easter egg trigger: clicking the cursive "Swayam Saini."
+      typewriterNameEl.addEventListener("click", () => {
+        openAboutModal(true);
+      });
+      typewriterNameEl.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openAboutModal(true);
+        }
+      });
+
+      aboutCloseBtn.addEventListener("click", closeAboutModal);
+      aboutModalBackdrop.addEventListener("click", (e) => {
+        if (e.target === aboutModalBackdrop) closeAboutModal();
+      });
+      aboutReplayBtn.addEventListener("click", () => {
+        runAboutDominoStream(false);
+      });
+      aboutInstantBtn.addEventListener("click", () => {
+        runAboutDominoStream(true);
+      });
+
+      document.querySelectorAll("[data-dsa-platform]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const name = btn.getAttribute("data-dsa-platform");
+          showToast(name + " profile link will be added here soon.");
+        });
+      });
+
+      // Replay hero typewriter
+      replayBtn.addEventListener("click", () => {
+        const aboutSec = document.getElementById("sec-about");
+        if (aboutSec) aboutSec.scrollIntoView({ behavior: "smooth", block: "start" });
+        runTypewriter("Hi, I am ", "Swayam Saini.");
+      });
+
+      // Copy GitHub handle
+      copyHandleBtn.addEventListener("click", () => {
+        const text = "https://github.com/swayamsaini";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard
+            .writeText(text)
+            .then(() => showToast("Copied github.com/swayamsaini"))
+            .catch(() => fallbackCopy(text));
+        } else {
+          fallbackCopy(text);
+        }
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast("Copied github.com/swayamsaini");
+        } catch (err) {
+          showToast("GitHub: github.com/swayamsaini");
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Quick command hint chips
+      document.querySelectorAll(".hint-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          const cmd = chip.getAttribute("data-cmd") || "";
+          executeShellCommand(cmd);
+          shellInput.focus();
+        });
+      });
+
+      // Interactive shell form & keyboard shortcuts
+      shellForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        executeShellCommand(shellInput.value);
+        shellInput.value = "";
+      });
+
+      shellInput.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowUp") {
+          e.preventDefault();
+          if (historyIndex > 0) {
+            historyIndex -= 1;
+            shellInput.value = commandHistory[historyIndex];
+          }
+        } else if (e.key === "ArrowDown") {
+          e.preventDefault();
+          if (historyIndex < commandHistory.length - 1) {
+            historyIndex += 1;
+            shellInput.value = commandHistory[historyIndex];
+          } else {
+            historyIndex = commandHistory.length;
+            shellInput.value = "";
+          }
+        } else if (e.key === "Tab") {
+          e.preventDefault();
+          const val = shellInput.value;
+          if (val.startsWith("cat ")) {
+            const partial = val.slice(4);
+            const match = Object.keys(FILES).find((f) => f.startsWith(partial));
+            if (match) shellInput.value = "cat " + match;
+          }
+        }
+      });
+
+      // Initialize saved theme, content, and opening typewriter effect
+      try {
+        const savedTheme = localStorage.getItem("swayam_terminal_theme_v2");
+        if (savedTheme && ["crimson", "dark", "phosphor", "dracula"].includes(savedTheme)) {
+          applyTheme(savedTheme);
+        }
+      } catch (err) {
+        // Ignore storage errors
+      }
+
+      function attachTiltGlow(card) {
+        if (!card || card.dataset.tiltBound === "1") return;
+        card.dataset.tiltBound = "1";
+
+        const maxTiltX = 6.5;
+        const maxTiltY = 8.5;
+
+        card.addEventListener("mouseenter", () => {
+          card.classList.remove("domino-entering", "domino-reveal");
+          card.classList.add("is-tilting");
+        });
+
+        card.addEventListener("mousemove", (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const nx = (x / rect.width) * 2 - 1;   // -1 (left) to +1 (right)
+          const ny = (y / rect.height) * 2 - 1;  // -1 (top) to +1 (bottom)
+
+          const rotY = (nx * maxTiltY).toFixed(2);
+          const rotX = (-ny * maxTiltX).toFixed(2);
+          const sx = (nx * 14).toFixed(1) + "px";
+          const sy = (ny * 10).toFixed(1) + "px";
+          const isx = (-nx * 12).toFixed(1) + "px";
+          const isy = (-ny * 8).toFixed(1) + "px";
+
+          card.classList.add("is-tilting");
+          card.style.setProperty("--mx", x.toFixed(1) + "px");
+          card.style.setProperty("--my", y.toFixed(1) + "px");
+          card.style.setProperty("--sx", sx);
+          card.style.setProperty("--sy", sy);
+          card.style.setProperty("--isx", isx);
+          card.style.setProperty("--isy", isy);
+          card.style.transform =
+            `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-4px) scale(1.014)`;
+        });
+
+        card.addEventListener("mouseleave", () => {
+          card.classList.remove("is-tilting");
+          card.style.transform =
+            "perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0) scale(1)";
+        });
+      }
+
+      function bindAllGlowCards() {
+        document
+          .querySelectorAll(".project-card, .skill-group, .highlights-list li, .domino-item, .about-stream-card, .dsa-card")
+          .forEach(attachTiltGlow);
+      }
+
+      const origRenderSkills = renderSkills;
+      renderSkills = function () {
+        origRenderSkills();
+        bindAllGlowCards();
+      };
+
+      const origRenderProjects = renderProjects;
+      renderProjects = function () {
+        origRenderProjects();
+        bindAllGlowCards();
+      };
+
+      // Custom bright blue dot cursor + Easter egg bright yellow mama duck & 3 mini ducklings in About modal
+      (function initBlueCursor() {
+        const dot = document.getElementById("cursor-dot");
+        const ring = document.getElementById("cursor-ring");
+        const duckEls = [
+          document.getElementById("duck-mama"),
+          document.getElementById("duckling-1"),
+          document.getElementById("duckling-2"),
+          document.getElementById("duckling-3")
+        ];
+        if (!dot || !ring || duckEls.some((el) => !el)) return;
+        if (!window.matchMedia || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+        let targetX = -100;
+        let targetY = -100;
+        let ringX = -100;
+        let ringY = -100;
+        let visible = false;
+        let duckMode = false;
+        let rafId = null;
+
+        const spacings = [0, 18, 13, 10];
+        const eases = [0.34, 0.23, 0.20, 0.17];
+        const strideMult = [0.34, 0.48, 0.58, 0.70]; // tinier ducklings take faster little steps!
+        const ducks = duckEls.map((el, i) => ({
+          el,
+          legL: el.querySelector(".duck-leg-l"),
+          legR: el.querySelector(".duck-leg-r"),
+          wing: el.querySelector(".duck-wing"),
+          x: -100 - i * 18,
+          y: -100,
+          facing: 1,
+          stride: i * 1.4,
+          smoothSpeed: 0,
+          phase: i * 1.15
+        }));
+
+        function syncVisibility() {
+          if (!visible) {
+            dot.classList.remove("visible");
+            ring.classList.remove("visible");
+            ducks.forEach((d) => d.el.classList.remove("visible"));
+            return;
+          }
+          dot.classList.toggle("visible", !duckMode);
+          ring.classList.toggle("visible", !duckMode);
+          ducks.forEach((d) => d.el.classList.toggle("visible", duckMode));
+        }
+
+        setDuckCursorMode = function (enabled) {
+          duckMode = Boolean(enabled);
+          if (duckMode && visible) {
+            ducks.forEach((d, i) => {
+              d.x = targetX - i * 18;
+              d.y = targetY + i * 2;
+              d.facing = 1;
+            });
+          }
+          syncVisibility();
+        };
+
+        function animateCursor(now) {
+          ringX += (targetX - ringX) * 0.18;
+          ringY += (targetY - ringY) * 0.18;
+          ring.style.transform = `translate3d(${ringX.toFixed(1)}px, ${ringY.toFixed(1)}px, 0)`;
+
+          if (duckMode && visible) {
+            const t = (now || 0) * 0.005;
+            ducks.forEach((d, i) => {
+              let destX = targetX;
+              let destY = targetY;
+
+              if (i > 0) {
+                const leader = ducks[i - 1];
+                const dx = leader.x - d.x;
+                const dy = leader.y - d.y;
+                const dist = Math.hypot(dx, dy) || 0.001;
+                const gap = spacings[i];
+                if (dist > gap) {
+                  destX = leader.x - (dx / dist) * gap;
+                  destY = leader.y - (dy / dist) * gap;
+                } else {
+                  destX = d.x;
+                  destY = d.y;
+                }
+              }
+
+              const moveX = (destX - d.x) * eases[i];
+              const moveY = (destY - d.y) * eases[i];
+              d.x += moveX;
+              d.y += moveY;
+
+              const rawSpeed = Math.hypot(moveX, moveY);
+              d.smoothSpeed += (rawSpeed - d.smoothSpeed) * 0.22;
+
+              if (Math.abs(moveX) > 0.18) {
+                d.facing = moveX >= 0 ? 1 : -1;
+              }
+
+              // Speed-reactive gait: idle breath -> slow walk -> brisk waddle -> full sprint with flapping wings
+              const sp = d.smoothSpeed;
+              const moving = sp > 0.14;
+              if (moving) {
+                d.stride += Math.min(1.6, sp * strideMult[i] + 0.12);
+              }
+
+              const intensity = Math.min(1, sp / 4.5);
+              const legSwing = moving ? Math.sin(d.stride) * (18 + intensity * 30) : 0;
+              const wingFlap = sp > 1.6 ? Math.sin(d.stride * 1.45) * (14 + intensity * 26) : (moving ? Math.sin(d.stride) * 6 : 0);
+              const forwardLean = moving ? Math.min(14, sp * 1.8) : 0;
+              const waddleTilt = moving ? Math.sin(d.stride) * (3 + intensity * 5) : 0;
+              const strideHop = moving
+                ? Math.abs(Math.sin(d.stride)) * -(1.2 + intensity * 2.8)
+                : Math.sin(t + d.phase) * 0.65;
+
+              if (d.legL) d.legL.style.transform = `rotate(${legSwing.toFixed(1)}deg)`;
+              if (d.legR) d.legR.style.transform = `rotate(${(-legSwing).toFixed(1)}deg)`;
+              if (d.wing) d.wing.style.transform = `rotate(${(-wingFlap).toFixed(1)}deg)`;
+
+              d.el.style.transform =
+                `translate3d(${d.x.toFixed(1)}px, ${(d.y + strideHop).toFixed(1)}px, 0) scaleX(${d.facing}) rotate(${(forwardLean + waddleTilt).toFixed(1)}deg)`;
+            });
+          }
+
+          rafId = requestAnimationFrame(animateCursor);
+        }
+
+        document.addEventListener("mousemove", (e) => {
+          targetX = e.clientX;
+          targetY = e.clientY;
+          dot.style.transform = `translate3d(${targetX}px, ${targetY}px, 0)`;
+          if (!visible) {
+            ringX = targetX;
+            ringY = targetY;
+            ducks.forEach((d, i) => {
+              d.x = targetX - i * 18;
+              d.y = targetY;
+            });
+            visible = true;
+            syncVisibility();
+            if (!rafId) rafId = requestAnimationFrame(animateCursor);
+          }
+          const interactive = e.target && e.target.closest("a, button, select, input, .project-card, .cursive-name");
+          dot.classList.toggle("is-hover", Boolean(interactive));
+          ring.classList.toggle("is-hover", Boolean(interactive));
+        });
+
+        document.addEventListener("mousedown", () => {
+          dot.classList.add("is-down");
+          ring.classList.add("is-down");
+        });
+
+        document.addEventListener("mouseup", () => {
+          dot.classList.remove("is-down");
+          ring.classList.remove("is-down");
+        });
+
+        document.documentElement.addEventListener("mouseleave", () => {
+          visible = false;
+          syncVisibility();
+        });
+      })();
+
+      renderSkills();
+      renderProjects();
+      bindAllGlowCards();
+      runTypewriter("Hi, I am ", "Swayam Saini.");
+    })();
+  </script>
+</body>
+</html>
