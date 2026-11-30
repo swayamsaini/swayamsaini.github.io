@@ -23,26 +23,26 @@
   <style>
     :root,
     [data-theme="crimson"] {
-      --bg-outer: #050506;
-      --bg-terminal: #0a0a0c;
-      --bg-chrome: #121216;
-      --bg-card: #111014;
-      --bg-card-hover: #1b1115;
-      --border: rgba(255, 255, 255, 0.075);
-      --border-strong: #6e1c28;
-      --text-main: #f4f1f2;
-      --text-muted: #a69a9d;
-      --prompt-user: #ff2e4c;
-      --prompt-path: #ff6b7a;
+      --bg-outer: #0b0c0e;
+      --bg-terminal: #111215;
+      --bg-chrome: #131417;
+      --bg-card: #17181c;
+      --bg-card-hover: #1c1d22;
+      --border: rgba(255, 255, 255, 0.07);
+      --border-strong: rgba(255, 255, 255, 0.14);
+      --text-main: #ececef;
+      --text-muted: #9a9ba2;
+      --prompt-user: #8ab4f8;
+      --prompt-path: #aac7fa;
       --cmd-color: #ffffff;
-      --accent: #e53935;
-      --accent-soft: rgba(255, 46, 76, 0.16);
-      --green-soft: rgba(255, 46, 76, 0.16);
-      --blue-soft: rgba(255, 77, 106, 0.14);
-      --file-txt: #ff949f;
-      --file-md: #ff3b52;
-      --cursor: #ff2e4c;
-      --shadow: 0 24px 64px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 46, 76, 0.08);
+      --accent: #8ab4f8;
+      --accent-soft: rgba(138, 180, 248, 0.12);
+      --green-soft: rgba(138, 180, 248, 0.12);
+      --blue-soft: rgba(138, 180, 248, 0.10);
+      --file-txt: #c9d4e8;
+      --file-md: #8ab4f8;
+      --cursor: #8ab4f8;
+      --shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
     }
 
 
@@ -210,8 +210,8 @@
       width: 100%;
       transform: scaleX(0);
       transform-origin: 0 50%;
-      background: linear-gradient(90deg, #b91c1c 0%, #ff2e4c 65%, #ff6b7a 100%);
-      box-shadow: 0 0 10px rgba(255, 46, 76, 0.85);
+      background: linear-gradient(90deg, #5b7fc4 0%, #8ab4f8 65%, #aac7fa 100%);
+      box-shadow: 0 0 10px rgba(138, 180, 248, 0.85);
       pointer-events: none;
       transition: transform 0.08s linear;
     }
@@ -238,7 +238,7 @@
       height: 42px;
       border-radius: 50%;
       background: transparent;
-      border: 1px solid rgba(255, 59, 92, 0.24);
+      border: 1px solid rgba(138, 180, 248, 0.24);
       box-shadow: none;
       overflow: visible;
       transition: border-color 0.9s ease, background-color 0.9s ease;
@@ -289,8 +289,8 @@
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: #ff2e4c;
-      box-shadow: 0 0 8px rgba(255, 46, 76, 0.95);
+      background: #8ab4f8;
+      box-shadow: 0 0 8px rgba(138, 180, 248, 0.95);
       animation: liveBeacon 2.2s ease-in-out infinite;
     }
 
@@ -314,7 +314,7 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      background: linear-gradient(145deg, rgba(255, 52, 72, 0.18), rgba(238, 76, 28, 0.10));
+      background: linear-gradient(145deg, rgba(138, 180, 248, 0.18), rgba(238, 76, 28, 0.10));
       border: 1px solid rgba(242, 70, 30, 0.42);
       color: #ff6238;
       box-shadow: inset 0 0 10px rgba(255, 62, 30, 0.14);
@@ -464,11 +464,11 @@
     .ls-file:focus-visible {
       background: transparent;
       border: none;
-      color: #ff6b81;
+      color: #aac7fa;
       transform: scale(1.07);
       text-shadow:
-        0 0 10px rgba(255, 59, 92, 0.46),
-        0 0 22px rgba(255, 46, 76, 0.22);
+        0 0 10px rgba(138, 180, 248, 0.46),
+        0 0 22px rgba(138, 180, 248, 0.22);
       outline: none;
     }
 
@@ -588,9 +588,9 @@
       align-items: center;
       gap: 5px;
       font-size: 0.72rem;
-      color: #ff6b7a;
-      background: rgba(255, 46, 76, 0.12);
-      border: 1px solid rgba(255, 46, 76, 0.32);
+      color: #aac7fa;
+      background: rgba(138, 180, 248, 0.12);
+      border: 1px solid rgba(138, 180, 248, 0.32);
       border-radius: 999px;
       padding: 2px 9px;
       margin-left: 8px;
@@ -634,7 +634,7 @@
       height: 13px;
       display: block;
       image-rendering: pixelated;
-      filter: drop-shadow(0 0 5px rgba(255, 59, 107, 0.7)) drop-shadow(0 0 11px rgba(255, 46, 99, 0.36));
+      filter: drop-shadow(0 0 5px rgba(138, 180, 248, 0.7)) drop-shadow(0 0 11px rgba(138, 180, 248, 0.36));
       animation: pixelHeartGlow 3.6s ease-in-out infinite;
     }
 
@@ -657,8 +657,8 @@
     }
 
     .crawler-trigger:hover {
-      color: #fda4af;
-      text-shadow: 0 0 10px rgba(255, 59, 92, 0.28);
+      color: #c3d6fb;
+      text-shadow: 0 0 10px rgba(138, 180, 248, 0.28);
     }
 
     .tiny-spiral-spider {
@@ -918,7 +918,7 @@
     .about-stream-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
-      border-left: 3px solid rgba(220, 32, 48, 0.72);
+      border-left: 3px solid rgba(138, 180, 248, 0.72);
       border-radius: 10px;
       padding: 15px 18px;
       opacity: 1;
@@ -978,7 +978,7 @@
       margin-left: 3px;
       vertical-align: -2px;
       border-radius: 2px;
-      box-shadow: 0 0 8px rgba(255, 46, 76, 0.75);
+      box-shadow: 0 0 8px rgba(138, 180, 248, 0.75);
       animation: blink 0.9s step-end infinite;
     }
 
@@ -1005,7 +1005,7 @@
       font-weight: 700;
       color: var(--prompt-user);
       background: var(--green-soft);
-      border: 1px solid rgba(255, 46, 76, 0.35);
+      border: 1px solid rgba(138, 180, 248, 0.35);
       padding: 5px 12px;
       border-radius: 999px;
       white-space: nowrap;
@@ -1072,10 +1072,10 @@
 
     .filter-pill:hover {
       transform: scale(1.07);
-      color: #ff6b81;
+      color: #aac7fa;
       text-shadow:
-        0 0 10px rgba(255, 59, 92, 0.46),
-        0 0 22px rgba(255, 46, 76, 0.22);
+        0 0 10px rgba(138, 180, 248, 0.46),
+        0 0 22px rgba(138, 180, 248, 0.22);
     }
 
     .filter-pill.active {
@@ -1084,8 +1084,8 @@
       color: var(--prompt-user);
       font-weight: 600;
       text-shadow:
-        0 0 10px rgba(255, 59, 92, 0.34),
-        0 0 20px rgba(255, 46, 76, 0.16);
+        0 0 10px rgba(138, 180, 248, 0.34),
+        0 0 20px rgba(138, 180, 248, 0.16);
     }
 
     /* Sticky horizontal scroll-driven Skills runway */
@@ -1113,8 +1113,8 @@
     .skills-runway-fill {
       height: 100%;
       width: 0%;
-      background: linear-gradient(90deg, rgba(185, 28, 28, 0.7) 0%, #ff2e4c 65%, #fda4af 100%);
-      box-shadow: 0 0 10px rgba(255, 46, 76, 0.55);
+      background: linear-gradient(90deg, rgba(138, 180, 248, 0.7) 0%, #8ab4f8 65%, #c3d6fb 100%);
+      box-shadow: 0 0 10px rgba(138, 180, 248, 0.55);
       border-radius: 999px;
       will-change: width;
     }
@@ -1143,10 +1143,10 @@
     }
 
     .skills-groups .skill-group.is-skill-focused {
-      border-color: rgba(244, 63, 94, 0.44);
+      border-color: rgba(138, 180, 248, 0.44);
       box-shadow:
         0 20px 44px rgba(0, 0, 0, 0.58),
-        0 0 24px rgba(225, 29, 72, 0.14);
+        0 0 24px rgba(138, 180, 248, 0.14);
     }
 
     /* Phones: same pinned "scroll down = slide sideways, then continue" runway as desktop,
@@ -1259,7 +1259,7 @@
     }
 
     .projects-canvas-viewport:focus-visible {
-      border-color: rgba(244, 63, 94, 0.55);
+      border-color: rgba(138, 180, 248, 0.55);
     }
 
     .projects-canvas-viewport.is-panning {
@@ -1282,7 +1282,7 @@
       transform-origin: 0 0;
       transform: translate3d(0px, 0px, 0) scale(1);
       will-change: transform;
-      transition: transform 1.35s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: transform 1s cubic-bezier(0.25, 1, 0.5, 1);   /* long, soft landing */
     }
 
     .projects-canvas-world {
@@ -1307,21 +1307,21 @@
 
     .canvas-wire {
       fill: none;
-      stroke: rgba(244, 63, 94, 0.22);
+      stroke: rgba(138, 180, 248, 0.22);
       stroke-width: 1.4;
       stroke-dasharray: 5 6;
       stroke-linecap: round;
     }
 
     .canvas-wire-dot {
-      fill: rgba(251, 113, 133, 0.55);
+      fill: rgba(138, 180, 248, 0.55);
     }
 
     .canvas-node {
       position: absolute;
       top: 0;
       left: 0;
-      width: 318px;
+      width: 340px;
       opacity: 1;
       filter: blur(0px);
       z-index: 2;
@@ -1332,36 +1332,49 @@
 
     .canvas-wires-svg {
       opacity: 1;
-      filter: blur(0px);
-      transition:
-        opacity 1.05s cubic-bezier(0.22, 1, 0.36, 1),
-        filter 1.05s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1);
     }
 
     /* Cinematic depth-of-field bokeh when camera lens zooms into a project card */
-    .projects-canvas-viewport.lens-zoomed .canvas-wires-svg {
-      opacity: 0.14;
-      filter: blur(4px);
+    /* Depth-of-field blur behind the focused card.
+       Instead of animating blur() on every card (which froze the page), one frosted layer
+       sits between the other cards and the focused one, and only its OPACITY animates:
+       a smooth cross-fade from sharp to soft-focus, cheap enough to stay fluid. */
+    .canvas-lens-blur {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100px;
+      height: 100px;   /* sized from JS to exactly cover the visible board (huge layers get dropped) */
+      z-index: 900000;   /* above every card, even ones raised by dragging */
+      pointer-events: none;
+      opacity: 0;
+      background: rgba(15, 16, 19, 0.12);
+      -webkit-backdrop-filter: blur(9px) saturate(0.9);
+      backdrop-filter: blur(9px) saturate(0.9);
+      visibility: hidden;   /* fully off (no GPU cost) when not zoomed */
+      transition: opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1), visibility 0s linear 0.9s;
     }
-
-    .projects-canvas-viewport.lens-zoomed .canvas-node:not(.is-lens-target) {
-      filter: blur(5px);
-      opacity: 0.22;
-    }
-
-    .canvas-node.is-lens-target {
-      z-index: 32;
+    .projects-canvas-viewport.lens-zoomed .canvas-lens-blur {
       opacity: 1;
-      filter: blur(0px);
+      visibility: visible;
+      transition: opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1), visibility 0s linear 0s;
+    }
+    .projects-canvas-viewport.lens-zoomed .canvas-wires-svg { opacity: 0.35; }
+    .projects-canvas-viewport.lens-zoomed .canvas-node:not(.is-lens-target) { opacity: 0.75; }
+
+    /* the focused card always sits above the blur layer (dragging gives cards an inline
+       z-index, which used to push the focused card UNDER the blur) */
+    .canvas-node.is-lens-target {
+      z-index: 1000000 !important;
+      opacity: 1;
     }
 
     .canvas-node.is-lens-target .project-card {
       transform: rotate(0deg);
-      border-color: rgba(244, 63, 94, 0.52);
-      box-shadow:
-        0 20px 44px rgba(0, 0, 0, 0.62),
-        0 0 24px rgba(225, 29, 72, 0.18);
+      border-color: rgba(255, 255, 255, 0.18) !important;
     }
+    .canvas-node .project-card { box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35) !important; }
 
     .canvas-node.is-dragging {
       z-index: 40;
@@ -1385,12 +1398,12 @@
       transform: rotate(0deg) scale(1.03);
       box-shadow:
         0 24px 46px rgba(0, 0, 0, 0.72),
-        0 0 22px rgba(225, 29, 72, 0.22);
+        0 0 22px rgba(138, 180, 248, 0.22);
     }
 
     .canvas-node.is-dragging .project-card {
       cursor: grabbing;
-      border-color: rgba(244, 63, 94, 0.65);
+      border-color: rgba(138, 180, 248, 0.65);
     }
 
     .canvas-drag-grip {
@@ -1406,13 +1419,13 @@
 
     .canvas-node:hover .canvas-drag-grip {
       opacity: 0.95;
-      color: #fda4af;
+      color: #c3d6fb;
     }
 
     .canvas-open-btn {
       font-family: inherit;
       font-size: 0.74rem;
-      color: #fda4af;
+      color: #c3d6fb;
       background: transparent;
       border: none;
       padding: 2px 0;
@@ -1421,9 +1434,9 @@
     }
 
     .canvas-open-btn:hover {
-      color: #fff1f2;
+      color: #f2f5fb;
       transform: translateX(2px);
-      text-shadow: 0 0 10px rgba(255, 59, 92, 0.5);
+      text-shadow: 0 0 10px rgba(138, 180, 248, 0.5);
     }
 
     .canvas-hud {
@@ -1474,9 +1487,9 @@
     }
 
     .canvas-ctrl-btn:hover {
-      background: rgba(244, 63, 94, 0.16);
-      border-color: rgba(244, 63, 94, 0.38);
-      color: #fff1f2;
+      background: rgba(138, 180, 248, 0.16);
+      border-color: rgba(138, 180, 248, 0.38);
+      color: #f2f5fb;
     }
 
     .canvas-zoom-readout {
@@ -1492,9 +1505,9 @@
       text-transform: uppercase;
       padding: 2px 7px;
       border-radius: 999px;
-      color: #fda4af;
-      background: rgba(225, 29, 72, 0.14);
-      border: 1px solid rgba(244, 63, 94, 0.34);
+      color: #c3d6fb;
+      background: rgba(138, 180, 248, 0.14);
+      border: 1px solid rgba(138, 180, 248, 0.34);
     }
 
     @media (max-width: 720px) {
@@ -1561,17 +1574,17 @@
       inset: 0;
       border-radius: inherit;
       background-image:
-        url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='r'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.95 0 0 0 0.08  0 0.08 0 0 0  0 0 0.12 0 0  0 0 0 0.34 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='r'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.85  0 0 0 0 0.88  0 0 0 0 0.95  0.22 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E"),
         radial-gradient(
           260px circle at var(--mx, 50%) var(--my, 50%),
-          rgba(220, 22, 42, 0.15) 0%,
-          rgba(165, 14, 30, 0.06) 46%,
+          rgba(138, 180, 248, 0.15) 0%,
+          rgba(138, 180, 248, 0.06) 46%,
           transparent 74%
         ),
         radial-gradient(
           90% 110% at 50% 50%,
-          rgba(215, 22, 40, 0.14) 0%,
-          rgba(160, 14, 28, 0.05) 42%,
+          rgba(138, 180, 248, 0.14) 0%,
+          rgba(138, 180, 248, 0.05) 42%,
           transparent 70%
         );
       background-repeat: repeat, no-repeat, no-repeat;
@@ -1599,10 +1612,10 @@
         from var(--blade-angle, 35deg) at 50% 50%,
         transparent 0deg,
         transparent 285deg,
-        rgba(190, 24, 46, 0.24) 314deg,
-        rgba(244, 63, 94, 0.62) 338deg,
+        rgba(138, 180, 248, 0.24) 314deg,
+        rgba(138, 180, 248, 0.62) 338deg,
         rgba(255, 242, 245, 0.90) 352deg,
-        rgba(244, 63, 94, 0.48) 358deg,
+        rgba(138, 180, 248, 0.48) 358deg,
         transparent 360deg
       );
       -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -1673,11 +1686,11 @@
       inset: 0;
       border-radius: inherit;
       background-image:
-        url("data:image/svg+xml,%3Csvg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='rb'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.96' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.95 0 0 0 0.08  0 0.08 0 0 0  0 0 0.12 0 0  0 0 0 0.36 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23rb)'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='rb'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.96' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.85  0 0 0 0 0.88  0 0 0 0 0.95  0.22 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23rb)'/%3E%3C/svg%3E"),
         radial-gradient(
           110px circle at var(--mx, 50%) var(--my, 50%),
-          rgba(220, 24, 44, 0.18) 0%,
-          rgba(165, 14, 30, 0.06) 52%,
+          rgba(138, 180, 248, 0.18) 0%,
+          rgba(138, 180, 248, 0.06) 52%,
           transparent 80%
         );
       background-repeat: repeat, no-repeat;
@@ -1701,10 +1714,10 @@
         from var(--blade-angle, 35deg) at 50% 50%,
         transparent 0deg,
         transparent 275deg,
-        rgba(190, 24, 46, 0.28) 308deg,
-        rgba(244, 63, 94, 0.68) 334deg,
+        rgba(138, 180, 248, 0.28) 308deg,
+        rgba(138, 180, 248, 0.68) 334deg,
         rgba(255, 242, 245, 0.92) 352deg,
-        rgba(244, 63, 94, 0.5) 358deg,
+        rgba(138, 180, 248, 0.5) 358deg,
         transparent 360deg
       );
       -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -1867,7 +1880,7 @@
     .domino-item {
       background: var(--bg-card);
       border: 1px solid var(--border);
-      border-left: 3px solid rgba(220, 32, 48, 0.75);
+      border-left: 3px solid rgba(138, 180, 248, 0.75);
       border-radius: 10px;
       padding: 14px 16px;
       opacity: 1;
@@ -1949,13 +1962,13 @@
     @keyframes crimsonWaveShadow {
       0%, 100% {
         box-shadow:
-          var(--sx, 0px) var(--sy, 0px) 12px rgba(205, 22, 40, 0.10),
-          0 0 8px rgba(175, 16, 32, 0.08);
+          var(--sx, 0px) var(--sy, 0px) 12px rgba(138, 180, 248, 0.10),
+          0 0 8px rgba(138, 180, 248, 0.08);
       }
       50% {
         box-shadow:
-          var(--sx, 0px) var(--sy, 0px) 18px rgba(220, 26, 46, 0.18),
-          0 0 12px rgba(190, 20, 38, 0.14);
+          var(--sx, 0px) var(--sy, 0px) 18px rgba(138, 180, 248, 0.18),
+          0 0 12px rgba(138, 180, 248, 0.14);
       }
     }
 
@@ -2432,7 +2445,7 @@
         justify-content: flex-start;
         gap: 4px 6px;
         padding-top: 6px;
-        border-top: 1px solid rgba(255, 46, 76, 0.12);
+        border-top: 1px solid rgba(138, 180, 248, 0.12);
       }
 
       .header-nav .ls-file {
@@ -2634,11 +2647,11 @@
       inset: 0;
       border-radius: inherit;
       background-image:
-        url("data:image/svg+xml,%3Csvg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='rc'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.96' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.95 0 0 0 0.08  0 0.08 0 0 0  0 0 0.12 0 0  0 0 0 0.36 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23rc)'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='rc'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.96' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.85  0 0 0 0 0.88  0 0 0 0 0.95  0.22 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23rc)'/%3E%3C/svg%3E"),
         radial-gradient(
           180px circle at var(--mx, 50%) var(--my, 50%),
-          rgba(220, 24, 44, 0.20) 0%,
-          rgba(165, 14, 30, 0.07) 52%,
+          rgba(138, 180, 248, 0.20) 0%,
+          rgba(138, 180, 248, 0.07) 52%,
           transparent 80%
         );
       background-repeat: repeat, no-repeat;
@@ -2659,10 +2672,10 @@
         from var(--blade-angle, 35deg) at 50% 50%,
         transparent 0deg,
         transparent 275deg,
-        rgba(190, 24, 46, 0.28) 308deg,
-        rgba(244, 63, 94, 0.72) 334deg,
+        rgba(138, 180, 248, 0.28) 308deg,
+        rgba(138, 180, 248, 0.72) 334deg,
         rgba(255, 242, 245, 0.92) 352deg,
-        rgba(244, 63, 94, 0.5) 358deg,
+        rgba(138, 180, 248, 0.5) 358deg,
         transparent 360deg
       );
       -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -2700,16 +2713,16 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      color: #fda4af;
-      background: rgba(225, 29, 72, 0.12);
-      border: 1px solid rgba(244, 63, 94, 0.26);
+      color: #c3d6fb;
+      background: rgba(138, 180, 248, 0.12);
+      border: 1px solid rgba(138, 180, 248, 0.26);
       transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s ease, color 0.35s ease;
     }
 
     .contact-card:hover .contact-icon-box {
       transform: scale(1.08);
-      background: rgba(225, 29, 72, 0.22);
-      color: #fff1f2;
+      background: rgba(138, 180, 248, 0.22);
+      color: #f2f5fb;
     }
 
     .contact-meta {
@@ -2744,7 +2757,7 @@
 
     .contact-card:hover .contact-arrow {
       transform: translate(3px, -3px);
-      color: #fda4af;
+      color: #c3d6fb;
     }
 
     @media (max-width: 720px) {
@@ -2996,8 +3009,8 @@
       display: grid;
       place-items: center;
       padding: 0 0 0 2px;
-      color: #ff4d6a;
-      background: rgba(255, 46, 76, 0.1);
+      color: #8ab4f8;
+      background: rgba(138, 180, 248, 0.1);
       border: 1px solid var(--border);
       border-radius: 50%;
       cursor: pointer;
@@ -3008,7 +3021,7 @@
     .egg-play-btn:focus-visible,
     .egg-play-btn[aria-expanded="true"] {
       opacity: 1;
-      border-color: rgba(244, 63, 94, 0.5);
+      border-color: rgba(138, 180, 248, 0.5);
       transform: scale(1.08);
     }
     .egg-panel {
@@ -3045,7 +3058,7 @@
     .egg-item:hover,
     .egg-item:focus-visible {
       background: var(--bg-card-hover);
-      border-color: rgba(244, 63, 94, 0.35);
+      border-color: rgba(138, 180, 248, 0.35);
       transform: translateY(-2px);
     }
     .egg-sep {
@@ -3057,11 +3070,11 @@
     .egg-tour-btn {
       color: #fff;
       padding-left: 2px;
-      background: rgba(225, 29, 72, 0.24);
-      border-color: rgba(244, 63, 94, 0.5);
+      background: rgba(138, 180, 248, 0.24);
+      border-color: rgba(138, 180, 248, 0.5);
     }
     .egg-tour-btn:hover {
-      background: rgba(225, 29, 72, 0.4);
+      background: rgba(138, 180, 248, 0.4);
     }
     .egg-stop-pill {
       position: fixed;
@@ -3073,7 +3086,7 @@
       font-size: 0.76rem;
       color: #fff;
       background: rgba(20, 10, 14, 0.94);
-      border: 1px solid rgba(244, 63, 94, 0.55);
+      border: 1px solid rgba(138, 180, 248, 0.55);
       border-radius: 999px;
       padding: 8px 14px;
       cursor: pointer;
@@ -3099,15 +3112,15 @@
       animation: eggHintFlicker 1.05s steps(1, end) 3;
     }
     @keyframes eggHintRing {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(255, 77, 106, 0); border-color: rgba(255, 59, 92, 0.24); }
-      35% { box-shadow: 0 0 0 5px rgba(255, 77, 106, 0.28), 0 0 18px rgba(255, 77, 106, 0.5); border-color: rgba(255, 120, 140, 0.9); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(138, 180, 248, 0); border-color: rgba(138, 180, 248, 0.24); }
+      35% { box-shadow: 0 0 0 5px rgba(138, 180, 248, 0.28), 0 0 18px rgba(138, 180, 248, 0.5); border-color: rgba(255, 120, 140, 0.9); }
     }
     .solar-emblem.egg-hint .solar-stage {
       animation: eggHintRing 1s ease-in-out 3;
     }
     @keyframes eggHintText {
       0%, 100% { color: inherit; text-shadow: none; }
-      40% { color: #fda4af; text-shadow: 0 0 12px rgba(255, 59, 92, 0.85); }
+      40% { color: #c3d6fb; text-shadow: 0 0 12px rgba(138, 180, 248, 0.85); }
     }
     .crawler-trigger.egg-hint {
       animation: eggHintText 1s ease-in-out 3;
@@ -3142,7 +3155,7 @@
     }
     .egg-whisper em {
       font-style: normal;
-      color: #fda4af;
+      color: #c3d6fb;
     }
 
     /* tiny glowing pixel signature, same LED effect as the name */
@@ -3178,6 +3191,445 @@
         scroll-behavior: auto;
       }
     }
+
+    /* =====================================================================
+       GEOMETRY SYSTEM
+       One set of rules for space, corners and type, applied everywhere:
+       - spacing on a 4 / 8 px grid (4, 8, 12, 16, 24, 32, 48, 64)
+       - concentric corners: window 28 > cards 20 > inner tiles 12 > chips (pill)
+         (an element inside another uses a smaller radius so the curves stay parallel)
+       - one left edge: every section, title, card and paragraph starts on the same line
+       - one type scale (12 / 13 / 15 / 17 / 20 px)
+       ===================================================================== */
+    :root {
+      --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px;
+      --r-window: 28px;
+      --r-card: 20px;
+      --r-inner: 12px;
+      --r-pill: 999px;
+      --t-caption: 0.75rem;   /* 12 */
+      --t-footnote: 0.8125rem;/* 13 */
+      --t-body: 0.9375rem;    /* 15 */
+      --t-headline: 1.0625rem;/* 17 */
+      --t-title: 1.25rem;     /* 20 */
+      --control-h: 32px;
+      --section-gap: var(--s8);
+      --body-pad-x: var(--s7);
+    }
+
+    /* --- window & page rhythm --- */
+    .terminal-window { border-radius: var(--r-window); }
+    .terminal-header { padding: var(--s3) var(--s5); gap: var(--s4); }
+    .terminal-body { padding: var(--s7) var(--body-pad-x) var(--s8); }
+    .cmd-block {
+      margin: 0 0 var(--section-gap) !important;
+      border-radius: var(--r-card);
+      scroll-margin-top: 80px;
+    }
+    .cmd-block:last-of-type { margin-bottom: var(--s6) !important; }
+    .section-heading {
+      font-size: var(--t-footnote);
+      margin: 0 0 var(--s5);
+      gap: var(--s3);
+      line-height: 1;
+    }
+    .section-comment { font-size: var(--t-body); margin: 0 0 var(--s5); }
+    .bio-text { font-size: var(--t-body); margin: 0 0 var(--s3); }
+    .hero-row { gap: var(--s6); align-items: center; }
+
+    /* --- header controls: pills, same height --- */
+    .header-nav { gap: var(--s1); }
+    .header-nav .ls-file {
+      height: var(--control-h);
+      padding: 0 var(--s3);
+      border-radius: var(--r-pill);
+      font-size: var(--t-footnote);
+      line-height: 1;
+    }
+    .live-telemetry {
+      height: var(--control-h);
+      padding: 0 var(--s3);
+      border-radius: var(--r-pill);
+      font-size: var(--t-caption);
+      gap: var(--s2);
+    }
+
+    /* --- chips & tags: one size everywhere --- */
+    .skill-tag,
+    .stack-chip,
+    .hint-chip {
+      font-size: var(--t-caption);
+      line-height: 1;
+      padding: 6px 10px;
+      border-radius: var(--r-pill);
+    }
+    .skill-tags { gap: var(--s2); }
+    .project-stack { gap: var(--s2); }
+    .hex-upcoming-pill { font-size: 0.6875rem; padding: 3px 8px; border-radius: var(--r-pill); }
+
+    /* --- tabs (filter pills) --- */
+    .filter-row { gap: var(--s1); margin-bottom: var(--s4); }
+    .filter-pill {
+      height: var(--control-h);
+      padding: 0 var(--s3);
+      border-radius: var(--r-pill);
+      font-size: var(--t-footnote);
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* --- cards: same radius, same padding, same inner rhythm --- */
+    .skill-group,
+    .dsa-card,
+    .project-card,
+    .contact-card,
+    .about-stream-card {
+      border-radius: var(--r-card);
+      padding: var(--s5);
+    }
+    .highlights-list { gap: var(--s3); }
+    .highlights-list li {
+      border-radius: var(--r-card);
+      padding: var(--s4) var(--s5);
+      font-size: var(--t-body);
+    }
+    .skill-group-title { font-size: var(--t-footnote); margin: 0 0 var(--s4); }
+
+    /* inner tiles sit inside cards -> smaller, concentric radius */
+    .contact-icon-box { width: 40px; height: 40px; border-radius: var(--r-inner); }
+    .project-emblem { width: 36px; height: 36px; border-radius: var(--r-inner); }
+    .platform-pill,
+    .icon-link,
+    .contact-btn {
+      border-radius: var(--r-pill);
+      font-size: var(--t-footnote);
+      height: var(--control-h);
+      padding: 0 var(--s3);
+      gap: 6px;
+      line-height: 1;
+    }
+    .contact-card { gap: var(--s4); }
+    .contact-hub-grid { gap: var(--s4); }
+    .dsa-card { gap: var(--s4); }
+    .dsa-platforms { gap: var(--s2); }
+    .dsa-stat-badge {
+      height: var(--control-h); padding: 0 var(--s3); border-radius: var(--r-pill);
+      font-size: var(--t-footnote); display: inline-flex; align-items: center;
+    }
+    .project-card { gap: var(--s4); }
+    .project-name { font-size: var(--t-headline); }
+    .project-desc { font-size: var(--t-body); line-height: 1.55; }
+    .project-links { gap: var(--s2); }
+    /* titles never truncate: if the buttons don't fit beside the title, they move to the next row */
+    .project-top { flex-wrap: wrap; row-gap: var(--s2); align-items: center; }
+    .project-title-wrap { min-width: auto; flex: 1 0 auto; }
+    .project-name { white-space: nowrap; }
+
+    /* --- skills carousel: cards start on the content's left edge, equal height, no scaling --- */
+    .output-area { padding-left: 0; }  /* was 4px: everything now starts on the heading's edge */
+    .skills-h-viewport {
+      margin: 0;
+      padding: var(--s2) 0 var(--s5);
+      overflow: hidden;           /* cards slide in/out under the content edge, not the window edge */
+      overflow-clip-margin: 0;
+    }
+    .skills-groups {
+      padding: 0;
+      gap: var(--s4);
+      align-items: flex-start;    /* every card's top edge on one line */
+    }
+    .skills-groups .skill-group {
+      flex: 0 0 calc((100% - 24px) * 0.62);
+      padding: var(--s5);
+      transform-origin: left center;
+      transition: border-color 0.5s ease, box-shadow 0.5s ease, opacity 0.35s linear;
+    }
+    .skills-runway-bar { margin: 0 0 var(--s4); }
+
+    /* --- projects: a clean grid, equal-height cards --- */
+    .projects-list-mode #projects-container {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--s4);
+    }
+
+    /* --- modals --- */
+    .process-modal { border-radius: var(--r-card); }
+    .modal-header { padding: var(--s4) var(--s5); gap: var(--s3); }
+    .modal-body { padding: var(--s5); font-size: var(--t-body); }
+    .modal-footer { padding: var(--s3) var(--s5); gap: var(--s3); }
+    .domino-stack { gap: var(--s3); }
+    .domino-item { border-radius: var(--r-inner); padding: var(--s4); }
+    .ctrl-btn, .ctrl-select { border-radius: var(--r-pill); height: var(--control-h); padding: 0 var(--s3); font-size: var(--t-footnote); }
+    .toast { border-radius: var(--r-pill); padding: var(--s3) var(--s5); font-size: var(--t-footnote); }
+
+    @media (max-width: 720px) {
+      :root { --section-gap: var(--s7); --body-pad-x: var(--s4); --r-window: 20px; --r-card: 16px; --r-inner: 10px; }
+      .terminal-header { padding: var(--s2) var(--s3); gap: var(--s2); }
+      .terminal-body { padding: var(--s5) var(--body-pad-x) var(--s7); }
+      .skill-group, .dsa-card, .project-card, .contact-card, .about-stream-card { padding: var(--s4); }
+      .highlights-list li { padding: var(--s3) var(--s4); }
+      .skills-groups .skill-group { flex: 0 0 86%; padding: var(--s4); }
+      .projects-list-mode #projects-container { grid-template-columns: 1fr; }
+      .header-nav .ls-file { padding: 0 var(--s2); }
+      .filter-pill { padding: 0 var(--s3); }
+    }
+
+    /* =====================================================================
+       CALM GRAPHITE THEME
+       Neutral greys, one soft blue accent used sparingly, a real sans-serif for
+       reading, no glows. Monospace stays only for code and numbers.
+       ===================================================================== */
+    html { font-size: 16px; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg-outer);
+      color: var(--text-main);
+      -webkit-font-smoothing: antialiased;
+      letter-spacing: -0.005em;
+    }
+    code, kbd, .live-telemetry { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .terminal-window {
+      background: var(--bg-terminal);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .terminal-header { background: rgba(17, 18, 21, 0.96); border-bottom: 1px solid var(--border); }
+
+    /* headings: sentence case, quiet, no decorative line */
+    .section-heading {
+      text-transform: none;
+      letter-spacing: -0.01em;
+      font-size: var(--t-title);
+      font-weight: 650;
+      color: var(--text-main);
+    }
+    .section-heading::after { display: none; }
+    .section-comment, .bio-text { color: var(--text-muted); }
+    .bio-text { font-size: 1.0625rem; line-height: 1.6; max-width: 62ch; }
+    #typewriter-prefix { font-weight: 650; letter-spacing: -0.02em; }
+
+    /* nav: all the same quiet grey; accent only on hover */
+    .header-nav .ls-file { color: var(--text-muted) !important; background: transparent; }
+    .header-nav .ls-file:hover,
+    .header-nav .ls-file:focus-visible { color: var(--text-main) !important; background: rgba(255, 255, 255, 0.06); }
+
+    /* chips: neutral, no tint, no outline */
+    .skill-tag, .stack-chip {
+      background: rgba(255, 255, 255, 0.05) !important;
+      border: 1px solid transparent !important;
+      color: #c4c5cb !important;
+      box-shadow: none !important;
+    }
+    .filter-pill { color: var(--text-muted); background: transparent; border: none; }
+    .filter-pill.active { color: var(--text-main); background: rgba(255, 255, 255, 0.08); }
+    .skills-runway-fill { background: var(--accent) !important; box-shadow: none !important; }
+    .skill-group-title { color: var(--text-main); text-transform: none; letter-spacing: 0; font-weight: 600; font-size: var(--t-body); }
+
+    /* cards: flat surfaces, hairline border, soft shadow only on hover — no glow */
+    .skill-group, .dsa-card, .project-card, .contact-card, .highlights-list li, .about-stream-card, .domino-item {
+      background: var(--bg-card) !important;
+      border: 1px solid var(--border) !important;
+      box-shadow: none !important;
+    }
+    .skills-groups .skill-group.is-skill-focused { border-color: rgba(255, 255, 255, 0.16) !important; }
+    .project-card:hover, .contact-card:hover, .dsa-card:hover, .skill-group:hover {
+      border-color: rgba(255, 255, 255, 0.14) !important;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35) !important;
+    }
+    .project-card::before, .project-card::after,
+    .contact-card::before, .contact-card::after,
+    .platform-pill::before, .platform-pill::after,
+    .icon-link::before, .icon-link::after,
+    .contact-btn::before, .contact-btn::after { display: none !important; }
+    .highlights-list li { border-left: 1px solid var(--border) !important; color: var(--text-muted); line-height: 1.6; }
+    .highlights-list li strong { color: var(--text-main); }
+
+    .project-name { color: var(--text-main) !important; text-shadow: none !important; }
+    .project-desc { color: var(--text-muted); }
+    .project-emblem, .contact-icon-box {
+      background: rgba(255, 255, 255, 0.05) !important;
+      border: 1px solid var(--border) !important;
+      color: var(--text-main) !important;
+      box-shadow: none !important;
+    }
+    .icon-link, .platform-pill, .contact-btn {
+      background: rgba(255, 255, 255, 0.05) !important;
+      border: 1px solid var(--border) !important;
+      color: var(--text-main) !important;
+      box-shadow: none !important;
+    }
+    .icon-link:hover, .platform-pill:hover, .contact-btn:hover { background: rgba(255, 255, 255, 0.09) !important; }
+    .canvas-open-btn, .details-toggle { color: var(--accent) !important; }
+    .dsa-stat-badge { background: var(--accent-soft) !important; color: var(--accent) !important; border: none !important; box-shadow: none !important; }
+    .platform-tag { color: var(--text-muted); }
+    .contact-card-label, .contact-label { color: var(--text-muted) !important; letter-spacing: 0.04em; }
+
+    /* the projects board: calmer grid + wires */
+    /* never taller than ~70% of the screen, so there is always page above/below to scroll on */
+    .projects-canvas-viewport:not(.projects-list-mode) { height: min(660px, 70vh); }
+    .projects-canvas-viewport { background: #0f1013 !important; border: 1px solid var(--border) !important; box-shadow: none !important; }
+    .canvas-drag-grip { color: rgba(255, 255, 255, 0.28); }
+    .canvas-hint-pill, .canvas-controls { background: rgba(23, 24, 28, 0.95) !important; border: 1px solid var(--border) !important; color: var(--text-muted) !important; box-shadow: none !important; }
+
+    /* small accents that remain: progress bar, links, focus */
+    .scroll-progress-bar { background: var(--accent) !important; box-shadow: none !important; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .process-modal { border: 1px solid var(--border) !important; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6) !important; }
+    .domino-label { color: var(--text-muted) !important; letter-spacing: 0.04em; }
+    .toast { background: #1c1d22 !important; color: var(--text-main) !important; border: 1px solid var(--border) !important; box-shadow: 0 12px 32px rgba(0,0,0,0.4) !important; }
+
+    /* ===== Skills cards: soft glow behind the active card + a gentle pop =====
+       --focus (0..1) is set continuously from the scroll position, so the glow and the
+       lift rise and fade smoothly as each card slides into place. */
+    .skills-groups .skill-group {
+      --focus: 0;
+      position: relative;
+      transform: none;
+      transform-origin: left center;   /* the left edge stays on the grid while it pops */
+      box-shadow: 0 14px 24px -14px rgba(0, 0, 0, 0.6) !important;  /* static, no sideways spread */
+      border-color: rgba(255, 255, 255, calc(0.07 + var(--focus) * 0.12)) !important;
+      background: color-mix(in srgb, #17181c, #22242a calc(var(--focus) * 100%)) !important;
+      transition: none;
+      will-change: transform, opacity;
+    }
+    .skills-groups { isolation: isolate; }
+    /* no hard clip at the content edge: cards and glow fade into the window's side margin
+       (the window itself clips), so there are no visible rectangle edges */
+    /* the viewport is 8px wider than the content on each side, so a card sitting exactly on
+       the content edge never has its border or corners cut */
+    .skills-h-viewport {
+      position: relative;
+      margin: 0 -8px;
+      padding: 24px 8px 40px;
+      overflow: clip;
+      --fadeL: 0px;
+      --fadeR: 0px;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 var(--fadeL), #000 calc(100% - var(--fadeR)), transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0, #000 var(--fadeL), #000 calc(100% - var(--fadeR)), transparent 100%);
+    }
+    .skills-scroll-runway.is-static .skills-h-viewport { margin: 0; padding: 8px 0 24px; -webkit-mask-image: none; mask-image: none; }
+    .skills-groups { position: relative; z-index: 1; }
+    .skills-h-viewport .skills-groups { gap: 24px; }
+    .skills-glow {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: calc((100% - 40px) * 0.62);
+      height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(138, 180, 248, 0.16), rgba(138, 180, 248, 0.06) 55%, rgba(138, 180, 248, 0) 100%);
+      pointer-events: none;
+      z-index: 0;
+      will-change: transform;
+    }
+    @media (max-width: 720px) { .skills-glow { width: 100%; height: 200px; } }
+    .skills-scroll-runway.is-static .skills-glow { display: none; }
+    /* solid sticky header (nothing shows through while scrolling) */
+    .terminal-header { background: #111215 !important; }
+    .skills-h-viewport { padding-top: var(--s4); padding-bottom: var(--s7); }
+
+    /* ===== Same soft glow + pop for every card on the page =====
+       Desktop: it rises on hover/focus (the existing tilt adds the lift).
+       Phones (no hover): the card nearest the middle of the screen glows and lifts,
+       continuously as you scroll. */
+    @property --focus {
+      syntax: "<number>";
+      inherits: false;
+      initial-value: 0;
+    }
+    .terminal-body :is(.dsa-card, .projects-list-mode .project-card, .contact-card, .highlights-list li) {
+      --focus: 0;
+      box-shadow:
+        0 calc(var(--focus) * 14px) calc(36px + var(--focus) * 44px) calc(var(--focus) * 1px) rgba(138, 180, 248, calc(var(--focus) * 0.18)),
+        0 calc(4px + var(--focus) * 10px) calc(14px + var(--focus) * 18px) rgba(0, 0, 0, calc(0.14 + var(--focus) * 0.16)) !important;
+      border-color: rgba(255, 255, 255, calc(0.07 + var(--focus) * 0.08)) !important;
+    }
+    @media (hover: hover) {
+      .terminal-body :is(.dsa-card, .projects-list-mode .project-card, .contact-card, .highlights-list li) {
+        transition: --focus 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.45s ease;
+      }
+      .terminal-body :is(.dsa-card, .projects-list-mode .project-card, .contact-card, .highlights-list li):is(:hover, :focus-within) {
+        --focus: 1;
+      }
+    }
+    @media (hover: none) {
+      .terminal-body :is(.dsa-card, .project-card, .contact-card, .highlights-list li) {
+        translate: 0 calc(var(--focus) * -4px);
+        scale: calc(1 + var(--focus) * 0.015);
+      }
+    }
+
+    /* while the board's camera is zooming into a card, the drifting background rests so the
+       zoom and the cursor stay perfectly smooth */
+    body.lens-active .ambient-bg,
+    body.lens-active .ambient-grain::before,
+    body.lens-active .ambient-grain::after { animation-play-state: paused !important; }
+
+    /* ===== Background: soft grainy light =====
+       Two tall, very soft beams of blue light with a cyan heart and a faint white core
+       (like a long-exposure glow), drifting extremely slowly, under a fine, even film grain.
+       No waves or bands. Only GPU transforms move, and the grain itself is still. */
+    .ambient-bg {
+      inset: -10% !important;
+      background:
+        radial-gradient(5% 40% at 12% 50%, rgba(220, 238, 255, 0.14), transparent 72%),
+        radial-gradient(12% 30% at 9% 24%, rgba(70, 205, 228, 0.24), transparent 72%),
+        radial-gradient(12% 30% at 14% 78%, rgba(70, 205, 228, 0.21), transparent 72%),
+        radial-gradient(24% 48% at 8% 22%, rgba(38, 92, 222, 0.24), transparent 74%),
+        radial-gradient(24% 48% at 15% 82%, rgba(38, 92, 222, 0.22), transparent 74%),
+        radial-gradient(4% 36% at 89% 50%, rgba(220, 238, 255, 0.07), transparent 72%),
+        radial-gradient(11% 30% at 91% 30%, rgba(70, 205, 228, 0.12), transparent 72%),
+        radial-gradient(22% 46% at 92% 26%, rgba(38, 92, 222, 0.18), transparent 75%),
+        radial-gradient(22% 46% at 87% 80%, rgba(38, 92, 222, 0.16), transparent 75%) !important;
+      animation: beamDrift 48s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate !important;
+      opacity: 1 !important;
+    }
+    @keyframes beamDrift {
+      from { transform: translate3d(-1.2%, 1%, 0) scale(1); }
+      to   { transform: translate3d(1.2%, -1.2%, 0) scale(1.035); }
+    }
+    .ambient-grain::before { display: none !important; }
+    .ambient-grain::after {
+      inset: 0 !important;
+      opacity: 0.11 !important;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.92 0 0 0 0 0.94 0 0 0 0 1 1.4 0 0 0 -0.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E") !important;
+      background-size: 200px 200px !important;
+      animation: none !important;
+      will-change: auto !important;
+    }
+    @media (max-width: 720px) {
+      .ambient-bg { animation: none !important; }
+    }
+
+
+    /* ===== Easter egg hub: small, monochrome, professional ===== */
+    .egg-footer { gap: 10px; }
+    .egg-play-btn { width: 24px !important; height: 24px !important; color: var(--text-muted) !important; background: transparent !important; border: 1px solid var(--border) !important; box-shadow: none !important; }
+    .egg-play-btn:hover, .egg-play-btn[aria-expanded="true"] { color: var(--text-main) !important; border-color: rgba(255, 255, 255, 0.18) !important; transform: none !important; }
+    .egg-panel {
+      gap: 2px !important;
+      padding: 3px !important;
+      background: rgba(23, 24, 28, 0.9) !important;
+      border: 1px solid var(--border) !important;
+      box-shadow: none !important;
+    }
+    .egg-item, .egg-tour-btn {
+      width: 30px !important;
+      height: 30px !important;
+      color: var(--text-muted) !important;
+      background: transparent !important;
+      border: 1px solid transparent !important;
+      box-shadow: none !important;
+    }
+    .egg-item:hover, .egg-item:focus-visible, .egg-tour-btn:hover, .egg-tour-btn:focus-visible {
+      color: var(--text-main) !important;
+      background: rgba(255, 255, 255, 0.07) !important;
+      transform: none !important;
+    }
+    .egg-tour-btn { color: var(--text-main) !important; background: rgba(255, 255, 255, 0.06) !important; }
+    .egg-sep { height: 14px !important; background: var(--border) !important; margin: 0 3px !important; }
   </style>
 </head>
 <body>
@@ -3295,9 +3747,7 @@
                 <span id="typewriter-text"><span id="typewriter-prefix">Hi, I am </span><span id="typewriter-name" class="cursive-name" role="button" tabindex="0" aria-label="Open About Swayam Saini" title="Swayam Saini"><span id="typewriter-first" class="led-blue">Swayam</span><span id="typewriter-last" class="led-pink">Saini.</span></span></span><span class="cursor" aria-hidden="true">|</span>
               </h1>
               <p class="bio-text" style="margin-bottom:0;">
-                <strong>Systems &amp; AI/ML Engineer</strong> — I
-                <span class="pixel-heart-wrap" role="img" aria-label="love" title="love"><svg class="pixel-heart-svg" viewBox="0 0 11 9" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="0" width="3" height="1" fill="#ff3b6b" /><rect x="7" y="0" width="3" height="1" fill="#ff3b6b" /><rect x="0" y="1" width="5" height="1" fill="#ff3b6b" /><rect x="6" y="1" width="5" height="1" fill="#ff3b6b" /><rect x="0" y="2" width="11" height="2" fill="#ff3b6b" /><rect x="1" y="4" width="9" height="1" fill="#ff3b6b" /><rect x="2" y="5" width="7" height="1" fill="#ff3b6b" /><rect x="3" y="6" width="5" height="1" fill="#ff3b6b" /><rect x="4" y="7" width="3" height="1" fill="#ff3b6b" /><rect x="5" y="8" width="1" height="1" fill="#ff3b6b" /><rect x="2" y="1" width="1" height="1" fill="#ffd1df" /><rect x="1" y="2" width="1" height="1" fill="#ffd1df" /></svg></span>
-                building things. Worked on LLM inference engines, distributed databases, causal experimentation stacks, and <span id="crawler-trigger" class="crawler-trigger">neural-lexical crawlers</span>.
+                I <span class="pixel-heart-wrap" role="img" aria-label="love" title="love"><svg class="pixel-heart-svg" viewBox="0 0 11 9" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="0" width="3" height="1" fill="#ff3b6b" /><rect x="7" y="0" width="3" height="1" fill="#ff3b6b" /><rect x="0" y="1" width="5" height="1" fill="#ff3b6b" /><rect x="6" y="1" width="5" height="1" fill="#ff3b6b" /><rect x="0" y="2" width="11" height="2" fill="#ff3b6b" /><rect x="1" y="4" width="9" height="1" fill="#ff3b6b" /><rect x="2" y="5" width="7" height="1" fill="#ff3b6b" /><rect x="3" y="6" width="5" height="1" fill="#ff3b6b" /><rect x="4" y="7" width="3" height="1" fill="#ff3b6b" /><rect x="5" y="8" width="1" height="1" fill="#ff3b6b" /><rect x="2" y="1" width="1" height="1" fill="#ffd1df" /><rect x="1" y="2" width="1" height="1" fill="#ffd1df" /></svg></span> building things from scratch to understand how they really work: a Raft key-value store tested with seeded failure simulations, an LLM inference engine, an A/B testing platform, and <span id="crawler-trigger" class="crawler-trigger">neural-lexical crawlers</span>.
               </p>
             </div>
             <div class="hero-gif-wrap">
@@ -3318,16 +3768,17 @@
             <h2 class="section-heading">Skills</h2>
             <div class="output-area">
               <div class="filter-row" id="skill-filters" role="tablist" aria-label="Jump to skills category">
-                <button type="button" class="filter-pill active" data-category="languages" data-skill-idx="0" role="tab" aria-selected="true">Languages</button>
-                <button type="button" class="filter-pill" data-category="aiml" data-skill-idx="1" role="tab" aria-selected="false">AI / ML &amp; Inference</button>
-                <button type="button" class="filter-pill" data-category="systems" data-skill-idx="2" role="tab" aria-selected="false">Distributed Systems</button>
-                <button type="button" class="filter-pill" data-category="data" data-skill-idx="3" role="tab" aria-selected="false">Data &amp; Experimentation</button>
+                <button type="button" class="filter-pill active" data-category="languages" data-skill-idx="0" role="tab" aria-selected="true">Languages &amp; tools</button>
+                <button type="button" class="filter-pill" data-category="systems" data-skill-idx="1" role="tab" aria-selected="false">Systems</button>
+                <button type="button" class="filter-pill" data-category="ml" data-skill-idx="2" role="tab" aria-selected="false">ML &amp; LLM serving</button>
+                <button type="button" class="filter-pill" data-category="data" data-skill-idx="3" role="tab" aria-selected="false">Data &amp; experimentation</button>
                 <button type="button" class="filter-pill" data-category="corecs" data-skill-idx="4" role="tab" aria-selected="false">Core CS</button>
               </div>
               <div class="skills-runway-bar" aria-hidden="true">
                 <div class="skills-runway-fill" id="skills-runway-fill"></div>
               </div>
               <div class="skills-h-viewport" id="skills-h-viewport">
+                <div class="skills-glow" id="skills-glow" aria-hidden="true"></div>
                 <div class="skills-groups" id="skills-container"></div>
               </div>
             </div>
@@ -3337,7 +3788,7 @@
 
       <!-- DSA & Competitive Programming -->
       <section class="cmd-block" id="sec-dsa">
-        <h2 class="section-heading">DSA &amp; Problem Solving</h2>
+        <h2 class="section-heading">Problem solving</h2>
         <div class="output-area">
           <article class="dsa-card" id="dsa-card">
             <div class="dsa-header">
@@ -3346,42 +3797,10 @@
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="6" cy="13" r="2.2"/><circle cx="18" cy="13" r="2.2"/><circle cx="4" cy="20" r="1.8"/><circle cx="10" cy="20" r="1.8"/><circle cx="18" cy="20" r="1.8"/><path d="M10.4 6.7L7.3 11.2"/><path d="M13.6 6.7L16.7 11.2"/><path d="M5.2 15.1L4.4 18.2"/><path d="M7.1 15L9.1 18.3"/><path d="M18 15.2v3"/></svg>
                 </span>
                 <div>
-                  <h3 class="project-name" style="margin:0;">Data Structures &amp; Algorithms</h3>
-                  <p class="project-desc" style="margin:4px 0 0;">Competitive programming and algorithmic problem-solving in C++ across core data structures, math, and graph theory.</p>
+                  <h3 class="project-name" style="margin:0;">500+ problems solved</h3>
+                  <p class="project-desc" style="margin:4px 0 0;">Competitive programming in C++ on LeetCode, Codeforces and Algozenith.</p>
                 </div>
               </div>
-              <span class="dsa-stat-badge">C++ · CP &amp; DSA</span>
-            </div>
-            <div class="project-stack">
-              <span class="stack-chip">Arrays &amp; Strings</span>
-              <span class="stack-chip">Two Pointers</span>
-              <span class="stack-chip">Sliding Window</span>
-              <span class="stack-chip">Prefix Sums</span>
-              <span class="stack-chip">Binary Search</span>
-              <span class="stack-chip">Sortings</span>
-              <span class="stack-chip">Greedy</span>
-              <span class="stack-chip">Math</span>
-              <span class="stack-chip">Number Theory</span>
-              <span class="stack-chip">Combinatorics</span>
-              <span class="stack-chip">Constructive Algorithms</span>
-              <span class="stack-chip">Brute Force</span>
-              <span class="stack-chip">Implementation</span>
-              <span class="stack-chip">Bit Manipulation</span>
-              <span class="stack-chip">Recursion &amp; Backtracking</span>
-              <span class="stack-chip">Hashing</span>
-              <span class="stack-chip">Linked Lists</span>
-              <span class="stack-chip">Stacks &amp; Queues</span>
-              <span class="stack-chip">Heaps / Priority Queues</span>
-              <span class="stack-chip">Trees &amp; BST</span>
-              <span class="stack-chip">Tries</span>
-              <span class="stack-chip">Graphs (BFS / DFS)</span>
-              <span class="stack-chip">Shortest Paths</span>
-              <span class="stack-chip">DSU / Union-Find</span>
-              <span class="stack-chip">Minimum Spanning Tree</span>
-              <span class="stack-chip">Topological Sort</span>
-              <span class="stack-chip">Dynamic Programming (DP)</span>
-              <span class="stack-chip">Segment &amp; Fenwick Trees</span>
-              <span class="stack-chip">Game Theory</span>
             </div>
             <div class="dsa-platforms">
               <a class="platform-pill" href="https://leetcode.com/u/bellwether/" target="_blank" rel="noopener noreferrer">
@@ -3392,10 +3811,10 @@
                 <span>Codeforces</span>
                 <span class="platform-tag">· @justswayam0001 ↗</span>
               </a>
-              <button type="button" class="platform-pill" data-dsa-platform="Algozenith">
+              <span class="platform-pill" aria-label="Algozenith, DSA practice">
                 <span>Algozenith</span>
                 <span class="platform-tag">· DSA Practice</span>
-              </button>
+              </span>
             </div>
           </article>
         </div>
@@ -3405,17 +3824,18 @@
       <section class="cmd-block" id="sec-projects">
         <h2 class="section-heading">Projects</h2>
         <div class="output-area">
-          <p class="section-comment">Selected open-source systems and engineering builds</p>
+          <p class="section-comment">Things I built from scratch. Open any card for the full story.</p>
           <div class="projects-canvas-viewport" id="projects-canvas-viewport" tabindex="0" aria-label="Interactive infinite project canvas. Drag board to pan, drag any project card to move it, or use zoom controls.">
             <div class="projects-camera-lens" id="projects-camera-lens">
               <div class="canvas-dot-grid" id="canvas-dot-grid" aria-hidden="true"></div>
               <div class="projects-canvas-world" id="projects-canvas-world">
                 <svg class="canvas-wires-svg" id="canvas-wires-svg" aria-hidden="true"></svg>
+                <div class="canvas-lens-blur" aria-hidden="true"></div>
                 <div id="projects-container"></div>
               </div>
             </div>
             <div class="canvas-hud">
-              <div class="canvas-hint-pill">Hover a project to zoom in · Drag to pan · Click the board, then scroll to pan or pinch / Ctrl+scroll to zoom · Drag any card</div>
+              <div class="canvas-hint-pill">Rest on a project to zoom in · Drag or Shift+scroll to pan · Click the board, then pinch / Ctrl+scroll to zoom · Double-click to fit</div>
               <div class="canvas-controls" role="group" aria-label="Canvas zoom and view controls">
                 <button type="button" class="canvas-ctrl-btn" id="canvas-zoom-out" aria-label="Zoom out">−</button>
                 <span class="canvas-zoom-readout" id="canvas-zoom-readout">100%</span>
@@ -3430,21 +3850,13 @@
 
       <!-- Highlights -->
       <section class="cmd-block" id="sec-highlights">
-        <h2 class="section-heading">Highlights &amp; Benchmarks</h2>
+        <h2 class="section-heading">Highlights</h2>
         <div class="output-area">
           <ul class="highlights-list">
-            <li>
-              <strong>BanyanKV (v1.0.0):</strong> 12/12 <code>pytest</code> checks passing on Kaggle Tesla T4 x2—including exact token/logit match against Hugging Face <code>Qwen2.5-0.5B</code>—with <code>+7.15%</code> throughput and <code>-20.55%</code> TTFT p50 via Radix Tree-KV caching.
-            </li>
-            <li>
-              <strong>TardiDB:</strong> 23/23 Go tests passing across 7 packages; verified 2,694 linearizable operations across 30 seeded 5-node DST runs in 0.69s and 2,879 ops/sec (<code>p99 = 8.14ms</code>, 0 errors) under live Leader <code>SIGKILL</code>.
-            </li>
-            <li>
-              <strong>Wald:</strong> 63/63 dbt Core models and tests passing with full 3-route GMV reconciliation across 97,819 Olist orders (<code>R$ 13,221,498.11</code>) and <code>63.97%</code> CUPED variance reduction.
-            </li>
-            <li>
-              <strong>ARACHNE-Net:</strong> Hybrid neural-lexical scoring raised Pearson correlation from <code>0.380</code> (embedding-only) to <code>0.959</code>, achieving <code>90%</code> accuracy and <code>93%</code> SAVE precision.
-            </li>
+            <li><strong>TardiDB</strong> survived 30 seeded failure simulations of a 5-node cluster: 2,694 operations, zero linearizability violations.</li>
+            <li><strong>BanyanKV</strong> made the first token arrive 20.6% sooner (222.8 to 177.0 ms) by sharing prompt memory across requests on a Tesla T4.</li>
+            <li><strong>Wald</strong> cut experiment variance by 64% with CUPED, on a warehouse whose R$13.2M of sales reconciles three independent ways.</li>
+            <li><strong>ARACHNE-Net</strong> scores pages in line with human judgment (0.959 correlation), up from 0.38 with embeddings alone.</li>
           </ul>
         </div>
       </section>
@@ -3522,10 +3934,10 @@
           <svg viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M2.4 1.2 L8.8 5 L2.4 8.8 Z" fill="currentColor"/></svg>
         </button>
         <div class="egg-panel" id="egg-panel" hidden>
-          <button type="button" class="egg-item" data-egg="solar" aria-label="Solar system" title="Solar system">🪐</button>
-          <button type="button" class="egg-item" data-egg="lights" aria-label="Lights out" title="Lights out">💡</button>
-          <button type="button" class="egg-item" data-egg="spider" aria-label="Black widow" title="Black widow">🕷️</button>
-          <button type="button" class="egg-item" data-egg="ducks" aria-label="Duck family" title="Duck family">🦆</button>
+          <button type="button" class="egg-item" data-egg="solar" aria-label="Solar system" title="Solar system"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="10" ry="3.2" transform="rotate(-20 12 12)"/></svg></button>
+          <button type="button" class="egg-item" data-egg="lights" aria-label="Lights out" title="Lights out"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17h6"/><path d="M10 20.5h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2v1h5v-1c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3z"/></svg></button>
+          <button type="button" class="egg-item" data-egg="spider" aria-label="Black widow" title="Black widow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.2"/><ellipse cx="12" cy="14.5" rx="3" ry="3.5"/><path d="M9.3 12.5 4 9M9 14.5H3.5M9.3 16.5 4.5 20M14.7 12.5 20 9M15 14.5h5.5M14.7 16.5l4.8 3.5M10.6 7.4 8.5 4M13.4 7.4 15.5 4"/></svg></button>
+          <button type="button" class="egg-item" data-egg="ducks" aria-label="Duck family" title="Duck family"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14.5" cy="7.5" r="3"/><path d="M17.3 7.6 21 8.5l-3.8 1"/><path d="M12.6 10.3c-2.4 0-3.9 1.4-6 1.4-1.5 0-2.6-.6-3.1-1.2-.1 5 3 8.5 8 8.5H14c3.5 0 6-2.2 6-5 0-1.7-1.4-3.2-3.4-3.7"/><path d="M8.5 14.6c1.6 1.3 4.1 1.5 6 .3"/><circle cx="15.4" cy="6.8" r=".45" fill="currentColor"/></svg></button>
           <span class="egg-sep" aria-hidden="true"></span>
           <button type="button" class="egg-tour-btn" id="egg-tour-btn" aria-label="Play all" title="Play all">
             <svg viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M2.4 1.2 L8.8 5 L2.4 8.8 Z" fill="currentColor"/></svg>
@@ -3585,7 +3997,6 @@
         </div>
         <div class="modal-header-btns">
           <button type="button" id="about-replay-btn" class="ctrl-btn">Replay</button>
-          <button type="button" id="about-instant-btn" class="ctrl-btn">Show all</button>
           <button type="button" id="about-close-btn" class="ctrl-btn" aria-label="Close about details">✕ Close</button>
         </div>
       </div>
@@ -3617,172 +4028,80 @@
   <script>
     (function () {
       const SKILL_GROUPS = [
-        {
-          id: "languages",
-          title: "Languages",
-          items: ["C++", "Go", "C", "Python", "SQL", "JavaScript", "HTML / CSS"]
-        },
-        {
-          id: "aiml",
-          title: "AI / ML & LLM Inference",
-          items: [
-            "PyTorch",
-            "Hugging Face Transformers",
-            "Qwen2.5",
-            "Paged KV Cache (CoW)",
-            "Radix Tree-KV",
-            "Speculative Decoding",
-            "Sentence-Transformers (all-MiniLM-L6-v2)",
-            "Cross-Encoders (ms-marco-MiniLM-L-6-v2)",
-            "BM25Okapi",
-            "RAG",
-            "LangChain",
-            "Vector Search"
-          ]
-        },
-        {
-          id: "systems",
-          title: "Distributed Systems & Backend",
-          items: [
-            "Linux",
-            "Concurrency",
-            "Raft Consensus",
-            "Multi-Raft Sharding",
-            "LSM-Tree",
-            "B+ Trees & WAL",
-            "Percolator MVCC 2PC",
-            "gRPC",
-            "Deterministic Simulation Testing (DST)",
-            "Linearizability Checking",
-            "TLA+",
-            "Protobuf",
-            "FastAPI",
-            "Uvicorn",
-            "WebSockets"
-          ]
-        },
-        {
-          id: "data",
-          title: "Databases, Data & Experimentation",
-          items: [
-            "DuckDB",
-            "MySQL",
-            "Redis",
-            "MongoDB",
-            "dbt Core 1.12",
-            "NumPy",
-            "pandas",
-            "SciPy",
-            "statsmodels",
-            "CUPED Variance Reduction",
-            "Sequential Testing (mSPRT)",
-            "Causal Inference & DiD",
-            "Streamlit",
-            "Git",
-            "CI"
-          ]
-        },
-        {
-          id: "corecs",
-          title: "Core CS Subjects",
-          items: [
-            "Operating Systems (OS)",
-            "Database Management Systems (DBMS)",
-            "Computer Networks (CN)",
-            "Computer Organisation & Architecture (COA)",
-            "Algorithms & Complexity",
-            "Object-Oriented Programming (OOP)",
-            "Software Engineering"
-          ]
-        }
+        { id: "languages", title: "Languages & tools", items: ["C++", "Go", "C", "Python", "SQL", "Git", "Linux"] },
+        { id: "systems", title: "Systems", items: ["Raft consensus", "LSM-trees", "B-trees", "Write-ahead logging", "Concurrency", "Deterministic simulation testing", "TLA+"] },
+        { id: "ml", title: "ML & LLM serving", items: ["PyTorch", "Hugging Face Transformers", "Paged KV caching", "Speculative decoding", "Sentence-Transformers", "BM25", "FastAPI"] },
+        { id: "data", title: "Data & experimentation", items: ["dbt", "DuckDB", "pandas", "statsmodels", "A/B testing", "CUPED", "Causal inference", "Streamlit"] },
+        { id: "corecs", title: "Core CS", items: ["Operating systems", "Computer networks", "DBMS", "Computer organisation & architecture", "Algorithms & complexity", "OOP", "Software engineering"] }
       ];
 
       const PROJECTS = [
         {
-          id: "banyankv",
-          shortDesc: "Pure-PyTorch LLM inference engine with Paged KV Cache, Radix Tree-KV & Speculative Decoding.",
-          name: "BanyanKV",
-          desc: "From-scratch pure-PyTorch Mini LLM Inference Engine targeting Qwen/Qwen2.5-0.5B with 16-token Paged KV Cache + CoW, Continuous Batching, Radix Tree-KV prefix caching, and lossless Speculative Decoding.",
-          stack: ["PyTorch", "Qwen2.5", "Paged KV", "Radix Tree-KV", "Speculative Decoding"],
-          github: "https://github.com/swayamsaini/banyankv",
-          demo: "https://swayamsaini.github.io/banyankv/",
-          metrics: [
-            "<strong>Exactness:</strong> 12/12 pytest passing on Kaggle Tesla T4 x2, including exact match vs Hugging Face Qwen2.5-0.5B.",
-            "<strong>Best-of-8 Throughput:</strong> 26.52 ± 0.73 tok/s (+7.15% over 24.75 ± 1.18 tok/s without Radix).",
-            "<strong>Latency:</strong> TTFT p50 reduced to 177.02 ms (-20.55%); E2E p99 reduced to 10,020.75 ms (-9.06%)."
-          ]
-        },
-        {
           id: "tardidb",
-          shortDesc: "Zero-dependency Go distributed KV store with LSM-Tree, Multi-Raft, MVCC 2PC & seeded DST.",
           name: "TardiDB",
-          desc: "Zero-dependency Go distributed Key-Value store featuring a custom LSM-Tree, deterministic Raft, Multi-Raft sharding, Percolator MVCC 2PC, 64-bit seeded DST linearizability checker, and a TLA+ specification.",
-          stack: ["Go", "Raft", "LSM-Tree", "MVCC 2PC", "DST", "TLA+", "Protobuf"],
+          shortDesc: "A distributed key-value store in Go. Raft and an LSM-tree storage engine, both written from scratch, tested by replaying failures from a seed.",
+          desc: "A distributed key-value store written in Go with only the standard library.",
+          stack: ["Go", "Raft", "LSM-tree", "TLA+"],
           github: "https://github.com/swayamsaini/tardidb",
           demo: "",
           metrics: [
-            "<strong>Verification:</strong> 23/23 Go tests pass across 7 packages; 2,694 linearizable ops across 30 seeded 5-node DST runs in 0.69s.",
-            "<strong>Chaos Benchmark:</strong> 1,000 Puts at 2,879 ops/sec with 0 errors (p50=0.00ms, p99=8.14ms, p999=10.37ms) under live Leader SIGKILL.",
-            "<strong>Storage Engine:</strong> Measured 2.83ms (fsync) vs 9.53μs (NoSync) write latency (297x gap); 3-node TCP cluster verified in 0.40s."
+            "2,694 operations checked for linearizability across 30 seeded 5-node simulations, with zero violations.",
+            "23 tests across 8 packages, passing under Go's race detector in CI."
+          ]
+        },
+        {
+          id: "banyankv",
+          name: "BanyanKV",
+          shortDesc: "An LLM inference engine in plain PyTorch, the way vLLM does it: paged KV cache, prefix sharing between requests, and speculative decoding.",
+          desc: "An LLM inference engine for Qwen2.5-0.5B, written from scratch in PyTorch.",
+          stack: ["PyTorch", "Qwen2.5", "KV cache", "CUDA"],
+          github: "https://github.com/swayamsaini/banyankv",
+          demo: "https://swayamsaini.github.io/banyankv/",
+          metrics: [
+            "Prefix sharing cut median time-to-first-token by 20.6% (222.8 to 177.0 ms) on a Tesla T4.",
+            "Output matches Hugging Face token for token; 12 tests pass."
           ]
         },
         {
           id: "wald",
-          shortDesc: "Causal experimentation platform built with DuckDB, dbt Core 1.12, CUPED, DiD & Streamlit.",
           name: "Wald",
-          desc: "Experimentation and Causal Impact Platform powered by DuckDB, dbt Core 1.12, a custom statistical/causal engine (expkit), and a 6-page Streamlit interface.",
-          stack: ["DuckDB", "dbt Core", "Python", "CUPED", "DiD", "Streamlit"],
+          shortDesc: "An A/B testing and causal inference platform on 100K real e-commerce orders, from a dbt warehouse to a decision memo.",
+          desc: "An experimentation and causal inference platform built on Olist marketplace data.",
+          stack: ["dbt", "DuckDB", "Python", "Streamlit"],
           github: "https://github.com/swayamsaini/wald",
           demo: "",
           metrics: [
-            "<strong>Data Integrity:</strong> 63 dbt models/tests passing with full 3-route GMV reconciliation (R$ 13,221,498.11 across 97,819 Olist orders).",
-            "<strong>Experimentation:</strong> 626 eligible sellers (T=328, C=298), SRM PASS (p = 0.2305), CUPED variance reduction of 63.97% (achieved MDE 24.99%).",
-            "<strong>Causal Impact:</strong> 2018 Truckers' Strike DiD measured +0.31 extra delivery days on interstate orders."
+            "CUPED removed 64% of the variance in the experiment metric.",
+            "63 dbt models and 41 data tests; R$13.2M of sales reconciles three independent ways."
           ]
         },
         {
           id: "arachne",
-          shortDesc: "Hybrid neural-lexical web crawler combining MiniLM embeddings, BM25Okapi & Cross-Encoder.",
           name: "ARACHNE-Net",
-          desc: "Adaptive Relevance-Aware Crawling via Hybrid Neural and Lexical Evaluation—FastAPI + WebSocket crawler combining semantic embeddings, BM25Okapi, positional priors, and optional Cross-Encoder reranking.",
-          stack: ["FastAPI", "WebSockets", "all-MiniLM-L6-v2", "BM25Okapi", "Cross-Encoder"],
+          shortDesc: "A web crawler that reads each page before following its links, so it stays on topic instead of drifting off within a few hops.",
+          desc: "A focused web crawler that scores pages with embeddings and keyword matching.",
+          stack: ["Python", "FastAPI", "Transformers", "BM25"],
           github: "https://github.com/swayamsaini/ARACHNE-Net-Adaptive-Relevance-Aware-Crawling-via-Hybrid-Neural-and-Lexical-Evaluation",
           demo: "",
           metrics: [
-            "<strong>Scoring Formula:</strong> Depth-bounded BFS (max depth 3, link cap 20) with 60% semantic, 25% BM25Okapi, 15% positional + sigmoid normalization.",
-            "<strong>Correlation:</strong> Pearson r = 0.959 (Hybrid) vs 0.380 (Embedding-only).",
-            "<strong>Classification:</strong> Optimal 0.40 threshold achieves 90% accuracy, 93% SAVE precision, and 83% PRUNE recall."
+            "Relevance scores correlate 0.959 with human judgment (embeddings alone: 0.38).",
+            "90% accuracy and 93% precision when deciding which pages to keep."
           ]
         },
         {
-          id: "kvstore",
-          shortDesc: "Upcoming storage-engine build under active development—durable KV internals & benchmarks soon.",
-          name: "KV Store",
-          upcoming: true,
-          desc: "Upcoming storage-engine build under active development on GitHub—focused on fast, durable key-value persistence, clean internals, and reproducible benchmarks.",
-          stack: ["Upcoming", "Storage Engine", "Systems", "Name TBD"],
-          github: "https://github.com/swayamsaini",
+          id: "mnemo",
+          name: "Mnemo",
+          shortDesc: "An embedded key-value store in Go with a B-tree index and group commit, that rebuilds itself from its write-ahead log on every start.",
+          desc: "A single-node key-value store in Go.",
+          stack: ["Go", "B-tree", "WAL"],
+          github: "https://github.com/swayamsaini/Mnemo",
           demo: "",
           metrics: [
-            "<strong>Status:</strong> Active development on GitHub—final name, architecture write-up, and benchmark suite coming soon."
-          ]
-        },
-        {
-          id: "owl",
-          shortDesc: "Upcoming open-source project in active development on GitHub—architecture & rebrand soon.",
-          name: "Owl",
-          upcoming: true,
-          desc: "Upcoming open-source project currently in active development on GitHub—full architecture notes, demos, and final rebrand dropping soon.",
-          stack: ["Upcoming", "In Development", "Open Source", "Name TBD"],
-          github: "https://github.com/swayamsaini",
-          demo: "",
-          metrics: [
-            "<strong>Status:</strong> Active development on GitHub—final name, technical breakdown, and live benchmarks coming soon."
+            "Group commit: one fsync per 500 writes or 2 ms.",
+            "About 650K writes/s and 4.7M cached reads/s on a laptop."
           ]
         }
       ];
-
-
 
       const expandedProjects = {};
       let activeSkillCategory = "all";
@@ -3856,32 +4175,57 @@
       }
 
       // Curated spacious default layout on the infinite canvas (generous breathing room, slight playful tilt)
-      const CANVAS_DEFAULT_LAYOUT = {
-        banyankv: { x: 60,  y: 55,  tilt: -1.4 },
-        tardidb:  { x: 470, y: 25,  tilt:  1.2 },
-        wald:     { x: 880, y: 65,  tilt: -1.1 },
-        arachne:  { x: 110, y: 375, tilt:  1.3 },
-        kvstore:  { x: 515, y: 345, tilt: -1.2 },
-        owl:      { x: 920, y: 385, tilt:  1.5 }
-      };
-
       const CANVAS_LINKS = [
-        ["banyankv", "tardidb"],
-        ["tardidb", "wald"],
-        ["tardidb", "kvstore"],
-        ["banyankv", "arachne"],
-        ["wald", "owl"],
-        ["arachne", "kvstore"],
-        ["kvstore", "owl"]
+        ["tardidb", "banyankv"],
+        ["banyankv", "wald"],
+        ["tardidb", "arachne"],
+        ["banyankv", "mnemo"],
+        ["arachne", "mnemo"]
       ];
 
       const canvasCardPos = {};
       let canvasTopZ = 10;
 
+      // Default layout: a true grid on the canvas. 3 equal columns, one shared gap,
+      // every card in a row starts on the same top line and ends on the same bottom line,
+      // no resting tilt (cards only tilt while you hover them, following the cursor).
+      const CANVAS_COL_W = 340;
+      const CANVAS_GAP = 48;
       function initCanvasCardPositions() {
+        const container = document.getElementById("projects-container");
+        const rowCardH = [];
         PROJECTS.forEach((p, idx) => {
-          const def = CANVAS_DEFAULT_LAYOUT[p.id] || { x: 60 + (idx % 3) * 400, y: 50 + Math.floor(idx / 3) * 320, tilt: 0 };
-          canvasCardPos[p.id] = { x: def.x, y: def.y, tilt: def.tilt };
+          const card = container && container.querySelector(`.canvas-node[data-node-id="${p.id}"] .project-card`);
+          if (card) card.style.minHeight = "";
+          const r = Math.floor(idx / 3);
+          rowCardH[r] = Math.max(rowCardH[r] || 0, card ? card.offsetHeight : 300);
+        });
+        const nodeExtra = (() => {
+          const node = container && container.querySelector(".canvas-node");
+          const card = node && node.querySelector(".project-card");
+          return node && card ? Math.max(0, node.offsetHeight - card.offsetHeight) : 0;
+        })();
+        let y = 0;
+        const rowY = rowCardH.map((h) => { const top = y; y += h + nodeExtra + CANVAS_GAP; return top; });
+        PROJECTS.forEach((p, idx) => {
+          const r = Math.floor(idx / 3);
+          const c = idx % 3;
+          const inRow = Math.min(3, PROJECTS.length - r * 3);
+          const rowOffset = ((3 - inRow) * (CANVAS_COL_W + CANVAS_GAP)) / 2; // centre a short row
+          canvasCardPos[p.id] = { x: rowOffset + c * (CANVAS_COL_W + CANVAS_GAP), y: rowY[r], tilt: 0 };
+          const card = container && container.querySelector(`.canvas-node[data-node-id="${p.id}"] .project-card`);
+          if (card) card.style.minHeight = rowCardH[r] + "px"; // equal heights within a row
+        });
+      }
+      function applyCanvasCardPositions() {
+        const container = document.getElementById("projects-container");
+        PROJECTS.forEach((p) => {
+          const node = container && container.querySelector(`.canvas-node[data-node-id="${p.id}"]`);
+          const pos = canvasCardPos[p.id];
+          if (node && pos) {
+            node.style.transform = `translate3d(${pos.x}px, ${pos.y}px, 0)`;
+            node.style.setProperty("--card-tilt", "0deg");
+          }
         });
       }
       initCanvasCardPositions();
@@ -3958,7 +4302,7 @@
                   </div>
                   <div class="card-footer-row">
                     <button type="button" class="canvas-open-btn" data-open-modal="${p.id}">
-                      ${p.upcoming ? "Preview details →" : "Open benchmarks & story →"}
+                      Read the full story →
                     </button>
                   </div>
                 </div>
@@ -4098,10 +4442,11 @@
           const pad = 44;
           const contentW = Math.max(200, maxX - minX);
           const contentH = Math.max(200, maxY - minY);
-          const fitZ = clampZoom(Math.min((vw - pad * 2) / contentW, (vh - pad * 2 - 26) / contentH, 0.96));
+          const hudSpace = 96; // keep the cards clear of the hint + zoom controls at the bottom
+          const fitZ = clampZoom(Math.min((vw - pad * 2) / contentW, (vh - pad * 2 - hudSpace) / contentH, 0.96));
           targetZoom = fitZ;
           targetX = (vw - contentW * fitZ) * 0.5 - minX * fitZ;
-          targetY = (vh - 20 - contentH * fitZ) * 0.5 - minY * fitZ;
+          targetY = (vh - hudSpace - contentH * fitZ) * 0.5 + pad * 0.25 - minY * fitZ;
           if (immediate) {
             camX = targetX;
             camY = targetY;
@@ -4132,15 +4477,21 @@
         const listMQ = window.matchMedia("(max-width: 720px), (hover: none) and (pointer: coarse)");
         let listMode = false;
         function applyListMode() {
-          listMode = listMQ.matches;
+          listMode = listMQ.matches; // canvas on desktop, plain list on phones
           viewport.classList.toggle("projects-list-mode", listMode);
           if (listMode) {
+            projectsContainer.querySelectorAll(".project-card").forEach((c) => { c.style.minHeight = ""; });
             viewport.removeAttribute("tabindex");
             viewport.setAttribute("aria-label", "Projects");
           } else {
             viewport.setAttribute("tabindex", "0");
             viewport.setAttribute("aria-label", "Interactive infinite project canvas. Drag board to pan, drag any project card to move it, or use zoom controls.");
-            requestAnimationFrame(() => { fitAllCards(true); updateCanvasWires(); });
+            requestAnimationFrame(() => {
+              initCanvasCardPositions();
+              applyCanvasCardPositions();
+              fitAllCards(true);
+              updateCanvasWires();
+            });
           }
         }
         if (listMQ.addEventListener) listMQ.addEventListener("change", applyListMode);
@@ -4252,6 +4603,8 @@
           window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches
         );
         let lensTargetId = null;
+        let dwellTimer = null;
+        let dwellNode = null;
         let lensEntryRect = null;
         let lensFinalRect = null;
         let lensEnteredAt = 0;
@@ -4302,9 +4655,25 @@
             bottom: vpRect.top + destCy + finalH * 0.5
           };
 
+          // size the frosted layer to cover the visible board, before AND after the zoom
+          const blurEl = viewport.querySelector(".canvas-lens-blur");
+          if (blurEl) {
+            const toWorld = (sx, sy, lx, ly, ls) => [((sx - lx) / ls - camX) / camZoom, ((sy - ly) / ls - camY) / camZoom];
+            const a0 = toWorld(0, 0, 0, 0, 1), a1 = toWorld(vw, vh, 0, 0, 1);
+            const b0 = toWorld(0, 0, tx, ty, safeScale), b1 = toWorld(vw, vh, tx, ty, safeScale);
+            const m = 40 / camZoom;
+            const x0 = Math.min(a0[0], b0[0]) - m, y0 = Math.min(a0[1], b0[1]) - m;
+            const x1 = Math.max(a1[0], b1[0]) + m, y1 = Math.max(a1[1], b1[1]) + m;
+            blurEl.style.left = x0.toFixed(1) + "px";
+            blurEl.style.top = y0.toFixed(1) + "px";
+            blurEl.style.width = (x1 - x0).toFixed(1) + "px";
+            blurEl.style.height = (y1 - y0).toFixed(1) + "px";
+          }
+
           lensTargetId = id;
           lensEnteredAt = performance.now();
           viewport.classList.add("lens-zoomed");
+          document.body.classList.add("lens-active");
           projectsContainer.querySelectorAll(".canvas-node").forEach((n) => {
             n.classList.toggle("is-lens-target", n === nodeEl);
           });
@@ -4318,6 +4687,8 @@
           lensEntryRect = null;
           lensFinalRect = null;
           viewport.classList.remove("lens-zoomed");
+          document.body.classList.remove("lens-active");
+          dwellNode = null;
           projectsContainer.querySelectorAll(".canvas-node.is-lens-target").forEach((n) => {
             n.classList.remove("is-lens-target");
           });
@@ -4347,12 +4718,28 @@
             }
 
             const overNode = e.target.closest(".canvas-node");
-            if (overNode) {
-              zoomLensIntoCard(overNode);
+            if (overNode !== dwellNode) {
+              clearTimeout(dwellTimer);
+              dwellNode = overNode;
+              if (overNode) {
+                // only zoom when the cursor rests on a card for a moment
+                dwellTimer = setTimeout(() => {
+                  if (dwellNode === overNode && !mode) zoomLensIntoCard(overNode);
+                }, 260);
+              }
             }
           });
 
+          // scrolling the page while zoomed in always releases the zoom + blur
+          window.addEventListener("scroll", () => {
+            clearTimeout(dwellTimer);
+            dwellNode = null;
+            if (lensTargetId && !mode) resetLensZoom();
+          }, { passive: true });
+
           viewport.addEventListener("pointerleave", () => {
+            clearTimeout(dwellTimer);
+            dwellNode = null;
             if (!mode) resetLensZoom();
           });
         }
@@ -4360,17 +4747,20 @@
         // Butter-smooth 2-finger trackpad pan inside the Projects plane + pinch/Ctrl+scroll zoom
         viewport.addEventListener("wheel", (e) => {
           if (listMode) return;
+          // A normal vertical scroll ALWAYS scrolls the page, so the board can never trap you.
+          // Pan: drag, swipe sideways on a trackpad, or Shift+scroll. Zoom: pinch / Ctrl+scroll
+          // after clicking the board.
           const zoomGesture = e.ctrlKey || e.metaKey;
-          const horizontal = Math.abs(e.deltaX) > Math.abs(e.deltaY);
-          if (!boardEngaged && !(horizontal && !zoomGesture)) return; // page scroll / browser zoom
-          e.preventDefault();
-          resetLensZoom();
-          if (e.ctrlKey || e.metaKey) {
+          const sideways = Math.abs(e.deltaX) > Math.abs(e.deltaY) || e.shiftKey;
+          if (zoomGesture && boardEngaged) {
+            e.preventDefault();
+            resetLensZoom();
             const factor = e.deltaY < 0 ? 1.10 : 0.91;
             zoomAround(targetZoom * factor, e.clientX, e.clientY);
-          } else {
-            targetX -= e.deltaX;
-            targetY -= e.deltaY;
+          } else if (sideways && !zoomGesture) {
+            e.preventDefault();
+            resetLensZoom();
+            targetX -= e.shiftKey && !e.deltaX ? e.deltaY : e.deltaX;
             clampCameraTargets();
             ensureAnim();
           }
@@ -4470,6 +4860,7 @@
         const stage = document.getElementById("skills-sticky-stage");
         const hViewport = document.getElementById("skills-h-viewport");
         const track = document.getElementById("skills-container");
+        const glowEl = document.getElementById("skills-glow");
         const fill = document.getElementById("skills-runway-fill");
         const pills = Array.from(skillFilters.querySelectorAll(".filter-pill"));
         if (!runway || !stage || !hViewport || !track) return;
@@ -4486,10 +4877,14 @@
         let stickyTop = 84;
         let isStatic = false;
         function updateRunwayMode() {
-          stickyTop = (headerEl ? headerEl.offsetHeight : 67) + 16;
-          document.documentElement.style.setProperty("--skills-sticky-top", stickyTop + "px");
+          const headerH = headerEl ? headerEl.offsetHeight : 67;
           const wasStatic = runway.classList.contains("is-static");
           runway.classList.remove("is-static");
+          // pin the section vertically centred in the space under the header, so there's
+          // no big empty block below the cards while they slide
+          const free = window.innerHeight - headerH;
+          stickyTop = Math.round(headerH + Math.max(16, (free - stage.offsetHeight) / 2));
+          document.documentElement.style.setProperty("--skills-sticky-top", stickyTop + "px");
           const needed = stage.offsetHeight + stickyTop + 8;
           isStatic = window.innerHeight < needed;
           runway.classList.toggle("is-static", isStatic);
@@ -4557,59 +4952,60 @@
             return;
           }
           if (!cards.length) return;
-          const vpW = hViewport.clientWidth || 900;
+          const cs = getComputedStyle(hViewport);
+          const vpW = (hViewport.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) || 900;
           const firstCard = cards[0];
           const lastCard = cards[cards.length - 1];
 
-          // Exact mathematical centering: p=0 centers Languages, p=1 centers Core CS (100% exact on every card!)
-          const firstCenter = firstCard.offsetLeft + firstCard.offsetWidth * 0.5;
-          const lastCenter = lastCard.offsetLeft + lastCard.offsetWidth * 0.5;
-          const shiftStart = firstCenter - vpW * 0.5;
-          const shiftEnd = lastCenter - vpW * 0.5;
-          // Phones: each card rests centred for part of the scroll, then glides to the next,
-          // so you never stop with two cards half off-screen
-          let pPos = p;
-          if (window.innerWidth <= 720 && cards.length > 1) {
-            const seg = p * (cards.length - 1);
-            const i = Math.min(cards.length - 2, Math.floor(seg));
-            const f = Math.min(1, Math.max(0, (seg - i - 0.28) / 0.44));
-            pPos = (i + f * f * (3 - 2 * f)) / (cards.length - 1);
-          }
+          // Left-aligned (like Apple's carousels): the active card's left edge sits on the
+          // section's left edge, the next card peeks in, and the last card ends flush right.
+          const shiftStart = firstCard.offsetLeft;
+          const shiftEnd = Math.max(shiftStart, lastCard.offsetLeft + lastCard.offsetWidth - vpW);
+          // Cards move continuously with the progress bar (no rest/glide steps)
+          const pPos = p;
           const shiftX = shiftStart + pPos * (shiftEnd - shiftStart);
 
           track.style.transform = `translate3d(${(-shiftX).toFixed(2)}px, 0, 0)`;
+          // Soft edge fades for cards that are cut off, sized so they can never reach the
+          // card in focus (the focus window glides continuously between cards).
+          {
+            const fpos = pPos * (cards.length - 1);
+            const j0 = Math.min(cards.length - 1, Math.max(0, Math.floor(fpos)));
+            const j1 = Math.min(cards.length - 1, j0 + 1);
+            const ft = Math.min(1, Math.max(0, fpos - j0));
+            const winL = track.offsetLeft + cards[j0].offsetLeft * (1 - ft) + cards[j1].offsetLeft * ft - shiftX;
+            const winR = winL + cards[j0].offsetWidth * (1 - ft) + cards[j1].offsetWidth * ft;
+            const fadeL = Math.min(64, Math.max(0, winL - 2));
+            const fadeR = Math.min(64, Math.max(0, hViewport.clientWidth - winR - 2));
+            hViewport.style.setProperty("--fadeL", fadeL.toFixed(1) + "px");
+            hViewport.style.setProperty("--fadeR", fadeR.toFixed(1) + "px");
+          }
           if (fill) fill.style.width = `${(p * 100).toFixed(1)}%`;
 
-          // Continuous cinematic rack-focus with a wide razor-sharp center reading plateau
-          const vpCenter = shiftX + vpW * 0.5;
-          let bestIdx = 0;
-          let bestFocus = -1;
-
-          // PERF: read all geometry first, THEN write styles (reading between writes forced
-          // the browser to recalculate styles once per card per frame)
-          const geo = cards.map((card) => [card.offsetLeft + card.offsetWidth * 0.5, card.offsetWidth]);
-
+          // Focus by position in the sequence: the active card is fully lit, others dim softly.
+          // No scaling, so every card keeps the same size and edges stay on the grid.
+          const pos = pPos * (cards.length - 1);
+          const bestIdx = Math.min(cards.length - 1, Math.max(0, Math.round(pos)));
+          if (glowEl) {
+            const i0 = Math.min(cards.length - 1, Math.max(0, Math.floor(pos)));
+            const i1 = Math.min(cards.length - 1, i0 + 1);
+            const t = Math.min(1, Math.max(0, pos - i0));
+            const c0 = cards[i0], c1 = cards[i1];
+            const cx = track.offsetLeft + (c0.offsetLeft + c0.offsetWidth / 2) * (1 - t) + (c1.offsetLeft + c1.offsetWidth / 2) * t - shiftX;
+            const cy = track.offsetTop + c0.offsetTop + Math.max(c0.offsetHeight, c1.offsetHeight) / 2;
+            const gw = glowEl.offsetWidth, gh = glowEl.offsetHeight;
+            glowEl.style.transform = `translate3d(${(cx - gw / 2).toFixed(1)}px, ${(cy - gh / 2).toFixed(1)}px, 0)`;
+          }
           cards.forEach((card, i) => {
-            const cardCenter = geo[i][0];
-            const normDist = Math.abs(cardCenter - vpCenter) / Math.max(220, geo[i][1] * 0.92);
-            // Smooth Gaussian focus (1.0 at dead center -> 0.0 on sides)
-            const focus = Math.exp(-normDist * normDist * 2.2);
-
-            const scale = 0.84 + 0.16 * focus; // 0.84x side -> exact 1.00x razor-sharp center
-            const opacity = 0.34 + 0.66 * focus;
-
-            card.style.scale = scale >= 0.996 ? "1" : scale.toFixed(4);
-            // PERF: animated blur() re-rendered every card every frame; opacity+scale give the
-            // same "side cards out of focus" feel almost for free
+            const d = Math.min(1, Math.abs(pos - i));
+            const f = 1 - d;                       // 1 = fully in focus, 0 = neighbour
+            const ease = f * f * (3 - 2 * f);      // smoothstep, so the pop eases in and out
+            card.style.scale = "";
             card.style.filter = "";
-            card.style.opacity = opacity.toFixed(3);
-            card.style.zIndex = String(Math.round(1 + focus * 10));
-            card.classList.toggle("is-skill-focused", focus > 0.72);
-
-            if (focus > bestFocus) {
-              bestFocus = focus;
-              bestIdx = i;
-            }
+            card.style.opacity = (0.5 + 0.5 * ease).toFixed(3);
+            card.style.setProperty("--focus", ease.toFixed(3));
+            card.style.zIndex = String(1 + Math.round(ease * 5));
+            card.classList.toggle("is-skill-focused", i === bestIdx);
           });
 
           setActiveTab(bestIdx);
@@ -4842,150 +5238,86 @@
         wald: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M3 4v16"/><path d="M5 10l14-4" stroke-dasharray="2.5 2.5"/><path d="M5 17l14-4" stroke-dasharray="2.5 2.5"/><path d="M5 15l4-2 3 1.5 4-4.5 3-1"/></svg>`,
         // ARACHNE-Net Spiderweb / Hybrid Neural Graph icon
         arachne: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5v19"/><path d="M2.5 12h19"/><path d="M5.3 5.3l13.4 13.4"/><path d="M18.7 5.3L5.3 18.7"/></svg>`,
-        // KV Store (layered storage blocks icon)
-        kvstore: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v6c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-6"/><path d="M4.5 11.5v6c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-6"/></svg>`,
-        // Owl (minimal geometric owl icon)
-        owl: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4.5l3 2.2a7 7 0 0 1 6 0l3-2.2v5.3a6.5 6.5 0 0 1-12 0V4.5Z"/><circle cx="9.2" cy="10.2" r="1.4"/><circle cx="14.8" cy="10.2" r="1.4"/><path d="M12 11.8l-1 1.6h2l-1-1.6Z"/><path d="M8.5 16.5c1 2.2 2.2 3.3 3.5 3.3s2.5-1.1 3.5-3.3"/></svg>`
+        // Mnemo (layered storage)
+        mnemo: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v6c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-6"/><path d="M4.5 11.5v6c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-6"/></svg>`
       };
 
       const PROJECT_DETAILS = {
-        banyankv: {
-          subtitle: "Pure-PyTorch Mini LLM Inference Engine · Qwen/Qwen2.5-0.5B",
+        tardidb: {
+          subtitle: "Distributed key-value store · Go, standard library only",
           cards: [
-            {
-              label: "Why the Name — BanyanKV",
-              text: "Named after the banyan tree: one shared root trunk branching outward into many independent trajectories—mirroring how the Radix Tree-KV prefix cache shares a single prompt root across parallel reasoning branches without duplicating KV memory."
-            },
-            {
-              label: "Overview",
-              text: "Built from scratch in pure PyTorch (v1.0.0) to implement modern LLM serving primitives end-to-end and benchmark them on real GPU hardware."
-            },
-            {
-              label: "Architecture",
-              bullets: [
-                "<strong>Phases 0–1:</strong> Scratch Qwen2 decoder paired with a 16-token Paged KV Cache and Copy-on-Write (CoW).",
-                "<strong>Phases 2–3:</strong> Iteration-level Continuous Batching with LIFO preemption and a Radix Tree-KV prefix cache with LRU eviction.",
-                "<strong>Phases 4–5:</strong> Lossless Speculative Decoding with cross-boundary KV rollback and CUDA-synced benchmarking."
-              ]
-            },
-            {
-              label: "Verified Kaggle Tesla T4 x2 Benchmarks",
-              bullets: [
-                "<strong>Exactness:</strong> 12/12 pytest checks passing in 40.60s, including exact match against Hugging Face Qwen2.5-0.5B.",
-                "<strong>Throughput (Best-of-8 FP16):</strong> 26.52 ± 0.73 tok/s (+7.15% over 24.75 ± 1.18 tok/s without Radix).",
-                "<strong>Latency:</strong> TTFT p50 lowered to 177.02 ms (-20.55%) and E2E p99 lowered to 10,020.75 ms (-9.06%)."
-              ]
-            }
+            { label: "Why the name", text: "Tardigrades are tiny animals that survive almost anything. This database is built to keep working when machines crash, messages get lost and the network splits." },
+            { label: "What I built", bullets: [
+              "Raft from scratch: leader election, log replication with fast backtracking, persistence, snapshots and ReadIndex reads.",
+              "My own LSM-tree storage engine: a CRC-checked write-ahead log that survives torn writes, a skip-list memtable, SSTables, Bloom filters and compaction.",
+              "Multi-Raft sharding with online shard migration, Percolator-style cross-shard transactions, and a TLA+ spec for election safety."
+            ] },
+            { label: "How I tested it", text: "A deterministic simulator drops, duplicates and reorders messages, partitions the network and crashes nodes, all driven by one seed, so any bug can be replayed exactly. A linearizability checker then verifies every client operation." },
+            { label: "Results", bullets: [
+              "2,694 operations verified across 30 seeded 5-node runs, zero violations.",
+              "23 tests across 8 packages, clean under Go's race detector.",
+              "fsync costs 2.83 ms per write versus 9.5 µs without it, which is why the WAL batches its syncs."
+            ] }
           ]
         },
-        tardidb: {
-          subtitle: "Zero-Dependency Go Distributed Key-Value Store",
+        banyankv: {
+          subtitle: "LLM inference engine · PyTorch · Qwen2.5-0.5B",
           cards: [
-            {
-              label: "Why the Name — TardiDB",
-              text: "Named after the tardigrade (\"water bear\"), renowned for surviving extreme environments—capturing the database's fault-tolerant resilience under network partitions, deterministic chaos simulation, and live leader SIGKILL crashes without losing committed data."
-            },
-            {
-              label: "Overview",
-              text: "A zero-dependency distributed Key-Value store engineered in Go from the storage engine up through consensus, sharding, transactions, and formal verification."
-            },
-            {
-              label: "Architecture",
-              bullets: [
-                "<strong>Core Engine:</strong> Custom LSM-Tree (pkg/storage), pure deterministic Raft (pkg/raft), and deduplicated KV state machine (pkg/kv).",
-                "<strong>Sharding &amp; Transactions:</strong> Multi-Raft sharding (pkg/shard), Percolator MVCC 2PC (pkg/txn), Protobuf (proto/kvraft.proto), and TLA+ specification (tla/RaftKV.tla).",
-                "<strong>Simulation &amp; Telemetry:</strong> 64-bit seeded Deterministic Simulation Testing with a P-compositionality linearizability checker (pkg/sim) plus real 3-node TCP server (pkg/server)."
-              ]
-            },
-            {
-              label: "Verified Benchmarks &amp; Tests",
-              bullets: [
-                "<strong>Suite &amp; DST:</strong> 23/23 Go tests pass across 7 packages; 2,694 linearizable ops verified across 30 seeded 5-node DST runs in 0.69s.",
-                "<strong>Live Chaos:</strong> 1,000 Puts at 2,879 ops/sec with 0 errors (p50=0.00ms, p99=8.14ms, p999=10.37ms) under live Leader SIGKILL.",
-                "<strong>Storage &amp; Cluster:</strong> Measured 2.83ms (fsync) vs 9.53μs (NoSync, 297x gap); 3-node TCP cluster verified in 0.40s."
-              ]
-            }
+            { label: "Why the name", text: "A banyan tree grows from one trunk into many branches. Here, many generations branch from one shared prompt, and the cache stores that prompt only once." },
+            { label: "What I built", bullets: [
+              "The Qwen2.5-0.5B decoder (RMSNorm, RoPE, grouped-query attention, SwiGLU), checked token for token against Hugging Face. The test caught missing q/k/v biases that silently skewed the output.",
+              "A 16-token paged KV cache with copy-on-write and a radix prefix tree, so Best-of-N branches share prompt memory.",
+              "Continuous batching with preemption, and speculative decoding that rolls back KV blocks without leaking memory."
+            ] },
+            { label: "Results (single Tesla T4, FP16, Best-of-8, 5 repeats)", bullets: [
+              "Median time-to-first-token: 222.8 to 177.0 ms (20.6% faster).",
+              "p99 end-to-end latency down 9%. Throughput rose 7%, but the confidence intervals overlap, so I treat that as suggestive.",
+              "12 tests, including the Hugging Face parity test, pass."
+            ] }
           ]
         },
         wald: {
-          subtitle: "Experimentation & Causal Impact Platform · DuckDB + dbt Core",
+          subtitle: "Experimentation & causal inference · dbt, DuckDB, Python",
           cards: [
-            {
-              label: "Why the Name — Wald",
-              text: "Named after Abraham Wald, the statistician who pioneered Sequential Probability Ratio Testing (SPRT) and famously exposed WWII aircraft survivorship bias—reflecting the platform's commitment to statistical rigor and causal truth over naive metrics."
-            },
-            {
-              label: "Overview",
-              text: "An end-to-end experimentation and causal inference platform uniting a reconciled analytical warehouse with variance reduction, sequential diagnostics, and quasi-experimental analysis."
-            },
-            {
-              label: "Architecture",
-              bullets: [
-                "<strong>Data Layer:</strong> DuckDB + dbt Core 1.12 (wald_warehouse) with 63 models and automated data quality tests passing.",
-                "<strong>Statistical Engine:</strong> Custom src/expkit and src/expkit/causal modules (5/5 pytest passing) powering a 6-page Streamlit app."
-              ]
-            },
-            {
-              label: "Verified Olist Results",
-              bullets: [
-                "<strong>GMV Reconciliation:</strong> 3-route reconciliation verified at R$ 13,221,498.11 across 97,819 orders.",
-                "<strong>Experimentation:</strong> 626 eligible sellers (T=328, C=298), SRM PASS (p = 0.2305), CUPED variance reduction of 63.97% (achieved MDE 24.99%), estimate -R$ 18.27 (95% CI [-R$ 292.44, +R$ 255.90], p = 0.896).",
-                "<strong>Causal DiD:</strong> 2018 Truckers' Strike analysis measured +0.31 extra delivery days on interstate orders."
-              ]
-            }
+            { label: "Why the name", text: "Abraham Wald invented sequential testing and spotted the survivorship bias in WWII bomber data. Both ideas are at the heart of this project." },
+            { label: "What I built", bullets: [
+              "A dbt warehouse over ~100K Olist orders: 63 models and 41 data tests, with separate order- and item-level models so nothing is double counted.",
+              "An A/B testing engine: hash-based assignment, sample-ratio checks, CUPED and regression adjustment, sequential stopping rules and guardrail metrics.",
+              "A difference-in-differences study of the May 2018 Brazilian truckers' strike, and a 6-page Streamlit app."
+            ] },
+            { label: "Results", bullets: [
+              "R$13.2M of sales reconciles across three independent paths.",
+              "CUPED removed 64% of the variance. The test on 626 sellers was still underpowered, so the decision memo recommends a targeted follow-up rather than a rollout.",
+              "The strike added about 0.31 days to interstate deliveries."
+            ] }
           ]
         },
         arachne: {
-          subtitle: "Adaptive Relevance-Aware Hybrid Neural & Lexical Crawler",
+          subtitle: "Focused web crawler · FastAPI, Sentence-Transformers, BM25",
           cards: [
-            {
-              label: "Why the Name — ARACHNE-Net",
-              text: "Inspired by Arachne, the mythological master weaver, and short for Adaptive Relevance-Aware Crawling via Hybrid Neural and Lexical Evaluation—capturing how the crawler selectively weaves through web graphs by scoring and pruning branches in real time."
-            },
-            {
-              label: "Overview",
-              text: "A real-time adaptive web crawler that fuses dense semantic embeddings with lexical scoring to stay on-topic and prune irrelevant branches during traversal."
-            },
-            {
-              label: "Architecture",
-              bullets: [
-                "<strong>Runtime:</strong> FastAPI + Uvicorn + live WebSocket (/ws) driving depth-bounded BFS (collections.deque, max depth 3, link cap 20).",
-                "<strong>Hybrid Scorer:</strong> all-MiniLM-L6-v2 (60%) + BM25Okapi (25%) + Positional prior (15%) with sigmoid normalization and optional ms-marco-MiniLM-L-6-v2 Cross-Encoder."
-              ]
-            },
-            {
-              label: "Verified Evaluation Metrics",
-              bullets: [
-                "<strong>Correlation Lift:</strong> Pearson r = 0.959 (Hybrid) compared to 0.380 (Embedding-only).",
-                "<strong>Classification:</strong> Optimal 0.40 threshold delivers 90% accuracy, 93% SAVE precision, and 83% PRUNE recall (balanced 50/30/20 predicts 89%)."
-              ]
-            }
+            { label: "Why the name", text: "Arachne was the weaver of Greek myth. The crawler weaves through the web graph, keeping the threads that matter and cutting the rest." },
+            { label: "What I built", bullets: [
+              "An async, depth-bounded crawler that scores each page before following its links, with every save/prune decision streamed live to a web UI.",
+              "Embeddings alone matched human judgment poorly (0.38), so the score blends MiniLM similarity (60%), BM25 (25%) and title/position cues (15%), with optional cross-encoder reranking."
+            ] },
+            { label: "Results (40-case benchmark)", bullets: [
+              "0.959 Pearson correlation with human relevance labels.",
+              "At a 0.40 threshold: 90% accuracy, 93% precision on pages it keeps."
+            ] }
           ]
         },
-        kvstore: {
-          subtitle: "Upcoming Build · Working Title (Rebrand Coming Soon)",
+        mnemo: {
+          subtitle: "Embedded key-value store · Go",
           cards: [
-            {
-              label: "Status — Upcoming Build",
-              text: "Currently in active development on GitHub. Final project name, deep-dive architecture walkthrough, and reproducible benchmark suite will be published here once the release lands."
-            },
-            {
-              label: "Focus Area",
-              text: "Exploring low-level key-value storage internals, durability trade-offs, and high-throughput read/write paths from scratch."
-            }
-          ]
-        },
-        owl: {
-          subtitle: "Upcoming Build · Working Title (Rebrand Coming Soon)",
-          cards: [
-            {
-              label: "Status — Upcoming Build",
-              text: "Currently in active development on GitHub. Final name, architecture breakdown, and verified results will be added here as soon as the project is ready for release."
-            },
-            {
-              label: "Stay Tuned",
-              text: "Follow progress directly on GitHub—this slot is reserved for the full write-up and interactive walkthrough."
-            }
+            { label: "Why the name", text: "Mnemosyne was the Greek goddess of memory. Mnemo serves reads from memory and can always recall everything from its log." },
+            { label: "What I built", bullets: [
+              "A B-tree index, an in-memory read cache, transactions, prefix scans, a CLI and an HTTP API.",
+              "Group commit: writes go into a double buffer and share one fsync per 500 entries or 2 ms.",
+              "On startup it rebuilds the index by replaying the write-ahead log, instead of trusting a possibly stale snapshot."
+            ] },
+            { label: "Results", bullets: [
+              "About 650K writes/s and 4.7M cached reads/s across 10 runs of 100K operations on a laptop."
+            ] }
           ]
         }
       };
@@ -5101,19 +5433,19 @@
       // Smooth ChatGPT-style domino streaming About section
       const ABOUT_BLOCKS = [
         {
-          label: "Profile",
-          meta: "Backend / Systems & AI/ML",
-          text: "I'm a Backend, Systems, and AI/ML Engineer focused on building core infrastructure from scratch—from pure-PyTorch LLM inference engines and deterministic Raft key-value stores to causal experimentation platforms and hybrid neural-lexical web crawlers."
+          label: "About me",
+          meta: "Systems & ML",
+          text: "I like taking systems apart by rebuilding them. So far that has meant a Raft database, an LLM inference engine, an experimentation platform and a web crawler, each written from scratch and tested until I trusted the numbers."
         },
         {
-          label: "Education & Coursework",
-          meta: "Nov 2022 – Jun 2027",
-          text: "B.Tech in Artificial Intelligence and Machine Learning (AKTU, India). Grounded in Algorithms, Operating Systems, Computer Networks, Database Management Systems, Computer Organisation & Architecture, OOP, Software Engineering, and Computer Graphics."
+          label: "Education",
+          meta: "Class of 2027",
+          text: "Bachelor's in Artificial Intelligence and Machine Learning at Galgotias College of Engineering and Technology. The courses I use most are algorithms, operating systems, computer networks and databases."
         },
         {
-          label: "Mentorship, Teaching & Community",
-          meta: "30 Students Mentored",
-          text: "Mentored and personally taught 30 students since my second year with tailored explanations for complex CS concepts, authored technical breakdowns on algorithms and systems mechanics, facilitated first-year mentorship discussion rounds, and served as a core coordinator for the college cultural fest."
+          label: "Teaching",
+          meta: "30 students",
+          text: "I have taught and mentored 30 students since my second year, ran group-discussion rounds for first-years, and write short posts that break down algorithms and systems internals."
         }
       ];
 
@@ -5121,7 +5453,7 @@
       const aboutReplayBtn = document.getElementById("about-replay-btn");
       const aboutCloseBtn = document.getElementById("about-close-btn");
       const aboutDominoGrid = document.getElementById("about-domino-grid");
-      const aboutInstantBtn = document.getElementById("about-instant-btn");
+
       let aboutStreamTimers = [];
 
       function clearAboutTimers() {
@@ -5225,10 +5557,6 @@
       aboutReplayBtn.addEventListener("click", () => {
         runAboutDominoStream(false);
       });
-      aboutInstantBtn.addEventListener("click", () => {
-        runAboutDominoStream(true);
-      });
-
       document.querySelectorAll("[data-dsa-platform]").forEach((btn) => {
         btn.addEventListener("click", () => {
           const name = btn.getAttribute("data-dsa-platform");
@@ -5291,14 +5619,14 @@
           if (isCanvasCard) {
             const parentNode = card.closest(".canvas-node");
             if (!parentNode || !parentNode.classList.contains("is-dragging")) {
-              card.style.transition = "transform 0.14s ease-out, border-color 0.8s ease, box-shadow 0.8s ease";
+              card.style.transition = "transform 0.14s ease-out";
               card.style.transform =
                 `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-2px)`;
             }
           } else if (isSkillRunwayCard) {
             card.style.transition = "transform 0.14s ease-out, border-color 0.6s ease, box-shadow 0.6s ease";
             card.style.transform =
-              `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-3px)`;
+              `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg)`;
           } else {
             card.style.transform =
               `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-4px) scale(1.014)`;
@@ -5485,7 +5813,7 @@
           const cdt = lastCursorTs ? Math.min(4, (now - lastCursorTs) / (1000 / 60)) : 1;
           lastCursorTs = now;
           if (hasFinePointer) {
-            const follow = 1 - Math.pow(1 - 0.3, cdt);
+            const follow = 1 - Math.pow(1 - 0.42, cdt);
             ringX += (targetX - ringX) * follow;
             ringY += (targetY - ringY) * follow;
             ring.style.transform = `translate3d(${ringX.toFixed(1)}px, ${ringY.toFixed(1)}px, 0)`;
@@ -5825,28 +6153,28 @@
         const planets = [
           { name: "Mercury", rNorm: 0.25, size: 1.05, color: "#cbd5e1", speed: 0.0018, angle: 0.4,
             el: { a: 0.38709927, e: 0.20563593, L0: 252.25032350, Lr: 149472.67411175, w0: 77.45779628, wr: 0.16047689 },
-            base: 0.18, fs: 0.011, look: ["#e7e2dc", "#9b958f", "#4a4642"] },
+            base: 0.18, fs: 0.014, look: ["#e7e2dc", "#9b958f", "#4a4642"] },
           { name: "Venus", rNorm: 0.34, size: 1.25, color: "#fde68a", speed: 0.0013, angle: 2.2,
             el: { a: 0.72333566, e: 0.00677672, L0: 181.97909950, Lr: 58517.81538729, w0: 131.60246718, wr: 0.00268329 },
-            base: 0.26, fs: 0.016, look: ["#fff6dc", "#e3c98f", "#8a6f3e"], atmo: "rgba(255,232,180,0.35)" },
+            base: 0.26, fs: 0.021, look: ["#fff6dc", "#e3c98f", "#8a6f3e"], atmo: "rgba(255,232,180,0.35)" },
           { name: "Earth", rNorm: 0.44, size: 1.50, color: "#60a5fa", speed: 0.0010, angle: 4.1, isEarth: true,
             el: { a: 1.00000261, e: 0.01671123, L0: 100.46457166, Lr: 35999.37244981, w0: 102.93768193, wr: 0.32327364 },
-            base: 0.34, fs: 0.017, look: ["#bfe0ff", "#2f6fd1", "#0c2552"], atmo: "rgba(120,190,255,0.55)" },
+            base: 0.34, fs: 0.023, look: ["#bfe0ff", "#2f6fd1", "#0c2552"], atmo: "rgba(120,190,255,0.55)" },
           { name: "Mars", rNorm: 0.54, size: 1.15, color: "#f87171", speed: 0.0008, angle: 1.2,
             el: { a: 1.52371034, e: 0.09339410, L0: -4.55343205, Lr: 19140.30268499, w0: -23.94362959, wr: 0.44441088 },
-            base: 0.42, fs: 0.013, look: ["#ffc9a8", "#c1502e", "#5a1d0e"] },
+            base: 0.42, fs: 0.017, look: ["#ffc9a8", "#c1502e", "#5a1d0e"] },
           { name: "Jupiter", rNorm: 0.66, size: 1.85, color: "#fb923c", speed: 0.00055, angle: 5.1,
             el: { a: 5.20288700, e: 0.04838624, L0: 34.39644051, Lr: 3034.74612775, w0: 14.72847983, wr: 0.21252668 },
-            base: 0.56, fs: 0.036, look: ["#fbecd6", "#c9a27a", "#5e4128"], bands: true },
+            base: 0.56, fs: 0.052, look: ["#fbecd6", "#c9a27a", "#5e4128"], bands: true },
           { name: "Saturn", rNorm: 0.78, size: 1.55, color: "#fcd34d", speed: 0.00042, angle: 2.8, hasRing: true,
             el: { a: 9.53667594, e: 0.05386179, L0: 49.95424423, Lr: 1222.49362201, w0: 92.59887831, wr: -0.41897216 },
-            base: 0.69, fs: 0.029, look: ["#fdf0c8", "#d8bd7e", "#6b5631"], bands: true },
+            base: 0.69, fs: 0.040, look: ["#fdf0c8", "#d8bd7e", "#6b5631"], bands: true },
           { name: "Uranus", rNorm: 0.87, size: 1.25, color: "#67e8f9", speed: 0.00032, angle: 0.8,
             el: { a: 19.18916464, e: 0.04725744, L0: 313.23810451, Lr: 428.48202785, w0: 170.95427630, wr: 0.40805281 },
-            base: 0.82, fs: 0.022, look: ["#e2fbff", "#93d7e2", "#2f6a76"], atmo: "rgba(170,240,255,0.35)" },
+            base: 0.82, fs: 0.029, look: ["#e2fbff", "#93d7e2", "#2f6a76"], atmo: "rgba(170,240,255,0.35)" },
           { name: "Neptune", rNorm: 0.96, size: 1.25, color: "#3b82f6", speed: 0.00024, angle: 3.7,
             el: { a: 30.06992276, e: 0.00859048, L0: -55.12002969, Lr: 218.45945325, w0: 44.96476227, wr: -0.32241464 },
-            base: 0.95, fs: 0.021, look: ["#c9d8ff", "#3f63d8", "#121f5c"], atmo: "rgba(120,150,255,0.4)" }
+            base: 0.95, fs: 0.028, look: ["#c9d8ff", "#3f63d8", "#121f5c"], atmo: "rgba(120,150,255,0.4)" }
         ];
 
         // ---------- real positions for a date ----------
@@ -5967,33 +6295,420 @@
           return a + d * t;
         }
 
+        // ===================== REALISM LAYER =====================
+        // Procedural planet surfaces (made once, in the background), drawn as rotating spheres
+        // with axial tilt, real lighting from the Sun, moons, Saturn's ring system, an asteroid
+        // belt, a textured Sun with a corona, orbit trails and a Milky Way.
+
+        function makeFbm(seed) {
+          let s = seed >>> 0;
+          const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+          const G = 64, g = new Float32Array(G * G);
+          for (let i = 0; i < g.length; i++) g[i] = rnd();
+          const sm = (t) => t * t * (3 - 2 * t);
+          function vn(x, y, per) {
+            const xi = Math.floor(x), yi = Math.floor(y), xf = sm(x - xi), yf = sm(y - yi);
+            per = Math.min(per, G);
+            const x0 = ((xi % per) + per) % per, x1 = (x0 + 1) % per;
+            const y0 = Math.min(G - 1, Math.max(0, yi)), y1 = Math.min(G - 1, y0 + 1);
+            const a = g[y0 * G + x0], b = g[y0 * G + x1], c = g[y1 * G + x0], d = g[y1 * G + x1];
+            return a + (b - a) * xf + (c - a) * yf + (a - b - c + d) * xf * yf;
+          }
+          return (u, v, oct = 4, base = 4) => {
+            let f = 0, amp = 0.5, per = base, sum = 0;
+            for (let o = 0; o < oct; o++) { f += amp * vn(u * per, v * per * 0.5, per); sum += amp; amp *= 0.5; per *= 2; }
+            return f / sum;
+          };
+        }
+        const hex = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+        const lerpC = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+        const ramp = (stops, t) => {
+          t = Math.min(0.9999, Math.max(0, t));
+          const k = t * (stops.length - 1), i = Math.floor(k);
+          return lerpC(stops[i], stops[i + 1], k - i);
+        };
+
+        // surface "recipes" -> RGB(A) per texel
+        const SURF = {
+          Mercury: { w: 192, seed: 11, px(n, u, v) { const t = n(u, v, 5, 4); const c = ramp([hex("#5d5853"), hex("#8f8a84"), hex("#c9c3bb")], t); return c; }, craters: 70 },
+          Venus: { w: 192, seed: 23, px(n, u, v) { const t = n(u + 0.08 * Math.sin(v * 9), v, 4, 4) * 0.6 + 0.4 * (0.5 + 0.5 * Math.sin(v * 18 + n(u, v, 3, 4) * 6)); return ramp([hex("#b9925a"), hex("#e3c88f"), hex("#fbeccc")], t); } },
+          Earth: { w: 320, seed: 37, px(n, u, v) {
+            const lat = Math.abs(v - 0.5) * 2;
+            const h = n(u, v, 5, 3);
+            const ice = lat > 0.82 + 0.08 * (n(u, v, 3, 8) - 0.5);
+            if (ice) return hex("#eef3f8");
+            if (h > 0.56) { const t = n(u + 0.3, v, 4, 6); return lat > 0.6 ? ramp([hex("#7a7c62"), hex("#c9cfc9")], (lat - 0.6) * 2.5) : ramp([hex("#2f5a2c"), hex("#5c7a3a"), hex("#9b8a5a")], t * 1.2 - (lat < 0.25 ? 0 : 0.1)); }
+            return ramp([hex("#0b2457"), hex("#174a9a"), hex("#2a6cc0")], (h / 0.56) * 0.9);
+          } },
+          EarthClouds: { w: 320, seed: 41, alpha: true, px(n, u, v) { const t = n(u + 0.15 * Math.sin(v * 7), v, 5, 4); const a = Math.max(0, Math.min(1, (t - 0.5) / 0.22)); return [255, 255, 255, a * 230]; } },
+          Mars: { w: 192, seed: 53, px(n, u, v) { const lat = Math.abs(v - 0.5) * 2; if (lat > 0.88 + 0.06 * (n(u, v, 3, 8) - 0.5)) return hex("#f3eee8"); const t = n(u, v, 5, 4); return ramp([hex("#5e2312"), hex("#a5462a"), hex("#d97d4e"), hex("#e9a77a")], t); } },
+          Jupiter: { w: 384, seed: 67, px(n, u, v) {
+            const turb = n(u, v, 5, 4) - 0.5;
+            const t = v + turb * 0.045;
+            const band = 0.5 + 0.5 * Math.sin(t * Math.PI * 9 + Math.sin(t * 5) * 1.2);
+            const lat = Math.abs(v - 0.5) * 2;
+            let c = ramp([hex("#9a6d4b"), hex("#c49a72"), hex("#e2cdaa"), hex("#f1e6d2")], 0.25 + band * 0.55 + (n(u * 2, v, 3, 8) - 0.5) * 0.2 - lat * 0.12);
+            // Great Red Spot
+            const du = ((u - 0.3 + 1.5) % 1) - 0.5, dv = v - 0.64, d = (du * du) / 0.0036 + (dv * dv) / 0.0011;
+            if (d < 1) c = lerpC(c, hex("#b5523a"), (1 - d) * 0.85);
+            return c;
+          } },
+          Saturn: { w: 384, seed: 71, px(n, u, v) { const t = v + (n(u, v, 4, 4) - 0.5) * 0.02; const band = 0.5 + 0.5 * Math.sin(t * Math.PI * 8); const lat = Math.abs(v - 0.5) * 2; return ramp([hex("#b89a62"), hex("#d8bd7e"), hex("#ead6a6"), hex("#f4e7c6")], 0.35 + band * 0.4 - lat * 0.15); } },
+          Uranus: { w: 192, seed: 83, px(n, u, v) { const t = 0.55 + 0.25 * Math.sin(v * Math.PI * 6) * 0.15 + (n(u, v, 3, 4) - 0.5) * 0.06 + (v - 0.5) * 0.1; return ramp([hex("#6fb7c3"), hex("#a7e0e6"), hex("#d4f5f7")], t); } },
+          Neptune: { w: 192, seed: 97, px(n, u, v) {
+            const t = 0.5 + 0.3 * Math.sin(v * Math.PI * 8 + n(u, v, 3, 4) * 3) * 0.4 + (n(u, v, 4, 4) - 0.5) * 0.3;
+            let c = ramp([hex("#1b2f8a"), hex("#3157c9"), hex("#6f8ff0")], t);
+            const du = ((u - 0.62 + 1.5) % 1) - 0.5, dv = v - 0.58, d = (du * du) / 0.002 + (dv * dv) / 0.0009;
+            if (d < 1) c = lerpC(c, hex("#0d1650"), (1 - d) * 0.8);
+            if (Math.abs(v - 0.45) < 0.012 && n(u * 3, v, 2, 8) > 0.55) c = lerpC(c, [235, 240, 255], 0.6);
+            return c;
+          } }
+        };
+        const textures = {};
+        function buildTexture(name) {
+          const spec = SURF[name];
+          const w = spec.w, h = w / 2;
+          const n = makeFbm(spec.seed);
+          const cv = document.createElement("canvas");
+          cv.width = w * 2; cv.height = h;          // doubled width so any slice can be read without wrapping
+          const x = cv.getContext("2d");
+          const img = x.createImageData(w, h);
+          for (let j = 0; j < h; j++) {
+            const v = (j + 0.5) / h;
+            for (let i = 0; i < w; i++) {
+              const u = i / w;
+              const c = spec.px(n, u, v);
+              const o = (j * w + i) * 4;
+              img.data[o] = c[0]; img.data[o + 1] = c[1]; img.data[o + 2] = c[2];
+              img.data[o + 3] = spec.alpha ? c[3] : 255;
+            }
+          }
+          x.putImageData(img, 0, 0);
+          if (spec.craters) {
+            let s2 = spec.seed * 7;
+            const r2 = () => ((s2 = (s2 * 1664525 + 1013904223) >>> 0) / 4294967296);
+            for (let k = 0; k < spec.craters; k++) {
+              const cx2 = r2() * w, cy2 = h * (0.1 + 0.8 * r2()), cr = 1 + Math.pow(r2(), 3) * 9;
+              x.fillStyle = "rgba(40,36,32,0.35)"; x.beginPath(); x.arc(cx2, cy2, cr, 0, Math.PI * 2); x.fill();
+              x.strokeStyle = "rgba(230,225,215,0.25)"; x.lineWidth = Math.max(0.6, cr * 0.25);
+              x.beginPath(); x.arc(cx2 - cr * 0.15, cy2 - cr * 0.15, cr, Math.PI * 0.9, Math.PI * 1.9); x.stroke();
+            }
+          }
+          x.drawImage(cv, 0, 0, w, h, w, 0, w, h);   // duplicate for seamless wrap
+          textures[name] = { cv, w, h };
+        }
+        // build them one at a time in idle moments, so nothing ever stutters
+        (function queueTextures() {
+          const order = ["Earth", "EarthClouds", "Jupiter", "Saturn", "Mars", "Neptune", "Uranus", "Venus", "Mercury"];
+          const idle = window.requestIdleCallback || ((fn) => setTimeout(() => fn({ timeRemaining: () => 8 }), 60));
+          let i = 0;
+          function step() {
+            if (i >= order.length) return;
+            buildTexture(order[i++]);
+            idle(step);
+          }
+          setTimeout(() => idle(step), 1500);
+        })();
+
+        // per-planet look: axial tilt (rad) and visible spin speed (turns per second)
+        const PLANET_STYLE = {
+          Mercury: { tilt: 0.0, spin: 0.004 }, Venus: { tilt: 0.05, spin: -0.002 }, Earth: { tilt: 0.41, spin: 0.012, clouds: 0.016 },
+          Mars: { tilt: 0.44, spin: 0.011 }, Jupiter: { tilt: 0.05, spin: 0.03 }, Saturn: { tilt: 0.47, spin: 0.026 },
+          Uranus: { tilt: 1.71, spin: 0.018 }, Neptune: { tilt: 0.49, spin: 0.02 }
+        };
+
+        // draw an equirectangular texture onto a sphere using thin vertical slices
+        function drawSphereTexture(c, tex, r, rot) {
+          const n = Math.max(10, Math.ceil(r / 1.2));
+          const sw = (2 * r) / n;
+          for (let i = 0; i < n; i++) {
+            const xa = -r + i * sw, xb = xa + sw;
+            const la = Math.asin(Math.max(-1, xa / r)), lb = Math.asin(Math.min(1, xb / r));
+            let su = ((rot + (la + Math.PI / 2) / (2 * Math.PI)) % 1 + 1) % 1;
+            const sWidth = Math.max(0.5, ((lb - la) / (2 * Math.PI)) * tex.w);
+            // full-height mapping keeps latitude bands perfectly level across slices (no moiré)
+            c.drawImage(tex.cv, su * tex.w, 0, sWidth, tex.h, xa, -r, sw + 0.6, 2 * r);
+          }
+        }
+
+        // PERF: each planet's lit, textured sphere is rendered into its own small canvas and
+        // refreshed ~11x a second (the spin is slow), instead of being rebuilt every frame.
+        let pctx = null;
+        const pcache = {};
+        function drawPlanetCached(p, x, y, r, sx, sy, alpha, ts, e) {
+          if (e < 0.92 || !textures[p.name] || r < 3.2) { drawPlanetReal(p, x, y, r, sx, sy, alpha, ts); return; }
+          const ext = Math.ceil(r * (p.hasRing ? 2.5 : p.name === "Uranus" ? 2.1 : 1.35) + 4);
+          let k = pcache[p.name];
+          if (!k || k.ext !== ext || Math.abs(k.r - r) > 0.25 || ts - k.ts > 90 || k.dpr !== FDPR) {
+            if (!k || k.ext !== ext || k.dpr !== FDPR) {
+              const cv = document.createElement("canvas");
+              cv.width = cv.height = Math.ceil(ext * 2 * FDPR);
+              k = pcache[p.name] = { cv, ctx: cv.getContext("2d"), ext, dpr: FDPR };
+            }
+            k.r = r; k.ts = ts;
+            k.ctx.setTransform(1, 0, 0, 1, 0, 0);
+            k.ctx.clearRect(0, 0, k.cv.width, k.cv.height);
+            k.ctx.setTransform(FDPR, 0, 0, FDPR, ext * FDPR, ext * FDPR);
+            pctx = k.ctx;
+            drawPlanetReal(p, 0, 0, r, sx - x, sy - y, 1, ts);
+            pctx = null;
+          }
+          fctx.globalAlpha = alpha;
+          fctx.drawImage(k.cv, x - ext, y - ext, ext * 2, ext * 2);
+          fctx.globalAlpha = 1;
+        }
+
+        function drawPlanetReal(p, x, y, r, sx, sy, alpha, ts) {
+          const tex = textures[p.name];
+          if (!tex || r < 3.2) { drawPlanet(p, x, y, r, sx, sy, alpha); return; }
+          const c = pctx || fctx;
+          const st = PLANET_STYLE[p.name] || { tilt: 0, spin: 0.01 };
+          const toSun = Math.atan2(sy - y, sx - x);
+          const lx = Math.cos(toSun), ly = Math.sin(toSun);
+          c.save();
+          c.globalAlpha = alpha;
+          if (p.hasRing) drawRingReal(x, y, r, st.tilt, true, toSun);
+          if (p.name === "Uranus") drawUranusRing(x, y, r, st.tilt, true);
+
+          // surface
+          c.save();
+          c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.clip();
+          c.translate(x, y); c.rotate(st.tilt);
+          drawSphereTexture(c, tex, r, (ts / 1000) * st.spin);
+          if (p.isEarth && textures.EarthClouds) drawSphereTexture(c, textures.EarthClouds, r, (ts / 1000) * st.clouds + 0.37);
+          c.restore();
+
+          // limb darkening
+          const ld = c.createRadialGradient(x, y, r * 0.55, x, y, r);
+          ld.addColorStop(0, "rgba(0,0,0,0)");
+          ld.addColorStop(1, p.name === "Jupiter" || p.name === "Saturn" ? "rgba(40,20,0,0.35)" : "rgba(0,0,10,0.35)");
+          c.fillStyle = ld; c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill();
+
+          // night side with a soft terminator
+          const ng = c.createLinearGradient(x + lx * r, y + ly * r, x - lx * r, y - ly * r);
+          ng.addColorStop(0, "rgba(0,0,0,0)");
+          ng.addColorStop(0.45, "rgba(0,0,6,0.08)");
+          ng.addColorStop(0.62, "rgba(0,0,8,0.72)");
+          ng.addColorStop(1, "rgba(0,0,10,0.94)");
+          c.fillStyle = ng; c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill();
+
+          // sunlit highlight (ocean glint on Earth)
+          const hg = c.createRadialGradient(x + lx * r * 0.45, y + ly * r * 0.45, 0, x + lx * r * 0.45, y + ly * r * 0.45, r * (p.isEarth ? 0.45 : 0.7));
+          hg.addColorStop(0, p.isEarth ? "rgba(255,255,255,0.28)" : "rgba(255,250,235,0.14)");
+          hg.addColorStop(1, "rgba(255,255,255,0)");
+          c.fillStyle = hg; c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill();
+
+          // atmosphere
+          if (p.atmo) {
+            const ag = c.createRadialGradient(x, y, r * 0.92, x, y, r * 1.18);
+            ag.addColorStop(0, p.atmo.replace(/[\d.]+\)$/, "0.0)"));
+            ag.addColorStop(0.35, p.atmo);
+            ag.addColorStop(1, p.atmo.replace(/[\d.]+\)$/, "0)"));
+            c.save();
+            c.beginPath(); c.arc(x, y, r * 1.2, toSun - 1.6, toSun + 1.6); c.lineTo(x, y); c.closePath(); c.clip();
+            c.fillStyle = ag; c.beginPath(); c.arc(x, y, r * 1.18, 0, Math.PI * 2); c.fill();
+            c.restore();
+          }
+          if (p.hasRing) drawRingReal(x, y, r, st.tilt, false, toSun);
+          if (p.name === "Uranus") drawUranusRing(x, y, r, st.tilt, false);
+          c.restore();
+        }
+
+        // Saturn: C ring, bright B ring, Cassini Division, A ring with the Encke gap
+        const RING_BANDS = [
+          [1.24, 1.50, "rgba(150,135,110,0.22)"], [1.52, 1.93, "rgba(232,212,170,0.82)"],
+          [2.00, 2.20, "rgba(210,192,152,0.62)"], [2.22, 2.27, "rgba(200,182,145,0.45)"]
+        ];
+        function drawRingReal(x, y, r, tilt, back, toSun) {
+          const c = pctx || fctx;
+          c.save();
+          c.translate(x, y); c.rotate(tilt);
+          const flat = 0.3;
+          c.beginPath();
+          if (back) c.rect(-r * 3, -r * 3, r * 6, r * 3); else c.rect(-r * 3, 0, r * 6, r * 3);
+          c.clip();
+          RING_BANDS.forEach(([a, b, col]) => {
+            c.strokeStyle = col;
+            c.lineWidth = (b - a) * r;
+            c.beginPath(); c.ellipse(0, 0, ((a + b) / 2) * r, ((a + b) / 2) * r * flat, 0, 0, Math.PI * 2); c.stroke();
+          });
+          c.restore();
+          if (!back) {
+            // the planet's shadow falling across the rings (away from the Sun)
+            c.save();
+            c.translate(x, y); c.rotate(toSun + Math.PI);
+            const sg = c.createLinearGradient(r * 0.9, 0, r * 2.4, 0);
+            sg.addColorStop(0, "rgba(0,0,0,0.55)"); sg.addColorStop(1, "rgba(0,0,0,0)");
+            c.fillStyle = sg; c.fillRect(r * 0.9, -r * 0.55, r * 1.5, r * 1.1);
+            c.restore();
+          }
+        }
+        function drawUranusRing(x, y, r, tilt, back) {
+          const c = pctx || fctx;
+          c.save(); c.translate(x, y); c.rotate(tilt);
+          c.beginPath(); if (back) c.rect(-r * 3, -r * 3, r * 6, r * 3); else c.rect(-r * 3, 0, r * 6, r * 3); c.clip();
+          c.strokeStyle = "rgba(200,235,240,0.28)"; c.lineWidth = Math.max(0.5, r * 0.06);
+          c.beginPath(); c.ellipse(0, 0, r * 1.9, r * 1.9 * 0.28, 0, 0, Math.PI * 2); c.stroke();
+          c.restore();
+        }
+
+        // moons (real-ish phases): our Moon from the lunar month, Jupiter's four big moons, Titan
+        function moonAngles(date) {
+          const days = date.getTime() / 86400000 - 10957.5; // days since J2000
+          const synodic = 29.530588853, newMoon2000 = 5.597; // 6 Jan 2000 18:14 UTC
+          const age = (((days - newMoon2000) % synodic) + synodic) % synodic;
+          const elong = (age / synodic) * Math.PI * 2;
+          const g = (L, rate) => ((L + rate * days) % 360) * D2R;
+          return {
+            moon: elong,
+            io: g(106.08, 203.4889), europa: g(175.73, 101.3747), ganymede: g(120.56, 50.3176), callisto: g(84.44, 21.5711),
+            titan: g(0, 22.577)
+          };
+        }
+        let moonCache = null;
+        function drawMoonDot(x, y, mr, sx, sy, col) {
+          const c = fctx;
+          const toSun = Math.atan2(sy - y, sx - x);
+          const g = c.createRadialGradient(x + Math.cos(toSun) * mr * 0.5, y + Math.sin(toSun) * mr * 0.5, 0, x, y, mr);
+          g.addColorStop(0, col); g.addColorStop(1, "rgba(20,20,24,1)");
+          c.fillStyle = g; c.beginPath(); c.arc(x, y, mr, 0, Math.PI * 2); c.fill();
+        }
+        function drawMoons(p, x, y, r, sx, sy, a) {
+          if (!moonCache || a <= 0.02) return;
+          const c = fctx;
+          c.save(); c.globalAlpha = a;
+          if (p.isEarth) {
+            // geocentric longitude of the Moon = Sun's (Earth's + 180°) + elongation
+            const ang = -(p.realLon + Math.PI + moonCache.moon);
+            const d = r * 2.3 + 4;
+            c.strokeStyle = "rgba(255,255,255,0.08)"; c.lineWidth = 0.6;
+            c.beginPath(); c.arc(x, y, d, 0, Math.PI * 2); c.stroke();
+            drawMoonDot(x + Math.cos(ang) * d, y + Math.sin(ang) * d, Math.max(1.1, r * 0.27), sx, sy, "#e8e4dc");
+          } else if (p.name === "Jupiter") {
+            [["io", 1.55, "#f3e3a0"], ["europa", 1.95, "#efe6d6"], ["ganymede", 2.45, "#cbbfae"], ["callisto", 3.1, "#9d9184"]]
+              .forEach(([k, f, col]) => { const ang = -moonCache[k]; drawMoonDot(x + Math.cos(ang) * r * f, y + Math.sin(ang) * r * f * 0.92, Math.max(0.9, r * 0.075), sx, sy, col); });
+          } else if (p.name === "Saturn") {
+            const ang = -moonCache.titan;
+            drawMoonDot(x + Math.cos(ang) * r * 2.9, y + Math.sin(ang) * r * 2.9, Math.max(0.9, r * 0.1), sx, sy, "#e2b46a");
+          }
+          c.restore();
+        }
+
+        // asteroid belt + faint Kuiper belt, pre-rendered as one sprite
+        let beltSprite = null;
+        function buildBelt() {
+          const size = Math.ceil(R * 2.3 * FDPR);
+          const cv = document.createElement("canvas"); cv.width = cv.height = size;
+          const x = cv.getContext("2d"); const k = size / 2;
+          const dot = (rad, ang, rr, a, col) => { x.fillStyle = `rgba(${col},${a})`; x.beginPath(); x.arc(k + Math.cos(ang) * rad, k + Math.sin(ang) * rad, rr, 0, Math.PI * 2); x.fill(); };
+          const gauss = () => (Math.random() + Math.random() + Math.random() - 1.5) / 1.5;
+          for (let i = 0; i < 2600; i++) {
+            const rad = R * FDPR * (0.49 + gauss() * 0.034);
+            dot(rad, Math.random() * Math.PI * 2, (0.25 + Math.random() * 0.45) * FDPR, (0.08 + Math.random() * 0.22).toFixed(2), Math.random() < 0.3 ? "210,190,160" : "180,175,170");
+          }
+          for (let i = 0; i < 1600; i++) {
+            const rad = R * FDPR * (1.02 + Math.random() * 0.1);
+            dot(rad, Math.random() * Math.PI * 2, (0.3 + Math.random() * 0.45) * FDPR, (0.06 + Math.random() * 0.12).toFixed(2), "170,190,220");
+          }
+          beltSprite = cv;
+        }
+
+        // the Sun: granulated photosphere with limb darkening + soft corona with streamers
+        let sunSprite = null, coronaSprite = null, sunSpriteR = 0;
+        function buildSun() {
+          sunSpriteR = Math.ceil(R * 0.07 * FDPR);
+          const d = sunSpriteR * 2;
+          const cv = document.createElement("canvas"); cv.width = cv.height = d;
+          const x = cv.getContext("2d");
+          const n = makeFbm(5);
+          const img = x.createImageData(d, d);
+          for (let j = 0; j < d; j++) for (let i = 0; i < d; i++) {
+            const dx = (i - sunSpriteR) / sunSpriteR, dy = (j - sunSpriteR) / sunSpriteR, rr = dx * dx + dy * dy;
+            if (rr > 1) continue;
+            const mu = Math.sqrt(1 - rr);                    // limb darkening
+            const gran = n(i / d, j / d, 4, 8);
+            const t = Math.min(1, 0.35 + 0.65 * mu + (gran - 0.5) * 0.18);
+            const c = ramp([hex("#c4420e"), hex("#ff8f2a"), hex("#ffd27a"), hex("#fff6dc")], t);
+            const o = (j * d + i) * 4; img.data[o] = c[0]; img.data[o + 1] = c[1]; img.data[o + 2] = c[2]; img.data[o + 3] = 255;
+          }
+          x.putImageData(img, 0, 0);
+          sunSprite = cv;
+          // corona
+          const cs = sunSpriteR * 9;
+          const cc = document.createElement("canvas"); cc.width = cc.height = cs;
+          const y = cc.getContext("2d"); const m = cs / 2;
+          const glow = y.createRadialGradient(m, m, sunSpriteR * 0.9, m, m, m);
+          glow.addColorStop(0, "rgba(255,214,140,0.55)"); glow.addColorStop(0.12, "rgba(255,170,80,0.22)");
+          glow.addColorStop(0.35, "rgba(255,140,60,0.06)"); glow.addColorStop(1, "rgba(255,120,40,0)");
+          y.fillStyle = glow; y.fillRect(0, 0, cs, cs);
+          y.globalCompositeOperation = "lighter";
+          for (let i = 0; i < 46; i++) {
+            const a = (i / 46) * Math.PI * 2 + Math.random() * 0.12, len = sunSpriteR * (1.6 + Math.random() * 2.2), wdt = 0.05 + Math.random() * 0.08;
+            const g = y.createLinearGradient(m, m, m + Math.cos(a) * len, m + Math.sin(a) * len);
+            g.addColorStop(0, "rgba(255,220,170,0.10)"); g.addColorStop(1, "rgba(255,200,140,0)");
+            y.fillStyle = g; y.beginPath(); y.moveTo(m, m);
+            y.lineTo(m + Math.cos(a - wdt) * len, m + Math.sin(a - wdt) * len);
+            y.lineTo(m + Math.cos(a + wdt) * len, m + Math.sin(a + wdt) * len); y.closePath(); y.fill();
+          }
+          coronaSprite = cc;
+        }
+
         function buildStars() {
           starLayer = document.createElement("canvas");
           const pad = 30;
-          starLayer.width = Math.ceil((W + pad * 2) * FDPR);
-          starLayer.height = Math.ceil((H + pad * 2) * FDPR);
+          const SW = W + pad * 2, SH = H + pad * 2;
+          starLayer.width = Math.ceil(SW * FDPR);
+          starLayer.height = Math.ceil(SH * FDPR);
           const s = starLayer.getContext("2d");
           s.scale(FDPR, FDPR);
-          // faint milky band
-          const band = s.createLinearGradient(0, H * 0.95, W, H * 0.05);
-          band.addColorStop(0, "rgba(120,140,200,0)");
-          band.addColorStop(0.5, "rgba(150,160,220,0.05)");
-          band.addColorStop(1, "rgba(120,140,200,0)");
-          s.fillStyle = band;
-          s.fillRect(0, 0, W + pad * 2, H + pad * 2);
-          const count = Math.round(Math.min(420, (W * H) / 3800));
+          // Milky Way: a diagonal band of faint clouds, dense dust of stars and a dark dust lane
+          const ang = -0.42, bx = SW / 2, by = SH / 2;
+          const band = (t, off) => [bx + Math.cos(ang) * t - Math.sin(ang) * off, by + Math.sin(ang) * t + Math.cos(ang) * off];
+          const L = Math.hypot(SW, SH) * 0.6;
+          for (let i = 0; i < 70; i++) {
+            const [x, y] = band((Math.random() - 0.5) * 2 * L, (Math.random() - 0.5) * 120);
+            const rr = 40 + Math.random() * 120;
+            const g = s.createRadialGradient(x, y, 0, x, y, rr);
+            const warm = Math.random() < 0.4;
+            g.addColorStop(0, warm ? "rgba(255,220,190,0.035)" : "rgba(170,190,255,0.035)"); g.addColorStop(1, "rgba(0,0,0,0)");
+            s.fillStyle = g; s.fillRect(x - rr, y - rr, rr * 2, rr * 2);
+          }
+          for (let i = 0; i < 2200; i++) {
+            const g2 = (Math.random() + Math.random() + Math.random() - 1.5) / 1.5;
+            const [x, y] = band((Math.random() - 0.5) * 2 * L, g2 * 110);
+            s.fillStyle = `rgba(230,232,255,${(0.05 + Math.random() * 0.22).toFixed(2)})`;
+            s.fillRect(x, y, 0.6, 0.6);
+          }
+          s.globalCompositeOperation = "destination-out";
+          for (let i = 0; i < 26; i++) {
+            const [x, y] = band((Math.random() - 0.5) * 2 * L, (Math.random() - 0.5) * 26);
+            const rr = 25 + Math.random() * 45;
+            const g = s.createRadialGradient(x, y, 0, x, y, rr);
+            g.addColorStop(0, "rgba(0,0,0,0.35)"); g.addColorStop(1, "rgba(0,0,0,0)");
+            s.fillStyle = g; s.fillRect(x - rr, y - rr, rr * 2, rr * 2);
+          }
+          s.globalCompositeOperation = "source-over";
+          // field stars with realistic colour temperatures
+          const temps = ["170,190,255", "200,215,255", "255,255,255", "255,244,220", "255,221,180", "255,196,150"];
+          const count = Math.round(Math.min(900, (SW * SH) / 1600));
           for (let i = 0; i < count; i++) {
-            const x = Math.random() * (W + pad * 2);
-            const y = Math.random() * (H + pad * 2);
-            const r = Math.pow(Math.random(), 3) * 1.1 + 0.25;
-            const tint = Math.random();
-            const col = tint < 0.15 ? "255,214,170" : tint < 0.3 ? "180,205,255" : "255,255,255";
-            s.fillStyle = `rgba(${col},${(0.25 + Math.random() * 0.55).toFixed(2)})`;
+            const x = Math.random() * SW, y = Math.random() * SH;
+            const r = Math.pow(Math.random(), 4) * 1.3 + 0.2;
+            s.fillStyle = `rgba(${temps[Math.floor(Math.random() * temps.length)]},${(0.2 + Math.random() * 0.6).toFixed(2)})`;
             s.beginPath(); s.arc(x, y, r, 0, Math.PI * 2); s.fill();
           }
-          twinklers = Array.from({ length: Math.round(count / 12) }, () => ({
+          // a few bright stars with soft diffraction spikes
+          for (let i = 0; i < 7; i++) {
+            const x = Math.random() * SW, y = Math.random() * SH, col = temps[Math.floor(Math.random() * temps.length)];
+            const g = s.createRadialGradient(x, y, 0, x, y, 6);
+            g.addColorStop(0, `rgba(${col},0.9)`); g.addColorStop(1, `rgba(${col},0)`);
+            s.fillStyle = g; s.beginPath(); s.arc(x, y, 6, 0, Math.PI * 2); s.fill();
+            s.strokeStyle = `rgba(${col},0.25)`; s.lineWidth = 0.6;
+            s.beginPath(); s.moveTo(x - 11, y); s.lineTo(x + 11, y); s.moveTo(x, y - 11); s.lineTo(x, y + 11); s.stroke();
+          }
+          twinklers = Array.from({ length: Math.round(count / 18) }, () => ({
             x: Math.random() * W, y: Math.random() * H,
-            r: 0.7 + Math.random() * 0.9,
+            r: 0.6 + Math.random() * 0.8,
             ph: Math.random() * Math.PI * 2,
             sp: 0.6 + Math.random() * 1.6
           }));
@@ -6008,6 +6723,8 @@
           // leave room for the caption at the bottom
           R = Math.min(W * 0.48, (H - 110) * 0.5);
           buildStars();
+          buildBelt();
+          buildSun();
         }
 
         function logoGeometry() {
@@ -6100,7 +6817,7 @@
         }
 
         function renderFull(ts) {
-          const dtMs = lastFullTs ? Math.min(50, ts - lastFullTs) : 16;
+          const dtMs = lastFullTs ? Math.min(100, ts - lastFullTs) : 16;
           lastFullTs = ts;
           const dur = dir > 0 ? 1650 : 1150;
           prog = Math.min(1, Math.max(0, prog + (dir * dtMs) / dur));
@@ -6135,6 +6852,16 @@
           const cy = mix(from.y, (H - 60) / 2, e) + par.y * e;
           const U = mix(from.u, R, e);
 
+          // asteroid belt + Kuiper belt (slowly turning)
+          if (beltSprite) {
+            c.save();
+            c.globalAlpha = Math.max(0, Math.min(1, (e - 0.3) / 0.6));
+            c.translate(cx, cy);   // no per-frame rotation: re-sampling a big image every frame is costly
+            const sc = U / R / FDPR; c.scale(sc, sc);
+            c.drawImage(beltSprite, -beltSprite.width / 2, -beltSprite.height / 2);
+            c.restore();
+          }
+
           // orbits (circles in the logo -> real ellipses on screen)
           planets.forEach((p, i) => {
             const pts = 96;
@@ -6154,9 +6881,33 @@
             c.stroke();
           });
 
+          // a short glowing trail behind each planet along its orbit (shows the direction of travel)
+          if (e > 0.6) {
+            const ta = (e - 0.6) / 0.4;
+            planets.forEach((p) => {
+              const nuNow = p.realLon - p.peri;
+              const steps = 8, span = 0.55;
+              for (let k = 0; k < steps; k++) {
+                const n0 = nuNow - span + (span * k) / steps, n1 = nuNow - span + (span * (k + 1)) / steps;
+                const pt = (nu) => { const rr = p.base * (1 - p.el.e * p.el.e) / (1 + p.el.e * Math.cos(nu)) * U; const ang = -(nu + p.peri); return [cx + Math.cos(ang) * rr, cy + Math.sin(ang) * rr]; };
+                const [x0, y0] = pt(n0), [x1, y1] = pt(n1);
+                c.strokeStyle = p.isEarth ? `rgba(140,190,255,${(ta * 0.55 * (k / steps)).toFixed(3)})` : `rgba(255,255,255,${(ta * 0.4 * (k / steps)).toFixed(3)})`;
+                c.lineWidth = 1.4;
+                c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke();
+              }
+            });
+          }
+
           // the Sun
-          const sunR = mix(1.8 / miniMaxR, 0.062, e) * U;
+          const sunR = mix(1.8 / miniMaxR, 0.07, e) * U;
           const pulse = 1 + 0.015 * Math.sin(ts / 900);
+          if (sunSprite && coronaSprite && sunR > 5) {
+            const cr = sunR * 4.5;
+            c.globalAlpha = 0.9 + 0.1 * Math.sin(ts / 900);   // the corona gently breathes
+            c.drawImage(coronaSprite, cx - cr, cy - cr, cr * 2, cr * 2);
+            c.globalAlpha = 1;
+            c.drawImage(sunSprite, cx - sunR, cy - sunR, sunR * 2, sunR * 2);
+          } else {
           const corona = c.createRadialGradient(cx, cy, sunR * 0.6, cx, cy, sunR * 4.2 * pulse);
           corona.addColorStop(0, "rgba(255,210,120,0.55)");
           corona.addColorStop(0.35, "rgba(255,150,60,0.16)");
@@ -6169,6 +6920,7 @@
           core.addColorStop(1, "#ffab3a");
           c.fillStyle = core;
           c.beginPath(); c.arc(cx, cy, sunR, 0, Math.PI * 2); c.fill();
+          }
 
           // planets glide from their logo spots to today's real positions
           const labelA = Math.max(0, Math.min(1, (e - 0.85) / 0.15));
@@ -6181,7 +6933,8 @@
             const fsScreen = p.fs * (W < 520 ? 1.3 : 1);
             const pr = Math.max(1, mix(Math.max(1, p.size * 0.78) / miniMaxR, fsScreen, e) * U);
             const alpha = p.isEarth ? Math.max(earthAlpha, e) : 1;
-            drawPlanet(p, x, y, Math.max(1.2, pr), cx, cy, alpha);
+            drawPlanetCached(p, x, y, Math.max(1.2, pr), cx, cy, alpha, ts, e);
+            drawMoons(p, x, y, pr, cx, cy, alpha * Math.max(0, (e - 0.7) / 0.3));
             placed.push({ x, y, r: pr, ang });
           });
 
@@ -6197,8 +6950,9 @@
             placed.forEach((q, i) => {
               const p = planets[i];
               const hov = i === hoverIdx;
-              const ox = Math.cos(q.ang) * (q.r + 10);
-              const oy = Math.sin(q.ang) * (q.r + 10);
+              const lr = p.hasRing ? q.r * 2.35 : p.isEarth ? q.r * 2.3 + 6 : q.r;
+              const ox = Math.cos(q.ang) * (lr + 10);
+              const oy = Math.sin(q.ang) * (lr + 10);
               c.textAlign = ox >= 0 ? "left" : "right";
               c.font = `${hov ? 600 : 400} ${W < 520 ? 10 : 11}px ui-monospace, SFMono-Regular, Menlo, monospace`;
               c.globalAlpha = labelA * (hov || p.isEarth ? 0.95 : 0.5);
@@ -6237,6 +6991,7 @@
           if (docked && dir > 0) return;
           docked = true;
           computeReal(new Date());
+          moonCache = moonAngles(new Date());
           if (dateEl) {
             const fmt = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" });
             dateEl.textContent = `Real planet positions for ${fmt.format(new Date())} · distances not to scale`;
@@ -7018,6 +7773,30 @@
         document.addEventListener("keydown", (e) => {
           if (e.key === "Escape" && tourBtn.dataset.running === "1") stopTour();
         });
+      })();
+
+      // Phones have no hover, so the card closest to the middle of the screen gets the
+      // soft glow + lift instead, updated continuously while scrolling.
+      (function initScrollFocusCards() {
+        if (!window.matchMedia("(hover: none)").matches) return;
+        let raf = 0;
+        function update() {
+          raf = 0;
+          const vh = window.innerHeight;
+          const mid = vh * 0.5;
+          document.querySelectorAll(".terminal-body .dsa-card, .terminal-body .project-card, .terminal-body .contact-card, .terminal-body .highlights-list li")
+            .forEach((card) => {
+              const r = card.getBoundingClientRect();
+              if (r.bottom < -50 || r.top > vh + 50) { card.style.setProperty("--focus", "0"); return; }
+              const d = Math.min(1, Math.abs(r.top + r.height / 2 - mid) / (vh * 0.42));
+              const f = 1 - d;
+              card.style.setProperty("--focus", (f * f * (3 - 2 * f)).toFixed(3));
+            });
+        }
+        const schedule = () => { if (!raf) raf = requestAnimationFrame(update); };
+        window.addEventListener("scroll", schedule, { passive: true });
+        window.addEventListener("resize", schedule, { passive: true });
+        setTimeout(update, 600);
       })();
 
       runTypewriter("Hi, I am ", "Swayam Saini.");
